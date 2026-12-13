@@ -592,14 +592,16 @@
         "campeonato": "24H Series",
         "circuito": "kyalami",
         "data": "2027-01-10",
-        "nota": "primeira 24 Horas da África (no lugar de Dubai)"
+        "nota": "primeira 24 Horas da África (no lugar de Dubai)",
+        "hora": "2027-01-09T11:00:00Z"
       },
       {
         "r": 2,
         "evento": "24 Horas de Daytona",
         "campeonato": "IMSA",
         "circuito": "daytona",
-        "data": "2027-01-31"
+        "data": "2027-01-31",
+        "hora": "2027-01-30T18:40:00Z"
       },
       {
         "r": 3,
