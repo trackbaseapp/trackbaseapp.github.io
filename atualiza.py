@@ -22,6 +22,7 @@ CAL = os.environ.get('TRACKBASE_CAL') or os.path.join(APP, 'src/data/calendarios
 SAIDA = os.environ.get('TRACKBASE_SAIDA') or os.path.join(RAIZ, 'publico/dados.json')
 BASE_APP = os.path.join(APP, 'src/data/dados-base.json') if os.path.isdir(APP) else None
 ESTADO = os.environ.get('TRACKBASE_ESTADO') or os.path.join(RAIZ, 'estado.json')
+LINK_APP = 'https://trackbaseapp.github.io'
 UA = {'User-Agent': 'TrackBaseDataBot/0.1 (app de dados de corrida)'}
 
 
@@ -338,7 +339,9 @@ def montar(est=None, forcar=False):
     cal = json.load(open(CAL))
     aplicar_largadas_wec(cal, est if est is not None else {}, forcar)
     dados = {'versao': 1, 'fontes': {'F1': 'Jolpica F1 API (api.jolpi.ca)', 'WEC': 'Wikipédia (CC BY-SA 4.0)'},
-             'calendarios': cal, 'resultados': {}, 'classificacao': {}}
+             'calendarios': cal, 'resultados': {}, 'classificacao': {},
+             # link que vai junto quando alguém compartilha uma ficha (trocar pelo da App Store após a aprovação)
+             'linkApp': LINK_APP}
     for ano in (2026, 2027):
         try:
             f = f1_temporada(ano)
