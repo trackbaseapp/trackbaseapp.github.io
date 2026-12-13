@@ -13,6 +13,7 @@ Use --forcar para rodar já.
 """
 import glob, hashlib, html, json, os, re, sys, time, urllib.error, urllib.request
 from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 APP = os.path.join(os.path.dirname(RAIZ), 'app')
@@ -247,8 +248,95 @@ def f1_inscritos(ano):
 
 
 # ---------------------------------------------------------------- montagem
-def montar():
+
+# ---------------------------------------------------------------- WEC: horário de largada (site oficial)
+# Cada página de etapa em fiawec.com traz a programação em schema.org (JSON-LD). O horário vem na hora
+# LOCAL do circuito (o fuso escrito no fim é sempre o de Paris e não vale): convertemos pelo fuso da pista.
+# Corrida ainda sem horário aparece como 00:00 e é ignorada.
+FUSO = {'lusail': 'Asia/Qatar', 'imola': 'Europe/Rome', 'silverstone': 'Europe/London', 'spa': 'Europe/Brussels',
+        'le-mans': 'Europe/Paris', 'interlagos': 'America/Sao_Paulo', 'cota': 'America/Chicago', 'fuji': 'Asia/Tokyo',
+        'bahrain': 'Asia/Bahrain', 'monza': 'Europe/Rome', 'barcelona': 'Europe/Madrid', 'portimao': 'Europe/Lisbon'}
+WEC_SITE = 'https://www.fiawec.com'
+
+
+def get_texto(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        return r.read().decode('utf-8', 'replace')
+
+
+def wec_largadas(anos):
+    """{'AAAA-MM-DD': 'AAAA-MM-DDTHH:MM' (hora local)} de cada corrida do WEC com horário divulgado."""
+    slugs = set()
+    for pg in ['/en'] + [f'/en/season/{a}' for a in anos]:
+        try: slugs |= set(re.findall(r'href="(/en/race/[a-z0-9-]+-(?:%s))"' % '|'.join(map(str, anos)), get_texto(WEC_SITE + pg)))
+        except Exception as e: log('WEC site', pg, e)
+    out = {}
+    for sl in sorted(slugs):
+        try: h = get_texto(WEC_SITE + sl)
+        except Exception as e: log('WEC site', sl, e); continue
+        m = re.search(r'#Race",\s*"name":\s*"Race[^"]*",\s*"startDate":\s*"(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})', h)
+        if m and m.group(2) != '00:00':
+            out[m.group(1)] = f'{m.group(1)}T{m.group(2)}'
+        time.sleep(1)
+    return out
+
+
+def local_para_utc(local, circuito):
+    tz = FUSO.get(circuito)
+    if not tz: return None
+    d = datetime.fromisoformat(local).replace(tzinfo=ZoneInfo(tz))
+    return d.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def aplicar_largadas_wec(cal, est, forcar=False):
+    """Preenche 'hora' (UTC) nas etapas do WEC. Consulta o site no máximo a cada 6 h; guarda no estado."""
+    if forcar or time.time() - est.get('wec_largadas_em', 0) > 6 * 3600:
+        try:
+            novo = wec_largadas((2026, 2027))
+            if novo: est['wec_largadas'] = {**est.get('wec_largadas', {}), **novo}
+            est['wec_largadas_em'] = time.time()
+        except Exception as e: log('WEC largadas', e)
+    lg = est.get('wec_largadas', {})
+    for ano in ('2026', '2027'):
+        for e in cal.get(f'wec_{ano}', {}).get('etapas', []):
+            if e.get('hora'): continue
+            # nas provas de 24 h o nosso calendário guarda o dia da chegada; a largada é na véspera
+            ontem = (date.fromisoformat(e['data']) - timedelta(days=1)).isoformat()
+            dia = e['data'] if e['data'] in lg else ontem if ontem in lg else None
+            if not dia: continue
+            u = local_para_utc(lg[dia], e['circuito'])
+            if u: e['hora'] = u
+        # Le Mans também está nas 24 Horas: usa o mesmo horário
+        for e in cal.get(f'h24_{ano}', {}).get('etapas', []):
+            if e.get('tambem') == 'WEC' and not e.get('hora'):
+                w = next((x for x in cal.get(f'wec_{ano}', {}).get('etapas', []) if x['circuito'] == e['circuito'] and x.get('hora')), None)
+                if w: e['hora'] = w['hora']
+
+
+# ---------------------------------------------------------------- Pendências (viram aviso no GitHub)
+def pendencias(cal, hoje):
+    """O que falta e não dá para buscar sozinho: horário de largada nos próximos 30 dias e vencedor das 24 Horas."""
+    out = []
+    nomes = {'f1': 'F1', 'wec': 'WEC', 'h24': '24 Horas'}
+    for k, b in cal.items():
+        if k.startswith('_'): continue
+        serie = nomes.get(k.split('_')[0], k)
+        for e in b.get('etapas', []):
+            if e.get('tambem'): continue  # Le Mans nas 24 Horas segue o WEC
+            nome = e.get('evento') or f"GP {e.get('gp')}"
+            d = date.fromisoformat(e['data'])
+            if hoje <= d <= hoje + timedelta(days=30) and not e.get('hora'):
+                out.append((f'Falta horário de largada: {nome} ({serie}, {e["data"]})',
+                            f'A prova {nome} ({serie}) é em {e["data"]} e ainda não tem horário de largada no calendário. '
+                            'Sem ele, o lembrete "1 hora antes da largada" sai às 9h do dia.'))
+            if k.startswith('h24') and d + timedelta(days=1) <= hoje <= d + timedelta(days=21) and not e.get('vencedor'):
+                out.append((f'Falta vencedor: {nome} ({e["data"]})',
+                            f'A prova {nome} terminou em {e["data"]} e o vencedor ainda não está no calendário.'))
+    return out
+
+def montar(est=None, forcar=False):
     cal = json.load(open(CAL))
+    aplicar_largadas_wec(cal, est if est is not None else {}, forcar)
     dados = {'versao': 1, 'fontes': {'F1': 'Jolpica F1 API (api.jolpi.ca)', 'WEC': 'Wikipédia (CC BY-SA 4.0)'},
              'calendarios': cal, 'resultados': {}, 'classificacao': {}}
     for ano in (2026, 2027):
@@ -320,7 +408,11 @@ def main():
     intervalo = 5 * 60 - 30 if fds else 6 * 3600
     if not forcar and time.time() - est.get('ultima', 0) < intervalo:
         return
-    dados = montar()
+    dados = montar(est, forcar)
+    # pendências para o aviso no GitHub (o workflow abre/fecha os avisos a partir deste arquivo)
+    pend = os.environ.get('TRACKBASE_PENDENCIAS')
+    if pend:
+        json.dump([{'titulo': t, 'texto': x} for t, x in pendencias(dados['calendarios'], date.today())], open(pend, 'w'), ensure_ascii=False, indent=1)
     corpo = json.dumps({k: v for k, v in dados.items()}, ensure_ascii=False, sort_keys=True)
     h = hashlib.sha256(corpo.encode()).hexdigest()
     agora = datetime.now(timezone.utc).isoformat(timespec='seconds')

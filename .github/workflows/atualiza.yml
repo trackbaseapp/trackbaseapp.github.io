@@ -5,6 +5,7 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: dados
   cancel-in-progress: false
@@ -25,9 +26,16 @@ jobs:
           TRACKBASE_CAL: calendarios.json
           TRACKBASE_SAIDA: docs/dados/dados.json
           TRACKBASE_ESTADO: estado.json
+          TRACKBASE_PENDENCIAS: pendencias.json
         run: |
           python3 atualiza.py ${{ github.event_name == 'workflow_dispatch' && '--forcar' || '' }}
           date -u +%Y-%m-%d > docs/dados/verificado.txt
+      - name: Avisos de pendência (horário ou vencedor que falta)
+        if: hashFiles('pendencias.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRACKBASE_DONO: ${{ github.repository_owner == 'trackbaseapp' && 'lucasmonteiroadv7' || '' }}
+        run: python3 avisos.py pendencias.json
       - name: Publicar se mudou
         run: |
           git config user.name "trackbase-bot"
