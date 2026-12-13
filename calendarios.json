@@ -1,0 +1,643 @@
+{
+  "_meta": {
+    "atualizado_em": "2026-12-08",
+    "fontes": [
+      "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "https://www.planetf1.com/news/f1-2027-calendar-schedule-race-dates",
+      "https://en.wikipedia.org/wiki/2026_FIA_World_Endurance_Championship",
+      "https://www.fiawec.com/en/news/fia-wec-reveals-nine-round-2027-calendar-as-series-expands/13598",
+      "https://en.wikipedia.org/wiki/2026_24_Hours_of_Daytona",
+      "https://en.wikipedia.org/wiki/2026_24_Hours_of_Spa",
+      "https://en.wikipedia.org/wiki/2026_24H_Series",
+      "https://www.24h-rennen.de/en/2026/05/17/final-report/",
+      "https://sportscar365.com/other-series/creventic/24hseries/up2race-secures-commanding-24h-barcelona-win/",
+      "https://www.timeslive.co.za/motoring/2026-09-21-michelin-24h-series-to-race-at-kyalami-in-january-2027/"
+    ],
+    "observacao": "Datas = dia da corrida. F1 2027 conferido em 10/12/2026 com a Wikipédia e o anúncio oficial da F1 (16/09/2026): Itália R14 (5/set), Espanha R15 (12/set, Madring), 10 sprints. 24 Horas conferidas em 12/12/2026."
+  },
+  "f1_2026": {
+    "status": "encerrada",
+    "campeao_pilotos": "Kimi Antonelli",
+    "campeao_construtores": "Mercedes",
+    "etapas": [
+      {
+        "r": 1,
+        "gp": "Austrália",
+        "circuito": "albert-park",
+        "data": "2026-03-08",
+        "sprint": false,
+        "vencedor": "George Russell"
+      },
+      {
+        "r": 2,
+        "gp": "China",
+        "circuito": "shanghai",
+        "data": "2026-03-15",
+        "sprint": true,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 3,
+        "gp": "Japão",
+        "circuito": "suzuka",
+        "data": "2026-03-29",
+        "sprint": false,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 4,
+        "gp": "Miami",
+        "circuito": "miami",
+        "data": "2026-05-03",
+        "sprint": true,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 5,
+        "gp": "Canadá",
+        "circuito": "gilles-villeneuve",
+        "data": "2026-05-24",
+        "sprint": true,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 6,
+        "gp": "Mônaco",
+        "circuito": "monaco",
+        "data": "2026-06-07",
+        "sprint": false,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 7,
+        "gp": "Barcelona-Catalunha",
+        "circuito": "barcelona",
+        "data": "2026-06-14",
+        "sprint": false,
+        "vencedor": "Lewis Hamilton"
+      },
+      {
+        "r": 8,
+        "gp": "Áustria",
+        "circuito": "red-bull-ring",
+        "data": "2026-06-28",
+        "sprint": false,
+        "vencedor": "George Russell"
+      },
+      {
+        "r": 9,
+        "gp": "Grã-Bretanha",
+        "circuito": "silverstone",
+        "data": "2026-07-05",
+        "sprint": true,
+        "vencedor": "Charles Leclerc"
+      },
+      {
+        "r": 10,
+        "gp": "Bélgica",
+        "circuito": "spa",
+        "data": "2026-07-19",
+        "sprint": false,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 11,
+        "gp": "Hungria",
+        "circuito": "hungaroring",
+        "data": "2026-07-26",
+        "sprint": false,
+        "vencedor": "Lando Norris"
+      },
+      {
+        "r": 12,
+        "gp": "Holanda",
+        "circuito": "zandvoort",
+        "data": "2026-08-23",
+        "sprint": true,
+        "vencedor": "Lando Norris"
+      },
+      {
+        "r": 13,
+        "gp": "Itália",
+        "circuito": "monza",
+        "data": "2026-09-06",
+        "sprint": false,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 14,
+        "gp": "Espanha",
+        "circuito": "madring",
+        "data": "2026-09-13",
+        "sprint": false,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 15,
+        "gp": "Azerbaijão",
+        "circuito": "baku",
+        "data": "2026-09-26",
+        "sprint": false,
+        "vencedor": "George Russell",
+        "nota": "corrida no sábado"
+      },
+      {
+        "r": 16,
+        "gp": "Bahrein (em Sepang)",
+        "circuito": "sepang",
+        "data": "2026-10-04",
+        "sprint": false,
+        "vencedor": "Max Verstappen",
+        "nota": "GP do Bahrein transferido para a Malásia (guerra no Oriente Médio)"
+      },
+      {
+        "r": 17,
+        "gp": "Singapura",
+        "circuito": "marina-bay",
+        "data": "2026-10-11",
+        "sprint": true,
+        "vencedor": "Max Verstappen"
+      },
+      {
+        "r": 18,
+        "gp": "Estados Unidos",
+        "circuito": "cota",
+        "data": "2026-10-25",
+        "sprint": false,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 19,
+        "gp": "Cidade do México",
+        "circuito": "hermanos-rodriguez",
+        "data": "2026-11-01",
+        "sprint": false,
+        "vencedor": "Max Verstappen"
+      },
+      {
+        "r": 20,
+        "gp": "São Paulo",
+        "circuito": "interlagos",
+        "data": "2026-11-08",
+        "sprint": false,
+        "vencedor": "Lando Norris"
+      },
+      {
+        "r": 21,
+        "gp": "Las Vegas",
+        "circuito": "las-vegas",
+        "data": "2026-11-21",
+        "sprint": false,
+        "vencedor": "Max Verstappen",
+        "nota": "sábado"
+      },
+      {
+        "r": 22,
+        "gp": "Catar",
+        "circuito": "lusail",
+        "data": "2026-11-29",
+        "sprint": false,
+        "vencedor": "Kimi Antonelli"
+      },
+      {
+        "r": 23,
+        "gp": "Abu Dhabi",
+        "circuito": "yas-marina",
+        "data": "2026-12-06",
+        "sprint": false,
+        "vencedor": "Max Verstappen"
+      }
+    ],
+    "canceladas": [
+      {
+        "gp": "Arábia Saudita",
+        "circuito": "jeddah",
+        "motivo": "guerra no Oriente Médio; não foi reposto"
+      }
+    ]
+  },
+  "f1_2027": {
+    "status": "calendario oficial (WMSC 16/09/2026)",
+    "etapas": [
+      {
+        "r": 1,
+        "gp": "Bahrein",
+        "circuito": "bahrain",
+        "data": "2027-03-14",
+        "sprint": true
+      },
+      {
+        "r": 2,
+        "gp": "Arábia Saudita",
+        "circuito": "jeddah",
+        "data": "2027-03-21",
+        "sprint": false
+      },
+      {
+        "r": 3,
+        "gp": "Austrália",
+        "circuito": "albert-park",
+        "data": "2027-04-04",
+        "sprint": true
+      },
+      {
+        "r": 4,
+        "gp": "Japão",
+        "circuito": "suzuka",
+        "data": "2027-04-11",
+        "sprint": true
+      },
+      {
+        "r": 5,
+        "gp": "China",
+        "circuito": "shanghai",
+        "data": "2027-04-18",
+        "sprint": false
+      },
+      {
+        "r": 6,
+        "gp": "Miami",
+        "circuito": "miami",
+        "data": "2027-05-02",
+        "sprint": false
+      },
+      {
+        "r": 7,
+        "gp": "Canadá",
+        "circuito": "gilles-villeneuve",
+        "data": "2027-05-23",
+        "sprint": true
+      },
+      {
+        "r": 8,
+        "gp": "Mônaco",
+        "circuito": "monaco",
+        "data": "2027-06-06",
+        "sprint": true
+      },
+      {
+        "r": 9,
+        "gp": "Portugal",
+        "circuito": "portimao",
+        "data": "2027-06-20",
+        "sprint": false
+      },
+      {
+        "r": 10,
+        "gp": "Grã-Bretanha",
+        "circuito": "silverstone",
+        "data": "2027-07-04",
+        "sprint": true
+      },
+      {
+        "r": 11,
+        "gp": "Áustria",
+        "circuito": "red-bull-ring",
+        "data": "2027-07-11",
+        "sprint": false
+      },
+      {
+        "r": 12,
+        "gp": "Bélgica",
+        "circuito": "spa",
+        "data": "2027-07-25",
+        "sprint": false
+      },
+      {
+        "r": 13,
+        "gp": "Hungria",
+        "circuito": "hungaroring",
+        "data": "2027-08-01",
+        "sprint": false
+      },
+      {
+        "r": 14,
+        "gp": "Itália",
+        "circuito": "monza",
+        "data": "2027-09-05",
+        "sprint": true,
+        "nota": "PlanetF1 numera como R15"
+      },
+      {
+        "r": 15,
+        "gp": "Espanha",
+        "circuito": "madring",
+        "data": "2027-09-12",
+        "sprint": false,
+        "nota": "PlanetF1 numera como R14"
+      },
+      {
+        "r": 16,
+        "gp": "Azerbaijão",
+        "circuito": "baku",
+        "data": "2027-09-26",
+        "sprint": false
+      },
+      {
+        "r": 17,
+        "gp": "Turquia",
+        "circuito": "istanbul-park",
+        "data": "2027-10-03",
+        "sprint": false
+      },
+      {
+        "r": 18,
+        "gp": "Singapura",
+        "circuito": "marina-bay",
+        "data": "2027-10-10",
+        "sprint": false
+      },
+      {
+        "r": 19,
+        "gp": "Estados Unidos",
+        "circuito": "cota",
+        "data": "2027-10-24",
+        "sprint": false
+      },
+      {
+        "r": 20,
+        "gp": "Cidade do México",
+        "circuito": "hermanos-rodriguez",
+        "data": "2027-10-31",
+        "sprint": false
+      },
+      {
+        "r": 21,
+        "gp": "São Paulo",
+        "circuito": "interlagos",
+        "data": "2027-11-07",
+        "sprint": true
+      },
+      {
+        "r": 22,
+        "gp": "Las Vegas",
+        "circuito": "las-vegas",
+        "data": "2027-11-20",
+        "sprint": false,
+        "nota": "sábado"
+      },
+      {
+        "r": 23,
+        "gp": "Catar",
+        "circuito": "lusail",
+        "data": "2027-12-05",
+        "sprint": true
+      },
+      {
+        "r": 24,
+        "gp": "Abu Dhabi",
+        "circuito": "yas-marina",
+        "data": "2027-12-12",
+        "sprint": true
+      }
+    ],
+    "fora_em_2027": [
+      "zandvoort",
+      "barcelona"
+    ]
+  },
+  "wec_2026": {
+    "status": "encerrada",
+    "etapas": [
+      {
+        "r": 1,
+        "evento": "6 Horas de Ímola",
+        "circuito": "imola",
+        "data": "2026-04-19"
+      },
+      {
+        "r": 2,
+        "evento": "6 Horas de Spa-Francorchamps",
+        "circuito": "spa",
+        "data": "2026-05-09"
+      },
+      {
+        "r": 3,
+        "evento": "24 Horas de Le Mans",
+        "circuito": "le-mans",
+        "data": "2026-06-14"
+      },
+      {
+        "r": 4,
+        "evento": "6 Horas de São Paulo",
+        "circuito": "interlagos",
+        "data": "2026-07-12"
+      },
+      {
+        "r": 5,
+        "evento": "Lone Star Le Mans",
+        "circuito": "cota",
+        "data": "2026-09-06"
+      },
+      {
+        "r": 6,
+        "evento": "6 Horas de Fuji",
+        "circuito": "fuji",
+        "data": "2026-09-27"
+      },
+      {
+        "r": 7,
+        "evento": "6 Horas de Barcelona",
+        "circuito": "barcelona",
+        "data": "2026-10-18",
+        "nota": "substituta"
+      },
+      {
+        "r": 8,
+        "evento": "6 Horas de Monza",
+        "circuito": "monza",
+        "data": "2026-11-08",
+        "nota": "substituta"
+      }
+    ],
+    "canceladas": [
+      {
+        "evento": "Qatar 1812 km",
+        "circuito": "lusail",
+        "motivo": "guerra no Oriente Médio"
+      },
+      {
+        "evento": "8 Horas do Bahrein",
+        "circuito": "bahrain",
+        "motivo": "guerra no Oriente Médio"
+      }
+    ]
+  },
+  "wec_2027": {
+    "status": "calendario oficial (12/06/2026)",
+    "etapas": [
+      {
+        "r": 1,
+        "evento": "Qatar 1812 km",
+        "circuito": "lusail",
+        "data": "2027-03-27"
+      },
+      {
+        "r": 2,
+        "evento": "6 Horas de Ímola",
+        "circuito": "imola",
+        "data": "2027-04-11"
+      },
+      {
+        "r": 3,
+        "evento": "6 Horas de Silverstone",
+        "circuito": "silverstone",
+        "data": "2027-04-25"
+      },
+      {
+        "r": 4,
+        "evento": "6 Horas de Spa-Francorchamps",
+        "circuito": "spa",
+        "data": "2027-05-15"
+      },
+      {
+        "r": 5,
+        "evento": "24 Horas de Le Mans",
+        "circuito": "le-mans",
+        "data": "2027-06-13"
+      },
+      {
+        "r": 6,
+        "evento": "6 Horas de São Paulo",
+        "circuito": "interlagos",
+        "data": "2027-07-11"
+      },
+      {
+        "r": 7,
+        "evento": "Lone Star Le Mans",
+        "circuito": "cota",
+        "data": "2027-09-12"
+      },
+      {
+        "r": 8,
+        "evento": "6 Horas de Fuji",
+        "circuito": "fuji",
+        "data": "2027-09-26"
+      },
+      {
+        "r": 9,
+        "evento": "8 Horas do Bahrein",
+        "circuito": "bahrain",
+        "data": "2027-11-06"
+      }
+    ]
+  },
+  "h24_2026": {
+    "status": "encerrada",
+    "observacao": "Data = dia da chegada (domingo), como no WEC; o app mostra sábado–domingo. Le Mans também aparece no WEC.",
+    "etapas": [
+      {
+        "r": 1,
+        "evento": "24 Horas de Daytona",
+        "campeonato": "IMSA",
+        "circuito": "daytona",
+        "data": "2026-01-25",
+        "vencedor": "Andlauer · Heinrich · Nasr",
+        "carro": "#7 Porsche Penske Motorsport · Porsche 963"
+      },
+      {
+        "r": 2,
+        "evento": "24 Horas de Nürburgring",
+        "campeonato": "ADAC",
+        "circuito": "nurburgring",
+        "data": "2026-05-17",
+        "vencedor": "Engel · Stolz · Schiller · Martin",
+        "carro": "#80 Winward Racing · Mercedes-AMG GT3"
+      },
+      {
+        "r": 3,
+        "evento": "24 Horas de Fuji",
+        "campeonato": "Super Taikyu",
+        "circuito": "fuji",
+        "data": "2026-06-07",
+        "vencedor": "#23 TKRI Matsunaga Kensetsu AMG",
+        "carro": "Mercedes-AMG GT3 (ST-X)"
+      },
+      {
+        "r": 4,
+        "evento": "24 Horas de Le Mans",
+        "campeonato": "WEC",
+        "circuito": "le-mans",
+        "data": "2026-06-14",
+        "tambem": "WEC",
+        "vencedor": "Conway · Kobayashi · de Vries",
+        "carro": "#7 Toyota Racing · TR010 Hybrid"
+      },
+      {
+        "r": 5,
+        "evento": "24 Horas de Spa",
+        "campeonato": "GT World Challenge / IGTC",
+        "circuito": "spa",
+        "data": "2026-06-28",
+        "vencedor": "Feller · Preining · Buus",
+        "carro": "#80 Lionspeed GP · Porsche 911 GT3 R"
+      },
+      {
+        "r": 6,
+        "evento": "24 Horas de Barcelona",
+        "campeonato": "24H Series",
+        "circuito": "barcelona",
+        "data": "2026-09-20",
+        "vencedor": "Heinemann · Grosse · Renauer · Kikireshko",
+        "carro": "#88 Up2Race · Porsche 911 GT3 R"
+      }
+    ]
+  },
+  "h24_2027": {
+    "status": "datas anunciadas (Fuji ainda não confirmada)",
+    "etapas": [
+      {
+        "r": 1,
+        "evento": "24 Horas de Kyalami",
+        "campeonato": "24H Series",
+        "circuito": "kyalami",
+        "data": "2027-01-10",
+        "nota": "primeira 24 Horas da África (no lugar de Dubai)"
+      },
+      {
+        "r": 2,
+        "evento": "24 Horas de Daytona",
+        "campeonato": "IMSA",
+        "circuito": "daytona",
+        "data": "2027-01-31"
+      },
+      {
+        "r": 3,
+        "evento": "24 Horas de Nürburgring",
+        "campeonato": "ADAC",
+        "circuito": "nurburgring",
+        "data": "2027-05-30"
+      },
+      {
+        "r": 4,
+        "evento": "24 Horas de Fuji",
+        "campeonato": "Super Taikyu",
+        "circuito": "fuji",
+        "data": "2027-06-06",
+        "nota": "data a confirmar (estimada pelo calendário de 2026)"
+      },
+      {
+        "r": 5,
+        "evento": "24 Horas de Le Mans",
+        "campeonato": "WEC",
+        "circuito": "le-mans",
+        "data": "2027-06-13",
+        "tambem": "WEC"
+      },
+      {
+        "r": 6,
+        "evento": "24 Horas de Spa",
+        "campeonato": "GT World Challenge / IGTC",
+        "circuito": "spa",
+        "data": "2027-06-27"
+      },
+      {
+        "r": 7,
+        "evento": "24 Horas de Barcelona",
+        "campeonato": "24H Series",
+        "circuito": "barcelona",
+        "data": "2027-09-12"
+      }
+    ]
+  }
+}

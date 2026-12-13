@@ -1,0 +1,42 @@
+name: Atualizar dados
+on:
+  schedule:
+    - cron: '*/10 * * * *'   # o próprio script decide: 5 min em fim de semana de corrida, 6 h no resto
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: dados
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Estado da última execução
+        uses: actions/cache/restore@v4
+        with:
+          path: estado.json
+          key: estado-${{ github.run_id }}
+          restore-keys: estado-
+      - name: Atualizar
+        env:
+          TRACKBASE_CAL: calendarios.json
+          TRACKBASE_SAIDA: docs/dados/dados.json
+          TRACKBASE_ESTADO: estado.json
+        run: |
+          python3 atualiza.py ${{ github.event_name == 'workflow_dispatch' && '--forcar' || '' }}
+          date -u +%Y-%m-%d > docs/dados/verificado.txt
+      - name: Publicar se mudou
+        run: |
+          git config user.name "trackbase-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/dados
+          git diff --cached --quiet || (git commit -m "dados $(date -u +%Y-%m-%dT%H:%MZ)" && git push)
+      - name: Guardar estado
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: estado.json
+          key: estado-${{ github.run_id }}

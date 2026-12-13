@@ -1,0 +1,217 @@
+{
+ "classes": {
+  "GTP": 11,
+  "LMP2": 13,
+  "GTD Pro": 15,
+  "GTD": 21
+ },
+ "principal": "GTP",
+ "carros": [
+  {
+   "n": "7",
+   "classe": "GTP",
+   "equipe": "Porsche Penske Motorsport",
+   "carro": "Porsche 963",
+   "pilotos": [
+    "Julien Andlauer",
+    "Laurin Heinrich",
+    "Felipe Nasr"
+   ],
+   "geral": "1",
+   "voltas": "705",
+   "tempo": "24:01:20.108",
+   "pos": 1
+  },
+  {
+   "n": "31",
+   "classe": "GTP",
+   "equipe": "Cadillac Whelen",
+   "carro": "Cadillac V-Series.R",
+   "pilotos": [
+    "Jack Aitken",
+    "Earl Bamber",
+    "Frederik Vesti",
+    "Connor Zilisch"
+   ],
+   "geral": "2",
+   "voltas": "705",
+   "tempo": "+1.569",
+   "pos": 2
+  },
+  {
+   "n": "24",
+   "classe": "GTP",
+   "equipe": "BMW M Team WRT",
+   "carro": "BMW M Hybrid V8",
+   "pilotos": [
+    "Robin Frijns",
+    "René Rast",
+    "Sheldon van der Linde",
+    "Dries Vanthoor"
+   ],
+   "geral": "3",
+   "voltas": "705",
+   "tempo": "+21.386",
+   "pos": 3
+  },
+  {
+   "n": "6",
+   "classe": "GTP",
+   "equipe": "Porsche Penske Motorsport",
+   "carro": "Porsche 963",
+   "pilotos": [
+    "Matt Campbell",
+    "Kévin Estre",
+    "Laurens Vanthoor"
+   ],
+   "geral": "4",
+   "voltas": "705",
+   "tempo": "+31.822",
+   "pos": 4
+  },
+  {
+   "n": "93",
+   "classe": "GTP",
+   "equipe": "Meyer Shank Racing with Curb-Agajanian",
+   "carro": "Acura ARX-06",
+   "pilotos": [
+    "Kakunoshin Ohta",
+    "Álex Palou",
+    "Nick Yelloly",
+    "Renger van der Zande"
+   ],
+   "geral": "5",
+   "voltas": "705",
+   "tempo": "+45.677",
+   "pos": 5
+  },
+  {
+   "n": "40",
+   "classe": "GTP",
+   "equipe": "Cadillac Wayne Taylor Racing",
+   "carro": "Cadillac V-Series.R",
+   "pilotos": [
+    "Louis Delétraz",
+    "Colton Herta",
+    "Jordan Taylor"
+   ],
+   "geral": "6",
+   "voltas": "705",
+   "tempo": "+54.017",
+   "pos": 6
+  },
+  {
+   "n": "85",
+   "classe": "GTP",
+   "equipe": "JDC-Miller MotorSports",
+   "carro": "Porsche 963",
+   "pilotos": [
+    "Kaylen Frederick",
+    "Tijmen van der Helm",
+    "Nico Pino"
+   ],
+   "geral": "7",
+   "voltas": "705",
+   "tempo": "+1:10.736",
+   "pos": 7
+  },
+  {
+   "n": "25",
+   "classe": "GTP",
+   "equipe": "BMW M Team WRT",
+   "carro": "BMW M Hybrid V8",
+   "pilotos": [
+    "Philipp Eng",
+    "Kevin Magnussen",
+    "Raffaele Marciello",
+    "Marco Wittmann"
+   ],
+   "geral": "8",
+   "voltas": "705",
+   "tempo": "+1:13.443",
+   "pos": 8
+  },
+  {
+   "n": "60",
+   "classe": "GTP",
+   "equipe": "Meyer Shank Racing with Curb-Agajanian",
+   "carro": "Acura ARX-06",
+   "pilotos": [
+    "A. J. Allmendinger",
+    "Tom Blomqvist",
+    "Colin Braun",
+    "Scott Dixon"
+   ],
+   "geral": "9",
+   "voltas": "705",
+   "tempo": "+1:22.563",
+   "pos": 9
+  },
+  {
+   "n": "23",
+   "classe": "GTP",
+   "equipe": "Aston Martin THOR Team",
+   "carro": "Aston Martin Valkyrie",
+   "pilotos": [
+    "Roman De Angelis",
+    "Ross Gunn",
+    "Alex Riberas",
+    "Marco Sørensen"
+   ],
+   "geral": "31",
+   "voltas": "661",
+   "tempo": "+44 Laps",
+   "pos": 10
+  },
+  {
+   "n": "10",
+   "classe": "GTP",
+   "equipe": "Cadillac Wayne Taylor Racing",
+   "carro": "Cadillac V-Series.R",
+   "pilotos": [
+    "Filipe Albuquerque",
+    "Will Stevens",
+    "Ricky Taylor"
+   ],
+   "geral": "50 / DNF",
+   "voltas": "629",
+   "tempo": "Fire"
+  }
+ ],
+ "modelos": {
+  "GTP": [
+   "Acura ARX-06",
+   "Aston Martin Valkyrie",
+   "BMW M Hybrid V8",
+   "Cadillac V-Series.R",
+   "Porsche 963"
+  ],
+  "LMP2": [
+   "Oreca 07"
+  ],
+  "GTD Pro": [
+   "BMW M4 GT3 Evo",
+   "Chevrolet Corvette Z06 GT3.R",
+   "Ferrari 296 GT3 Evo",
+   "Ford Mustang GT3 Evo",
+   "Lamborghini Huracán GT3 Evo 2",
+   "Lexus RC F GT3",
+   "McLaren 720S GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3.R (992)"
+  ],
+  "GTD": [
+   "Aston Martin Vantage AMR GT3 Evo",
+   "BMW M4 GT3 Evo",
+   "Chevrolet Corvette Z06 GT3.R",
+   "Ferrari 296 GT3 Evo",
+   "Ford Mustang GT3 Evo",
+   "Lamborghini Huracán GT3 Evo 2",
+   "Lexus RC F GT3",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3.R (992)"
+  ]
+ },
+ "fonte": "Wikipédia, \"2026 24 Hours of Daytona\" (CC BY-SA 4.0)",
+ "fonteUrl": "https://en.wikipedia.org/wiki/2026_24_Hours_of_Daytona"
+}

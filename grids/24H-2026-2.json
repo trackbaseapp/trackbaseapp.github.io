@@ -1,0 +1,726 @@
+{
+ "classes": {
+  "SP 9 (GT3)": 41,
+  "SP-X e SP-Pro": 6,
+  "Cup (Porsche)": 28,
+  "SP 10 (GT4)": 13,
+  "SP (especiais)": 21,
+  "V, VT e AT": 29,
+  "Copas BMW": 18,
+  "TCR": 4
+ },
+ "principal": "SP 9 (GT3)",
+ "carros": [
+  {
+   "n": "80",
+   "classe": "SP 9 Pro",
+   "equipe": "Mercedes-AMG Team Ravenol",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Maro Engel",
+    "Maxime Martin",
+    "Fabian Schiller",
+    "Luca Stolz"
+   ],
+   "geral": "1",
+   "voltas": "156",
+   "tempo": "24:05:27,664 h",
+   "pos": 1
+  },
+  {
+   "n": "34",
+   "classe": "SP 9 Pro",
+   "equipe": "natural elements by Walkenhorst Motorsport",
+   "carro": "Aston Martin Vantage AMR GT3 Evo",
+   "pilotos": [
+    "Mattia Drudi",
+    "Christian Krognes",
+    "Nicki Thiim",
+    "Felipe Fernández Laser"
+   ],
+   "geral": "2",
+   "voltas": "156",
+   "tempo": "+ 2:28,750 min",
+   "pos": 2
+  },
+  {
+   "n": "99",
+   "classe": "SP 9 Pro",
+   "equipe": "Rowe Racing",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Dan Harper",
+    "Max Hesse",
+    "Sheldon van der Linde",
+    "Dries Vanthoor"
+   ],
+   "geral": "3",
+   "voltas": "156",
+   "tempo": "+ 2:46,074 min",
+   "pos": 3
+  },
+  {
+   "n": "24",
+   "classe": "SP 9 Pro",
+   "equipe": "Lionspeed GP",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Ricardo Feller",
+    "Laurin Heinrich",
+    "Laurens Vanthoor"
+   ],
+   "geral": "5",
+   "voltas": "156",
+   "tempo": "+ 7:50,506 min",
+   "pos": 4
+  },
+  {
+   "n": "54",
+   "classe": "SP 9 Pro",
+   "equipe": "Dinamic GT",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Bastian Buus",
+    "Michael Christensen",
+    "Loek Hartog",
+    "Joel Sturm"
+   ],
+   "geral": "6",
+   "voltas": "155",
+   "tempo": "+ 1 Runde",
+   "pos": 5
+  },
+  {
+   "n": "67",
+   "classe": "SP 9 Pro",
+   "equipe": "HRT Ford Racing",
+   "carro": "Ford Mustang GT3 Evo",
+   "pilotos": [
+    "Christopher Mies",
+    "Dennis Olsen",
+    "Frank Stippler",
+    "Frédéric Vervisch"
+   ],
+   "geral": "7",
+   "voltas": "155",
+   "tempo": "+ 1 Runde",
+   "pos": 6
+  },
+  {
+   "n": "77",
+   "classe": "SP 9 Pro",
+   "equipe": "Schubert Motorsport",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Philipp Eng",
+    "Robin Frijns",
+    "Charles Weerts",
+    "Marco Wittmann"
+   ],
+   "geral": "8",
+   "voltas": "154",
+   "tempo": "+ 2 Runden",
+   "pos": 7
+  },
+  {
+   "n": "48",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "48LOSCH Motorsport by Black Falcon",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Daan Arrow (Pijl)",
+    "Patrick Assenheimer",
+    "Tobias Müller",
+    "Dylan Pereira"
+   ],
+   "geral": "9",
+   "voltas": "154",
+   "tempo": "+ 2 Runden",
+   "pos": 8
+  },
+  {
+   "n": "18",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Lionspeed GP",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Jake Hill",
+    "Max Hofer",
+    "Patrick Kolb",
+    "Kyle Tilley"
+   ],
+   "geral": "10",
+   "voltas": "153",
+   "tempo": "+ 3 Runden",
+   "pos": 9
+  },
+  {
+   "n": "123",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Mühlner Motorsport",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Alex Brundle",
+    "Ben Bünnagel",
+    "Martin Rump"
+   ],
+   "geral": "11",
+   "voltas": "153",
+   "tempo": "+ 3 Runden",
+   "pos": 10
+  },
+  {
+   "n": "30",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Hankook Competition",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Roelof Bruins",
+    "Steven Cho",
+    "Jongkyum Kim",
+    "Marco Seefried"
+   ],
+   "geral": "12",
+   "voltas": "151",
+   "tempo": "+ 5 Runden",
+   "pos": 11
+  },
+  {
+   "n": "4",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Goroyan RT by Car Collection",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Nathanaël Berthon",
+    "Alex Fontana",
+    "Artur Goroyan",
+    "Oleg Kvitka"
+   ],
+   "geral": "13",
+   "voltas": "150",
+   "tempo": "+ 6 Runden",
+   "pos": 12
+  },
+  {
+   "n": "86",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "High Class Racing",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Anders Fjordbach",
+    "Harry King",
+    "Kerong Li",
+    "Leo Ye Hongli"
+   ],
+   "geral": "14",
+   "voltas": "150",
+   "tempo": "+ 6 Runden",
+   "pos": 13
+  },
+  {
+   "n": "69",
+   "classe": "SP 9 Pro",
+   "equipe": "Dörr Motorsport",
+   "carro": "McLaren 720S GT3 Evo",
+   "pilotos": [
+    "Ben Dörr",
+    "Timo Glock",
+    "Marvin Kirchhöfer",
+    "Timo Scheider"
+   ],
+   "geral": "15",
+   "voltas": "150",
+   "tempo": "+ 6 Runden",
+   "pos": 14
+  },
+  {
+   "n": "32",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Toyo Tires with Ring Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Andreas Gülden",
+    "Yuichi Nakayama",
+    "Tim Sandtler"
+   ],
+   "geral": "16",
+   "voltas": "149",
+   "tempo": "+ 7 Runden",
+   "pos": 15
+  },
+  {
+   "n": "5",
+   "classe": "SP 9 Am",
+   "equipe": "Black Falcon Team EAE",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Thomas Kiefer",
+    "Mustafa Mehmet Kaya",
+    "Gabriele Piana",
+    "Mike Stursberg"
+   ],
+   "geral": "19",
+   "voltas": "147",
+   "tempo": "+ 9 Runden",
+   "pos": 16
+  },
+  {
+   "n": "71",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Juta Racing",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Otto Blank",
+    "Björn Grossmann",
+    "Christer Jöns",
+    "Pierre Kaffer"
+   ],
+   "geral": "22",
+   "voltas": "143",
+   "tempo": "+ 13 Runden",
+   "pos": 17
+  },
+  {
+   "n": "3",
+   "classe": "SP 9 Pro",
+   "equipe": "Mercedes-AMG Team Verstappen Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Lucas Auer",
+    "Jules Gounon",
+    "Daniel Juncadella",
+    "Max Verstappen"
+   ],
+   "geral": "36",
+   "voltas": "135",
+   "tempo": "+ 21 Runden",
+   "pos": 18
+  },
+  {
+   "n": "40",
+   "classe": "SP 9 Am",
+   "equipe": "W.I.S. Racing Team powered by Koopman Racing",
+   "carro": "BMW Z4 GT3",
+   "pilotos": [
+    "Juan Carlos Carmona",
+    "Michael Funke",
+    "Peter Posavac",
+    "Volker Strycek"
+   ],
+   "geral": "98",
+   "voltas": "109",
+   "tempo": "+ 47 Runden",
+   "pos": 19
+  },
+  {
+   "n": "11",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "SR Motorsport by Schnitzelalm",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Philip Ellis",
+    "Jannes Fittje",
+    "Jay Mo Härtling",
+    "Kenneth Heyer"
+   ],
+   "geral": "100",
+   "voltas": "108",
+   "tempo": "+ 48 Runden",
+   "pos": 20
+  },
+  {
+   "n": "36",
+   "classe": "SP 9 Am",
+   "equipe": "Saugmotoren Motorsport",
+   "carro": "BMW Z4 GT3",
+   "pilotos": [
+    "Valentin Lachenmayer",
+    "Julian Reeh",
+    "Christian Scherer",
+    "Henry Walkenhorst"
+   ],
+   "geral": "105",
+   "voltas": "95",
+   "tempo": "+ 61 Runden",
+   "pos": 21
+  },
+  {
+   "n": "55",
+   "classe": "SP 9 Pro",
+   "equipe": "Dinamic GT",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Michele Beretta",
+    "Alessandro Ghiretti",
+    "Loek Hartog",
+    "Joel Sturm"
+   ],
+   "geral": "DNF",
+   "voltas": "149",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "130",
+   "classe": "SP 9 Pro",
+   "equipe": "Schaeffler Team Abt",
+   "carro": "Lamborghini Huracán GT3 Evo 2",
+   "pilotos": [
+    "Marco Mapelli",
+    "Nicky Catsburg",
+    "Nick Yelloly"
+   ],
+   "geral": "DNF",
+   "voltas": "128",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "8",
+   "classe": "SP 9 Am",
+   "equipe": "Juta Racing",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Elia Erhart",
+    "Vasilii Selivanov",
+    "Alexey Veremenko"
+   ],
+   "geral": "DNF",
+   "voltas": "123",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "26",
+   "classe": "SP 9 Pro",
+   "equipe": "PROsport Racing Team Bilstein",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Marek Böckmann",
+    "Adam Christodoulou",
+    "Mikaël Grenier",
+    "Chris Lulham"
+   ],
+   "geral": "DNF",
+   "voltas": "115",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "37",
+   "classe": "SP 9 Am",
+   "equipe": "PROsport Racing",
+   "carro": "Aston Martin Vantage AMR GT3",
+   "pilotos": [
+    "Guido Dumarey",
+    "Christian Konnerth",
+    "Markus Lönnroth",
+    "Tobias Wahl"
+   ],
+   "geral": "DNF",
+   "voltas": "92",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "7",
+   "classe": "SP 9 Pro",
+   "equipe": "Konrad Motorsport",
+   "carro": "Lamborghini Huracán GT3 Evo 2",
+   "pilotos": [
+    "Christian Engelhart",
+    "Pawel Lefterow",
+    "Maximilian Paul",
+    "Patricija Stalidzane"
+   ],
+   "geral": "DNF",
+   "voltas": "69",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "17",
+   "classe": "SP 9 Pro",
+   "equipe": "Dunlop Motorsport",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Julien Andlauer",
+    "Dorian Boccolacci",
+    "Nico Menzel",
+    "Alessio Picariello"
+   ],
+   "geral": "DNF",
+   "voltas": "62",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "65",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "HRT Ford Racing",
+   "carro": "Ford Mustang GT3 Evo",
+   "pilotos": [
+    "Colin Caresani",
+    "Hubert Haupt",
+    "Vincent Kolb",
+    "David Schumacher"
+   ],
+   "geral": "DNF",
+   "voltas": "60",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "39",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Walkenhorst Motorsport",
+   "carro": "Aston Martin Vantage AMR GT3 Evo",
+   "pilotos": [
+    "Anders Buchardt",
+    "Nico Hantke",
+    "Mex Jansen",
+    "Henry Walkenhorst"
+   ],
+   "geral": "DNF",
+   "voltas": "59",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "44",
+   "classe": "SP 9 Pro",
+   "equipe": "Falken Motorsports",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Klaus Bachler",
+    "Tim Heinemann",
+    "Sven Müller",
+    "Morris Schuring"
+   ],
+   "geral": "DNF",
+   "voltas": "53",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "1",
+   "classe": "SP 9 Pro",
+   "equipe": "Rowe Racing",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Augusto Farfus",
+    "Raffaele Marciello",
+    "Jordan Pepper",
+    "Kelvin van der Linde"
+   ],
+   "geral": "DNF",
+   "voltas": "49",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "33",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Krämer Racing",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Christopher Brück",
+    "Michele Di Martino",
+    "Fidel Leib",
+    "Tobias Vazquez-Garcia"
+   ],
+   "geral": "DNF",
+   "voltas": "35",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "786",
+   "classe": "SP 9 Am",
+   "equipe": "Renazzo Motorsport",
+   "carro": "Lamborghini Huracán GT3 Evo 2",
+   "pilotos": [
+    "Christoph Breuer",
+    "Thomas Mutsch",
+    "Kiki Sak Nana",
+    "Dieter Schmidtmann"
+   ],
+   "geral": "DNF",
+   "voltas": "26",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "911",
+   "classe": "SP 9 Pro",
+   "equipe": "Manthey Racing",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Kévin Estre",
+    "Ayhancan Güven",
+    "Thomas Preining",
+    "Matt Campbell"
+   ],
+   "geral": "DNF",
+   "voltas": "24",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "64",
+   "classe": "SP 9 Pro",
+   "equipe": "HRT Ford Racing",
+   "carro": "Ford Mustang GT3 Evo",
+   "pilotos": [
+    "Arjun Maini",
+    "Fabio Scherer",
+    "David Schumacher",
+    "Frank Stippler"
+   ],
+   "geral": "DNF",
+   "voltas": "24",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "16",
+   "classe": "SP 9 Pro",
+   "equipe": "Scherer Sport PHX",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Ben Green",
+    "Christopher Haase",
+    "Alexander Sims"
+   ],
+   "geral": "DNF",
+   "voltas": "16",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "47",
+   "classe": "SP 9 Pro",
+   "equipe": "KCMG",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Nirei Fukuzumi",
+    "Naoya Gamou",
+    "Jesse Krohn",
+    "David Pittard"
+   ],
+   "geral": "DNF",
+   "voltas": "15",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "45",
+   "classe": "SP 9 Pro",
+   "equipe": "Realize Kondo Racing with Rinaldi",
+   "carro": "Ferrari 296 GT3 Evo",
+   "pilotos": [
+    "Dennis Marschall",
+    "Thomas Neubauer",
+    "David Perel",
+    "Thierry Vermeulen"
+   ],
+   "geral": "DNF",
+   "voltas": "14",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "35",
+   "classe": "SP 9 Pro-Am",
+   "equipe": "Walkenhorst Motorsport",
+   "carro": "Aston Martin Vantage AMR GT3 Evo",
+   "pilotos": [
+    "Stefan Aust",
+    "Felipe Fernández Laser",
+    "Dennis Fetzer",
+    "Mateo Villagómez"
+   ],
+   "geral": "DNF",
+   "voltas": "3",
+   "tempo": "Did not finish"
+  },
+  {
+   "n": "84",
+   "classe": "SP 9 Pro",
+   "equipe": "Red Bull Team Abt",
+   "carro": "Lamborghini Huracán GT3 Evo 2",
+   "pilotos": [
+    "Mirko Bortolotti",
+    "Luca Engstler",
+    "Patric Niederhauser"
+   ],
+   "geral": "DSQ",
+   "voltas": "156",
+   "tempo": "Disqualified"
+  }
+ ],
+ "modelos": {
+  "SP 9 (GT3)": [
+   "Aston Martin Vantage AMR GT3",
+   "Aston Martin Vantage AMR GT3 Evo",
+   "Audi R8 LMS Evo II",
+   "BMW M4 GT3 Evo",
+   "BMW Z4 GT3",
+   "Ferrari 296 GT3 Evo",
+   "Ford Mustang GT3 Evo",
+   "Lamborghini Huracán GT3 Evo 2",
+   "McLaren 720S GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ],
+  "SP-X e SP-Pro": [
+   "BMW M3 Touring 24H",
+   "KTM X-Bow GTX",
+   "Mercedes 190E HWA EVO.R",
+   "Porsche 992 GT3 Cup MR"
+  ],
+  "Cup (Porsche)": [
+   "Porsche 718 Cayman GT4 Clubsport",
+   "Porsche 718 Cayman GT4 RS Clubsport",
+   "Porsche 911 GT3 Cup (992.1)"
+  ],
+  "SP 10 (GT4)": [
+   "Aston Martin Vantage AMR GT4",
+   "BMW M4 GT4 (G82)",
+   "BMW M4 GT4 Evo (G82)",
+   "Mercedes-AMG GT4",
+   "Porsche 718 Cayman GT4 RS Clubsport",
+   "Toyota GR Supra GT4 Evo2"
+  ],
+  "SP (especiais)": [
+   "Audi RS 3 LMS TCR (2017)",
+   "Audi TT RS",
+   "BMW 318ti",
+   "BMW 346C",
+   "Bitter Corsa",
+   "Cupra León TCR",
+   "Dacia Logan",
+   "Hyundai Elantra N1 RP",
+   "McLaren Artura Trophy Evo",
+   "Porsche 718 Cayman GT4 RS Clubsport",
+   "Porsche 991 GT3 II Cup",
+   "Subaru WRX STI GT N24",
+   "Toyota GR Yaris DAT Concept",
+   "Volkswagen Golf GTI Clubsport 24h",
+   "Volkswagen Golf GTI TCR"
+  ],
+  "V, VT e AT": [
+   "Audi R8 LMS Evo II",
+   "Audi S3 Saloon (8Y)",
+   "BMW 328i (F30)",
+   "BMW 330i (G20)",
+   "Cupra Leon KL",
+   "Porsche 911 (992) GT3 Cup",
+   "Porsche 911 Carrera",
+   "Porsche 911 GT3 Cup (992.1)",
+   "Porsche Cayman CM12",
+   "Porsche Cayman CM12 !!!",
+   "Porsche Cayman CQ11",
+   "Porsche Cayman GTS",
+   "Porsche Cayman S",
+   "Toyota GR Supra (A90)",
+   "Volkswagen Golf GTI",
+   "Volkswagen Scirocco"
+  ],
+  "Copas BMW": [
+   "BMW 325i Racing (E90)",
+   "BMW M2 Racing (G87)",
+   "BMW M240i Racing (F22)"
+  ],
+  "TCR": [
+   "Audi RS 3 LMS TCR (2021)",
+   "Cupra Leon Competición TCR",
+   "Hyundai Elantra N TCR (2024)",
+   "Volkswagen Golf GTI TCR"
+  ]
+ },
+ "fonte": "Wikipédia alemã, \"24-Stunden-Rennen auf dem Nürburgring 2026\" (CC BY-SA 4.0)",
+ "fonteUrl": "https://de.wikipedia.org/wiki/24-Stunden-Rennen_auf_dem_N%C3%BCrburgring_2026"
+}

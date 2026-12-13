@@ -1,0 +1,324 @@
+{
+ "classes": {
+  "Pro": 18,
+  "Gold": 8,
+  "Silver": 17,
+  "Bronze": 16,
+  "Pro-Am": 10
+ },
+ "principal": "Pro",
+ "carros": [
+  {
+   "n": "80",
+   "classe": "Pro",
+   "equipe": "Lionspeed GP",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Bastian Buus",
+    "Ricardo Feller",
+    "Thomas Preining"
+   ],
+   "geral": "1",
+   "voltas": "541",
+   "tempo": "24:00:51.689",
+   "pos": 1
+  },
+  {
+   "n": "48",
+   "classe": "Pro",
+   "equipe": "Mercedes-AMG Team Mann-Filter",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Lucas Auer",
+    "Maro Engel",
+    "Luca Stolz"
+   ],
+   "geral": "2",
+   "voltas": "541",
+   "tempo": "+12.288",
+   "pos": 2
+  },
+  {
+   "n": "51",
+   "classe": "Pro",
+   "equipe": "AF Corse",
+   "carro": "Ferrari 296 GT3 Evo",
+   "pilotos": [
+    "Tommaso Mosca",
+    "Nicklas Nielsen",
+    "Alessio Rovera"
+   ],
+   "geral": "3",
+   "voltas": "541",
+   "tempo": "+12.938",
+   "pos": 3
+  },
+  {
+   "n": "22",
+   "classe": "Pro",
+   "equipe": "Schumacher CLRT",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Matt Campbell",
+    "Ayhancan Güven",
+    "Frédéric Makowiecki"
+   ],
+   "geral": "4",
+   "voltas": "541",
+   "tempo": "+13.721",
+   "pos": 4
+  },
+  {
+   "n": "50",
+   "classe": "Pro",
+   "equipe": "AF Corse",
+   "carro": "Ferrari 296 GT3 Evo",
+   "pilotos": [
+    "Sean Gelael",
+    "Arthur Leclerc",
+    "Lilou Wadoux"
+   ],
+   "geral": "5",
+   "voltas": "541",
+   "tempo": "+31.899",
+   "pos": 5
+  },
+  {
+   "n": "46",
+   "classe": "Pro",
+   "equipe": "Team WRT",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Dan Harper",
+    "Max Hesse",
+    "Valentino Rossi"
+   ],
+   "geral": "6",
+   "voltas": "541",
+   "tempo": "+1:17.484",
+   "pos": 6
+  },
+  {
+   "n": "34",
+   "classe": "Pro",
+   "equipe": "natural elements by Walkenhorst Motorsport",
+   "carro": "Aston Martin Vantage AMR GT3 Evo",
+   "pilotos": [
+    "Henrique Chaves",
+    "Jamie Day",
+    "Christian Krognes"
+   ],
+   "geral": "7",
+   "voltas": "541",
+   "tempo": "+1:29.169",
+   "pos": 7
+  },
+  {
+   "n": "2",
+   "classe": "Pro",
+   "equipe": "Boutsen VDS",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Dorian Boccolacci",
+    "Alessio Picariello",
+    "Morris Schuring"
+   ],
+   "geral": "8",
+   "voltas": "541",
+   "tempo": "+2:01.813",
+   "pos": 8
+  },
+  {
+   "n": "98",
+   "classe": "Pro",
+   "equipe": "ROWE Racing",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Jake Dennis",
+    "Augusto Farfus",
+    "Raffaele Marciello"
+   ],
+   "geral": "9",
+   "voltas": "540",
+   "tempo": "+1 Lap",
+   "pos": 9
+  },
+  {
+   "n": "32",
+   "classe": "Pro",
+   "equipe": "Team WRT",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Jordan Pepper",
+    "Kelvin van der Linde",
+    "Charles Weerts"
+   ],
+   "geral": "12",
+   "voltas": "539",
+   "tempo": "+2 Laps",
+   "pos": 10
+  },
+  {
+   "n": "96",
+   "classe": "Pro",
+   "equipe": "Rutronik Racing",
+   "carro": "Lamborghini Temerario GT3",
+   "pilotos": [
+    "Luca Engstler",
+    "Marco Mapelli",
+    "Patric Niederhauser"
+   ],
+   "geral": "19",
+   "voltas": "537",
+   "tempo": "+4 Laps",
+   "pos": 11
+  },
+  {
+   "n": "3",
+   "classe": "Pro",
+   "equipe": "Mercedes-AMG Team Verstappen Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Jules Gounon",
+    "Daniel Juncadella",
+    "Chris Lulham"
+   ],
+   "geral": "DNF",
+   "voltas": "373",
+   "tempo": "Overheating"
+  },
+  {
+   "n": "7",
+   "classe": "Pro",
+   "equipe": "Comtoyou Racing",
+   "carro": "Aston Martin Vantage AMR GT3 Evo",
+   "pilotos": [
+    "Mattia Drudi",
+    "Marco Sørensen",
+    "Nicki Thiim"
+   ],
+   "geral": "DNF",
+   "voltas": "320",
+   "tempo": "Suspension"
+  },
+  {
+   "n": "17",
+   "classe": "Pro",
+   "equipe": "Mercedes-AMG Team GetSpeed",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Maximilian Götz",
+    "Maxime Martin",
+    "Fabian Schiller"
+   ],
+   "geral": "DNF",
+   "voltas": "70",
+   "tempo": "Collision damage"
+  },
+  {
+   "n": "59",
+   "classe": "Pro",
+   "equipe": "Garage 59",
+   "carro": "McLaren 720S GT3 Evo",
+   "pilotos": [
+    "Marvin Kirchhöfer",
+    "Joseph Loake",
+    "Dean Macdonald"
+   ],
+   "geral": "DNF",
+   "voltas": "140",
+   "tempo": "Brakes"
+  },
+  {
+   "n": "63",
+   "classe": "Pro",
+   "equipe": "TGI Team by GRT",
+   "carro": "Lamborghini Temerario GT3",
+   "pilotos": [
+    "Mirko Bortolotti",
+    "Maximilian Paul",
+    "Franck Perera"
+   ],
+   "geral": "DNF",
+   "voltas": "144",
+   "tempo": "Engine"
+  },
+  {
+   "n": "64",
+   "classe": "Pro",
+   "equipe": "HRT Ford Racing",
+   "carro": "Ford Mustang GT3 Evo",
+   "pilotos": [
+    "Thomas Drouet",
+    "Arjun Maini",
+    "Fabio Scherer"
+   ],
+   "geral": "DNF",
+   "voltas": "348",
+   "tempo": "Gearbox"
+  },
+  {
+   "n": "84",
+   "classe": "Pro",
+   "equipe": "Eastalent Racing",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Christopher Haase",
+    "Simon Reicher",
+    "Markus Winkelhock"
+   ],
+   "geral": "DNF",
+   "voltas": "233",
+   "tempo": "Accident"
+  }
+ ],
+ "fonte": "Wikipédia, \"2026 24 Hours of Spa\" (CC BY-SA 4.0)",
+ "fonteUrl": "https://en.wikipedia.org/wiki/2026_24_Hours_of_Spa",
+ "modelos": {
+  "Pro": [
+   "Aston Martin Vantage AMR GT3 Evo",
+   "Audi R8 LMS Evo II",
+   "BMW M4 GT3 Evo",
+   "Ferrari 296 GT3 Evo",
+   "Ford Mustang GT3 Evo",
+   "Lamborghini Temerario GT3",
+   "McLaren 720S GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ],
+  "Bronze": [
+   "Aston Martin Vantage AMR GT3 Evo",
+   "Audi R8 LMS Evo II",
+   "BMW M4 GT3 Evo",
+   "Ferrari 296 GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ],
+  "Gold": [
+   "Audi R8 LMS Evo II",
+   "BMW M4 GT3 Evo",
+   "Chevrolet Corvette Z06 GT3.R",
+   "Ferrari 296 GT3 Evo",
+   "McLaren 720S GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ],
+  "Silver": [
+   "Aston Martin Vantage AMR GT3 Evo",
+   "Audi R8 LMS Evo II",
+   "BMW M4 GT3 Evo",
+   "Ferrari 296 GT3 Evo",
+   "Ford Mustang GT3 Evo",
+   "McLaren 720S GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ],
+  "Pro-Am": [
+   "Aston Martin Vantage AMR GT3 Evo",
+   "Audi R8 LMS Evo II",
+   "Chevrolet Corvette Z06 GT3.R",
+   "Ferrari 296 GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ]
+ }
+}

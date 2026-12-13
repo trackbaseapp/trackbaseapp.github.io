@@ -1,0 +1,166 @@
+{
+ "classes": {
+  "ST-X": 7,
+  "ST-Z": 10,
+  "ST-TCR": 2,
+  "ST-USA": 1,
+  "ST-Q": 4,
+  "ST-1": 2,
+  "ST-2": 8,
+  "ST-3": 2,
+  "ST-4": 10,
+  "ST-5": 14
+ },
+ "principal": "ST-X",
+ "carros": [
+  {
+   "n": "23",
+   "classe": "ST-X",
+   "equipe": "TKRI",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "\"Daisuke\"",
+    "Tatsuya Kataoka",
+    "Yuhki Nakayama",
+    "Yuya Motojima"
+   ],
+   "pos": 1,
+   "destaque": "Vencedor geral"
+  },
+  {
+   "n": "31",
+   "classe": "ST-X",
+   "equipe": "apr",
+   "carro": "Lexus RC F GT3",
+   "pilotos": [
+    "Ryo Ogawa",
+    "Koki Saga",
+    "Hiroaki Nagai",
+    "Naoya Gamou",
+    "Hideki Nagai",
+    "Sena Sakaguchi"
+   ]
+  },
+  {
+   "n": "33",
+   "classe": "ST-X",
+   "equipe": "Craft-Bamboo Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Adderly Fong",
+    "Sun Jingzu",
+    "Jeffrey Lee",
+    "Jayden Ojeda",
+    "Tom Kalender"
+   ]
+  },
+  {
+   "n": "44",
+   "classe": "ST-X",
+   "equipe": "Team Pop Race",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Marchy Lee",
+    "Andy Yan",
+    "Ho-Pin Tung",
+    "Daigo Saito"
+   ]
+  },
+  {
+   "n": "81",
+   "classe": "ST-X",
+   "equipe": "GTNET MotorSports",
+   "carro": "Nissan GT-R Nismo GT3",
+   "pilotos": [
+    "Ryuichiro Ohyagi",
+    "Natsu Sakaguchi",
+    "Kohei Tokumasu",
+    "Kiyoto Fujinami",
+    "Iori Kimura"
+   ]
+  },
+  {
+   "n": "182",
+   "classe": "ST-X",
+   "equipe": "Hitotsuyama Racing (R Zero Racing)",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Masashi Fujii",
+    "Sean Walkinshaw",
+    "\"Fuzzy\"",
+    "Yuki Fujii",
+    "Hiroyuki Yamamoto",
+    "Mark Sekiya"
+   ]
+  },
+  {
+   "n": "777",
+   "classe": "ST-X",
+   "equipe": "D'station Racing",
+   "carro": "Ferrari 296 GT3 Evo",
+   "pilotos": [
+    "Satoshi Hoshino",
+    "Tomonobu Fujii",
+    "Yu Kanamaru",
+    "Tsubasa Kondo"
+   ]
+  }
+ ],
+ "modelos": {
+  "ST-X": [
+   "Ferrari 296 GT3 Evo",
+   "Lexus RC F GT3",
+   "Mercedes-AMG GT3 Evo",
+   "Nissan GT-R Nismo GT3"
+  ],
+  "ST-Z": [
+   "Audi R8 LMS GT4 Evo",
+   "Mercedes-AMG GT4",
+   "Nissan Z Nismo GT4",
+   "Porsche 718 Cayman GT4 RS Clubsport",
+   "Toyota GR Supra GT4 Evo",
+   "Toyota GR Supra GT4 Evo2"
+  ],
+  "ST-TCR": [
+   "Audi RS 3 LMS TCR (2017)",
+   "Cupra León TCR"
+  ],
+  "ST-USA": [
+   "Ford Mustang Dark Horse R"
+  ],
+  "ST-Q": [
+   "Subaru High Performance X Version II",
+   "Toyota GR Yaris DAT Racing Concept",
+   "Toyota GR Yaris M Concept",
+   "Toyota GR86 Future FR Concept (Rd.6)"
+  ],
+  "ST-1": [
+   "KTM X-Bow GTX",
+   "Porsche 911 GT3 Cup (992)"
+  ],
+  "ST-2": [
+   "Honda Civic Type R (FL5)",
+   "Mitsubishi Lancer Evolution X (CZ4A)",
+   "Toyota GR Yaris (GXPA16)"
+  ],
+  "ST-3": [
+   "BMW M2 Racing",
+   "Lexus RC 350 (GSC10)"
+  ],
+  "ST-4": [
+   "Mazda Roadster (NC)",
+   "Mazda Roadster RF (NDERC)",
+   "Suzuki Swift Sport (ZC33S)",
+   "Toyota GR86 (ZN8)"
+  ],
+  "ST-5": [
+   "Honda Fit3 RS (GK5)",
+   "Honda Fit4 RS (GS4)",
+   "Mazda Demio (DE5FS)",
+   "Mazda Roadster (ND5RC)"
+  ]
+ },
+ "fonte": "Wikipédia, \"2026 Super Taikyu Series\" (CC BY-SA 4.0)",
+ "fonteUrl": "https://en.wikipedia.org/wiki/2026_Super_Taikyu_Series",
+ "parcial": "A fonte publica só o vencedor de cada classe; as demais posições ainda não estão disponíveis."
+}

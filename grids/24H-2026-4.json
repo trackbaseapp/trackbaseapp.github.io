@@ -1,0 +1,308 @@
+{
+ "classes": {
+  "Hypercar": 18,
+  "LMP2": 10,
+  "LMP2 Pro-Am": 9,
+  "LMGT3": 25
+ },
+ "principal": "Hypercar",
+ "carros": [
+  {
+   "n": "7",
+   "classe": "Hypercar",
+   "equipe": "Toyota Racing",
+   "carro": "Toyota TR010 Hybrid",
+   "pilotos": [
+    "Mike Conway",
+    "Kamui Kobayashi",
+    "Nyck de Vries"
+   ],
+   "geral": "1",
+   "voltas": "381",
+   "tempo": "24:03:01.030",
+   "pos": 1
+  },
+  {
+   "n": "20",
+   "classe": "Hypercar",
+   "equipe": "BMW M Team WRT",
+   "carro": "BMW M Hybrid V8",
+   "pilotos": [
+    "Robin Frijns",
+    "René Rast",
+    "Sheldon van der Linde"
+   ],
+   "geral": "2",
+   "voltas": "381",
+   "tempo": "+10.913",
+   "pos": 2
+  },
+  {
+   "n": "8",
+   "classe": "Hypercar",
+   "equipe": "Toyota Racing",
+   "carro": "Toyota TR010 Hybrid",
+   "pilotos": [
+    "Sébastien Buemi",
+    "Brendon Hartley",
+    "Ryō Hirakawa"
+   ],
+   "geral": "3",
+   "voltas": "381",
+   "tempo": "+20.417",
+   "pos": 3
+  },
+  {
+   "n": "12",
+   "classe": "Hypercar",
+   "equipe": "Cadillac Hertz Team Jota",
+   "carro": "Cadillac V-Series.R",
+   "pilotos": [
+    "Louis Delétraz",
+    "Norman Nato",
+    "Will Stevens"
+   ],
+   "geral": "4",
+   "voltas": "381",
+   "tempo": "+32.381",
+   "pos": 4
+  },
+  {
+   "n": "51",
+   "classe": "Hypercar",
+   "equipe": "Ferrari AF Corse",
+   "carro": "Ferrari 499P",
+   "pilotos": [
+    "James Calado",
+    "Antonio Giovinazzi",
+    "Alessandro Pier Guidi"
+   ],
+   "geral": "5",
+   "voltas": "381",
+   "tempo": "+2:22.423",
+   "pos": 5
+  },
+  {
+   "n": "35",
+   "classe": "Hypercar",
+   "equipe": "Alpine Endurance Team",
+   "carro": "Alpine A424",
+   "pilotos": [
+    "António Félix da Costa",
+    "Ferdinand Habsburg",
+    "Charles Milesi"
+   ],
+   "geral": "6",
+   "voltas": "381",
+   "tempo": "+2:30.205",
+   "pos": 6
+  },
+  {
+   "n": "83",
+   "classe": "Hypercar",
+   "equipe": "AF Corse",
+   "carro": "Ferrari 499P",
+   "pilotos": [
+    "Phil Hanson",
+    "Robert Kubica",
+    "Yifei Ye"
+   ],
+   "geral": "7",
+   "voltas": "381",
+   "tempo": "+2:35.573",
+   "pos": 7
+  },
+  {
+   "n": "007",
+   "classe": "Hypercar",
+   "equipe": "Aston Martin THOR Team",
+   "carro": "Aston Martin Valkyrie",
+   "pilotos": [
+    "Tom Gamble",
+    "Ross Gunn",
+    "Harry Tincknell"
+   ],
+   "geral": "8",
+   "voltas": "379",
+   "tempo": "+2 Laps",
+   "pos": 8
+  },
+  {
+   "n": "101",
+   "classe": "Hypercar",
+   "equipe": "Cadillac WTR",
+   "carro": "Cadillac V-Series.R",
+   "pilotos": [
+    "Filipe Albuquerque",
+    "Jordan Taylor",
+    "Ricky Taylor"
+   ],
+   "geral": "9",
+   "voltas": "379",
+   "tempo": "+2 Laps",
+   "pos": 9
+  },
+  {
+   "n": "36",
+   "classe": "Hypercar",
+   "equipe": "Alpine Endurance Team",
+   "carro": "Alpine A424",
+   "pilotos": [
+    "Jules Gounon",
+    "Frédéric Makowiecki",
+    "Victor Martins"
+   ],
+   "geral": "10",
+   "voltas": "379",
+   "tempo": "+2 Laps",
+   "pos": 10
+  },
+  {
+   "n": "94",
+   "classe": "Hypercar",
+   "equipe": "Peugeot TotalEnergies",
+   "carro": "Peugeot 9X8",
+   "pilotos": [
+    "Loïc Duval",
+    "Malthe Jakobsen",
+    "Théo Pourchaire"
+   ],
+   "geral": "11",
+   "voltas": "377",
+   "tempo": "+4 Laps",
+   "pos": 11
+  },
+  {
+   "n": "93",
+   "classe": "Hypercar",
+   "equipe": "Peugeot TotalEnergies",
+   "carro": "Peugeot 9X8",
+   "pilotos": [
+    "Nick Cassidy",
+    "Paul di Resta",
+    "Stoffel Vandoorne"
+   ],
+   "geral": "12",
+   "voltas": "376",
+   "tempo": "+5 Laps",
+   "pos": 12
+  },
+  {
+   "n": "19",
+   "classe": "Hypercar",
+   "equipe": "Genesis Magma Racing",
+   "carro": "Genesis GMR-001",
+   "pilotos": [
+    "Paul-Loup Chatin",
+    "Mathieu Jaminet",
+    "Daniel Juncadella"
+   ],
+   "geral": "13",
+   "voltas": "372",
+   "tempo": "+9 Laps",
+   "pos": 13
+  },
+  {
+   "n": "009",
+   "classe": "Hypercar",
+   "equipe": "Aston Martin THOR Team",
+   "carro": "Aston Martin Valkyrie",
+   "pilotos": [
+    "Roman De Angelis",
+    "Alex Riberas",
+    "Marco Sørensen"
+   ],
+   "geral": "14",
+   "voltas": "372",
+   "tempo": "+9 Laps",
+   "pos": 14
+  },
+  {
+   "n": "50",
+   "classe": "Hypercar",
+   "equipe": "Ferrari AF Corse",
+   "carro": "Ferrari 499P",
+   "pilotos": [
+    "Antonio Fuoco",
+    "Miguel Molina",
+    "Nicklas Nielsen"
+   ],
+   "geral": "DNF",
+   "voltas": "284",
+   "tempo": "Mechanical"
+  },
+  {
+   "n": "15",
+   "classe": "Hypercar",
+   "equipe": "BMW M Team WRT",
+   "carro": "BMW M Hybrid V8",
+   "pilotos": [
+    "Kevin Magnussen",
+    "Raffaele Marciello",
+    "Dries Vanthoor"
+   ],
+   "geral": "DNF",
+   "voltas": "272",
+   "tempo": "Collision damage"
+  },
+  {
+   "n": "17",
+   "classe": "Hypercar",
+   "equipe": "Genesis Magma Racing",
+   "carro": "Genesis GMR-001",
+   "pilotos": [
+    "Pipo Derani",
+    "Mathys Jaubert",
+    "André Lotterer"
+   ],
+   "geral": "DNF",
+   "voltas": "263",
+   "tempo": "Suspension"
+  },
+  {
+   "n": "38",
+   "classe": "Hypercar",
+   "equipe": "Cadillac Hertz Team Jota",
+   "carro": "Cadillac V-Series.R",
+   "pilotos": [
+    "Jack Aitken",
+    "Earl Bamber",
+    "Sébastien Bourdais"
+   ],
+   "geral": "DNF",
+   "voltas": "218",
+   "tempo": "Power steering"
+  }
+ ],
+ "modelos": {
+  "Hypercar": [
+   "Alpine A424",
+   "Aston Martin Valkyrie",
+   "BMW M Hybrid V8",
+   "Cadillac V-Series.R",
+   "Ferrari 499P",
+   "Genesis GMR-001",
+   "Peugeot 9X8",
+   "Toyota TR010 Hybrid"
+  ],
+  "LMP2": [
+   "Oreca 07"
+  ],
+  "LMP2 Pro-Am": [
+   "Oreca 07"
+  ],
+  "LMGT3": [
+   "Aston Martin Vantage AMR GT3 Evo",
+   "BMW M4 GT3 Evo",
+   "Corvette Z06 GT3.R",
+   "Ferrari 296 GT3 Evo",
+   "Ford Mustang GT3 Evo",
+   "Lexus RC F GT3",
+   "McLaren 720S GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ]
+ },
+ "fonte": "Wikipédia, \"2026 24 Hours of Le Mans\" (CC BY-SA 4.0)",
+ "fonteUrl": "https://en.wikipedia.org/wiki/2026_24_Hours_of_Le_Mans"
+}

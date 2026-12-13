@@ -1,0 +1,207 @@
+{
+ "classes": {
+  "GT3": 13,
+  "GTX": 1,
+  "992": 10,
+  "GT4": 2,
+  "TCE": 5
+ },
+ "principal": "GT3",
+ "carros": [
+  {
+   "n": "88",
+   "classe": "Pro",
+   "equipe": "Up2Race",
+   "carro": "Porsche 911 GT3 R (992.2)",
+   "pilotos": [
+    "Fabio Grosse",
+    "Tim Heinemann",
+    "Oleksiy Kikireshko",
+    "Alfred Renauer"
+   ],
+   "destaque": "Vencedor geral",
+   "pos": 1
+  },
+  {
+   "n": "18",
+   "classe": "Pro-Am",
+   "equipe": "Saintéloc Junior Team",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Elia Erhart",
+    "Pierre Kaffer",
+    "Stephane Tribaudini",
+    "Michael Doppelmayr",
+    "Célia Martin"
+   ],
+   "destaque": "Vencedor Pro-Am"
+  },
+  {
+   "n": "21",
+   "classe": "Am",
+   "equipe": "HAAS RT",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Nicolas Guelinckx",
+    "Peter Guelinckx",
+    "Manel Lao Cornargo",
+    "Storm Gjerdrum"
+   ],
+   "destaque": "Vencedor Am"
+  },
+  {
+   "n": "500",
+   "classe": "Pro",
+   "equipe": "Gamota Racing",
+   "carro": "BMW M4 GT3 Evo",
+   "pilotos": [
+    "Felipe Fernández Laser",
+    "David Jahn",
+    "Moritz Kranz",
+    "Jesse Krohn",
+    "Antal Zsigó"
+   ]
+  },
+  {
+   "n": "28",
+   "classe": "Pro-Am",
+   "equipe": "GetSpeed Team PCX Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Jordan Boisson",
+    "Patrick Charlaix",
+    "Benjamin Paque",
+    "César Gazeau",
+    "Maxime Martin"
+   ]
+  },
+  {
+   "n": "81",
+   "classe": "Pro-Am",
+   "equipe": "Era Motorsport",
+   "carro": "Ferrari 296 GT3 Evo",
+   "pilotos": [
+    "Oliver Bryant",
+    "Ryan Dalziel",
+    "Jake Hill",
+    "Dwight Merriman"
+   ]
+  },
+  {
+   "n": "90",
+   "classe": "Pro-Am",
+   "equipe": "E2P Racing",
+   "carro": "Aston Martin Vantage AMR GT3 Evo",
+   "pilotos": [
+    "Pablo Burguera",
+    "Oliver Campos",
+    "Henrique Chaves",
+    "Antonio Sainero"
+   ]
+  },
+  {
+   "n": "93",
+   "classe": "Pro-Am",
+   "equipe": "Ajith RedAnt Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Kobe de Breucker",
+    "Ajith Kumar",
+    "Ayrton Redant",
+    "Yannick Redant",
+    "Mikaël Grenier"
+   ]
+  },
+  {
+   "n": "11",
+   "classe": "Am",
+   "equipe": "Hofor Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Torsten Kratz",
+    "Michael Kroll",
+    "Alexander Prinz",
+    "Chantal Prinz",
+    "Maximilian Partl"
+   ]
+  },
+  {
+   "n": "65",
+   "classe": "Am",
+   "equipe": "Viper Niza Racing",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Dominic Ang",
+    "Douglas Khoo",
+    "Melvin Moh",
+    "Aaron Lim Say Joon"
+   ]
+  },
+  {
+   "n": "69",
+   "classe": "Am",
+   "equipe": "Continental Racing by Simpson Motorsport",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Paul Scheuschner",
+    "Vasily Vladykin",
+    "Miguel María García",
+    "Hugo Cook"
+   ]
+  },
+  {
+   "n": "71",
+   "classe": "Am",
+   "equipe": "Juta Racing",
+   "carro": "Audi R8 LMS Evo II",
+   "pilotos": [
+    "Andres Latorre",
+    "Liang Jiatong",
+    "Gavin Pickering",
+    "Zhang Yaqi",
+    "Eric Z."
+   ]
+  },
+  {
+   "n": "286",
+   "classe": "Am",
+   "equipe": "GetSpeed Team JR286",
+   "carro": "Mercedes-AMG GT3 Evo",
+   "pilotos": [
+    "Patrick Liddy",
+    "Adam Osieka",
+    "Tanner Harvey",
+    "Steve Jans",
+    "Jon Hirshberg"
+   ]
+  }
+ ],
+ "modelos": {
+  "GT3": [
+   "Aston Martin Vantage AMR GT3 Evo",
+   "Audi R8 LMS Evo II",
+   "BMW M4 GT3 Evo",
+   "Ferrari 296 GT3 Evo",
+   "Mercedes-AMG GT3 Evo",
+   "Porsche 911 GT3 R (992.2)"
+  ],
+  "GTX": [
+   "Vortex 2.0"
+  ],
+  "992": [
+   "Porsche 992 GT3 Cup (992.1)"
+  ],
+  "GT4": [
+   "BMW M4 GT4 (G82)",
+   "Porsche 718 Cayman GT4 RS Clubsport"
+  ],
+  "TCE": [
+   "Cupra León TCR",
+   "Honda Civic Type R TCR (FL5)",
+   "Ligier JS2 R"
+  ]
+ },
+ "fonte": "Wikipédia, \"2026 24H Series\" (CC BY-SA 4.0)",
+ "fonteUrl": "https://en.wikipedia.org/wiki/2026_24H_Series",
+ "parcial": "A fonte publica só os vencedores de cada classe; as demais posições ainda não estão disponíveis."
+}

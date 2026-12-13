@@ -1,0 +1,353 @@
+#!/usr/bin/env python3
+"""Atualizador de dados do TrackBase.
+
+Junta calendário (app/src/data/calendarios.json), resultados e classificações e grava:
+  servidor/publico/dados.json   -> o que o app baixa
+  app/src/data/dados-base.json  -> cópia que vai dentro do app (funciona sem internet desde o 1º uso)
+
+Fontes: F1 = Jolpica (api.jolpi.ca, sucessora do Ergast); WEC = Wikipédia (CC BY-SA, citar).
+Cadência (roda a cada 5 min pelo launchd; o próprio script decide se trabalha):
+  - fim de semana de corrida (sexta a segunda de qualquer etapa F1/WEC): toda vez (5 min);
+  - fora disso: a cada 6 horas.
+Use --forcar para rodar já.
+"""
+import glob, hashlib, html, json, os, re, sys, time, urllib.error, urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+RAIZ = os.path.dirname(os.path.abspath(__file__))
+APP = os.path.join(os.path.dirname(RAIZ), 'app')
+# No servidor (GitHub Actions) os caminhos vêm por variável de ambiente; no Mac valem os padrões.
+CAL = os.environ.get('TRACKBASE_CAL') or os.path.join(APP, 'src/data/calendarios.json')
+SAIDA = os.environ.get('TRACKBASE_SAIDA') or os.path.join(RAIZ, 'publico/dados.json')
+BASE_APP = os.path.join(APP, 'src/data/dados-base.json') if os.path.isdir(APP) else None
+ESTADO = os.environ.get('TRACKBASE_ESTADO') or os.path.join(RAIZ, 'estado.json')
+UA = {'User-Agent': 'TrackBaseDataBot/0.1 (app de dados de corrida)'}
+
+
+def log(*a):
+    print(datetime.now().strftime('%d/%m %H:%M:%S'), *a, flush=True)
+
+
+def get_json(url, tentativas=3):
+    for i in range(tentativas):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:  # 429 = pediu rápido demais: espera e tenta de novo
+            if i == tentativas - 1:
+                raise
+            time.sleep(int(e.headers.get('Retry-After') or 0) or (20 if e.code == 429 else 3) * (i + 1))
+        except Exception:  # rede instável: tenta de novo
+            if i == tentativas - 1:
+                raise
+            time.sleep(2 + 3 * i)
+
+
+# ---------------------------------------------------------------- F1 (Jolpica)
+J = 'https://api.jolpi.ca/ergast/f1'
+
+
+def jolpica(path):
+    time.sleep(0.4)  # limite da API: 4 req/s
+    return get_json(f'{J}/{path}')['MRData']
+
+
+SESSOES = {'FirstPractice': 'TL1', 'SecondPractice': 'TL2', 'ThirdPractice': 'TL3', 'SprintQualifying': 'Classificação sprint',
+           'Sprint': 'Sprint', 'Qualifying': 'Classificação'}
+
+
+def f1_horarios(ano):
+    """horário (UTC) da corrida e das sessões, quando a F1 já publicou."""
+    out = {}
+    for race in jolpica(f'{ano}.json?limit=100')['RaceTable']['Races']:
+        if not race.get('time'):
+            continue
+        h = {'corrida': f"{race['date']}T{race['time']}"}
+        h['sessoes'] = [{'nome': n, 'hora': f"{race[k]['date']}T{race[k]['time']}"} for k, n in SESSOES.items() if race.get(k, {}).get('time')]
+        out[int(race['round'])] = h
+    return out
+
+
+def f1_temporada(ano):
+    out = {'resultados': {}, 'pilotos': [], 'construtores': [], 'rodada': 0}
+    try:
+        out['horarios'] = f1_horarios(ano)
+    except Exception as e:
+        log('horários F1', ano, e); out['horarios'] = {}
+    for pos in (1, 2, 3):
+        for race in jolpica(f'{ano}/results/{pos}/?limit=100')['RaceTable']['Races']:
+            r = out['resultados'].setdefault(int(race['round']), {'podio': [None, None, None]})
+            x = race['Results'][0]
+            r['podio'][pos - 1] = {'nome': f"{x['Driver']['givenName']} {x['Driver']['familyName']}", 'equipe': x['Constructor']['name']}
+    for race in jolpica(f'{ano}/sprint/1/?limit=100')['RaceTable']['Races']:
+        x = race['SprintResults'][0]
+        out['resultados'].setdefault(int(race['round']), {'podio': [None, None, None]})['sprint'] = f"{x['Driver']['givenName']} {x['Driver']['familyName']}"
+    ds = jolpica(f'{ano}/driverstandings/?limit=100')['StandingsTable']['StandingsLists']
+    if ds:
+        out['rodada'] = int(ds[0]['round'])
+        out['pilotos'] = [{'pos': int(s['position']) if s.get('position') else i + 1, 'nome': f"{s['Driver']['givenName']} {s['Driver']['familyName']}",
+                           'equipe': s['Constructors'][-1]['name'] if s['Constructors'] else '', 'pontos': float(s['points']), 'vitorias': int(s['wins'])}
+                          for i, s in enumerate(ds[0]['DriverStandings'])]
+    cs = jolpica(f'{ano}/constructorstandings/?limit=100')['StandingsTable']['StandingsLists']
+    if cs:
+        out['construtores'] = [{'pos': int(s['position']) if s.get('position') else i + 1, 'nome': s['Constructor']['name'],
+                                'pontos': float(s['points']), 'vitorias': int(s['wins'])} for i, s in enumerate(cs[0]['ConstructorStandings'])]
+    return out
+
+
+# ---------------------------------------------------------------- Wikipédia
+W = 'https://en.wikipedia.org/w/api.php?format=json&action=parse&page='
+
+
+_paginas = {}
+
+
+def wiki_secao(pagina, titulos):
+    """baixa a página inteira uma vez por execução e separa as seções pelos títulos."""
+    if pagina not in _paginas:
+        try:
+            time.sleep(1.0)
+            _paginas[pagina] = get_json(W + pagina + '&prop=text&redirects=1')['parse']['text']['*']
+        except Exception as e:
+            log('Wikipédia', pagina, e); _paginas[pagina] = ''
+    h = _paginas[pagina]
+    partes = re.split(r'<h[2-5][^>]*>(.*?)</h[2-5]>', h, flags=re.S)
+    out = {}
+    for i in range(1, len(partes) - 1, 2):
+        t = texto(partes[i])
+        if t in titulos and t not in out:
+            out[t] = partes[i + 1]
+    return out
+
+
+def texto(c):
+    c = re.sub(r'<sup[^>]*>.*?</sup>', '', c, flags=re.S)
+    c = re.sub(r'<br ?/?>', ' / ', c)
+    c = re.sub(r'<style.*?</style>', '', c, flags=re.S)
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', c))).strip()
+
+
+def tabelas(h):
+    """devolve cada <table> como grade (rowspan/colspan expandidos)."""
+    out = []
+    for t in re.findall(r'<table[^>]*>(.*?)</table>', h, re.S):
+        grade, pend = [], {}
+        for tr in re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.S):
+            linha, col = [], 0
+            cels = re.findall(r'<t([hd])([^>]*)>(.*?)</t[hd]>', tr, re.S)
+            ci = 0
+            while ci < len(cels) or col in pend:
+                if col in pend:
+                    v, n = pend[col]
+                    linha.append(v)
+                    if n > 1: pend[col] = (v, n - 1)
+                    else: del pend[col]
+                    col += 1
+                    continue
+                tipo, attr, c = cels[ci]; ci += 1
+                v = texto(c)
+                rs = int(m.group(1)) if (m := re.search(r'rowspan="(\d+)"', attr)) else 1
+                cs = int(m.group(1)) if (m := re.search(r'colspan="(\d+)"', attr)) else 1
+                for k in range(cs):
+                    linha.append(v)
+                    if rs > 1: pend[col] = (v, rs - 1)
+                    col += 1
+            grade.append(linha)
+        out.append(grade)
+    return out
+
+
+def num(s):
+    m = re.match(r'^\s*(\d+(?:\.\d+)?)', s or '')
+    return float(m.group(1)) if m else None
+
+
+def classificacao(h, nome_col='Driver'):
+    for g in tabelas(h):
+        cab = next((l for l in g if 'Points' in l), None)
+        if not cab:
+            continue
+        ip = cab.index('Points')
+        iname = next((i for i, x in enumerate(cab) if x in (nome_col, 'Driver', 'Manufacturer', 'Team', 'Car')), 1)
+        iteam = cab.index('Team') if 'Team' in cab and cab.index('Team') != iname else None
+        icar = cab.index('Car') if 'Car' in cab else None
+        res = []
+        for l in g[g.index(cab) + 1:]:
+            if len(l) <= ip or num(l[0]) is None or num(l[ip]) is None:
+                continue
+            item = {'pos': int(num(l[0])), 'nome': l[iname] if nome_col != 'Team' else l[iteam if iteam is not None else iname], 'pontos': num(l[ip])}
+            if nome_col == 'Team' and icar is not None: item['carro'] = l[icar]
+            if iteam is not None and nome_col != 'Team': item['equipe'] = l[iteam]
+            res.append(item)
+        if res:
+            # fabricantes aparecem uma vez por carro: fica só a 1ª linha de cada nome
+            vistos, uni = set(), []
+            for x in res:
+                k = (x['nome'], x.get('equipe'))
+                if nome_col == 'Manufacturer' and k in vistos: continue
+                vistos.add(k); uni.append(x)
+            return uni
+    return []
+
+
+def wec_temporada(ano):
+    pag = f'{ano}_FIA_World_Endurance_Championship'
+    S = wiki_secao(pag, ['Race results', "Hypercar World Endurance Drivers' Championship", 'FIA Endurance Trophy for LMGT3 Drivers',
+                         "Hypercar World Endurance Manufacturers' Championship", 'FIA Endurance Trophy for LMGT3 Teams', 'Hypercar', 'LMGT3'])
+    out = {'resultados': {}, 'hypercar_pilotos': [], 'hypercar_fabricantes': [], 'lmgt3_pilotos': [], 'lmgt3_equipes': [], 'inscritos': {}}
+    if 'Race results' in S:
+        for g in tabelas(S['Race results']):
+            cab = g[0] if g else []
+            if 'Hypercar winners' not in cab:
+                continue
+            ih, ig = cab.index('Hypercar winners'), cab.index('LMGT3 winners')
+            linhas = [l for l in g[1:] if len(l) > ig and num(l[0]) is not None]
+            for a, b in zip(linhas[0::2], linhas[1::2]):
+                rnd = int(num(a[0]))
+                out['resultados'][rnd] = {'hypercar': {'carro': a[ih], 'pilotos': b[ih]}, 'lmgt3': {'carro': a[ig], 'pilotos': b[ig]}}
+    out['hypercar_pilotos'] = classificacao(S.get("Hypercar World Endurance Drivers' Championship", ''))
+    out['lmgt3_pilotos'] = classificacao(S.get('FIA Endurance Trophy for LMGT3 Drivers', ''))
+    out['hypercar_fabricantes'] = classificacao(S.get("Hypercar World Endurance Manufacturers' Championship", ''), 'Manufacturer')
+    out['lmgt3_equipes'] = classificacao(S.get('FIA Endurance Trophy for LMGT3 Teams', ''), 'Team')
+    # inscritos (para a temporada ainda zerada)
+    for classe in ('Hypercar', 'LMGT3'):
+        if classe not in S:
+            continue
+        pilotos, equipes = [], []
+        for g in tabelas(S[classe]):
+            cab = g[0] if g else []
+            if 'Drivers' not in cab:
+                continue
+            ie, idr, ic = cab.index('Entrant'), cab.index('Drivers'), cab.index('Car')
+            for l in g[1:]:
+                if len(l) <= idr: continue
+                e = re.sub(r'\[.*?\]', '', l[ie]).strip(); d = re.sub(r'\[.*?\]', '', l[idr]).strip()
+                if d and d not in ('TBA', 'TBC') and d not in [p['nome'] for p in pilotos]:
+                    pilotos.append({'nome': d, 'equipe': e})
+                if e and e not in [x['nome'] for x in equipes]:
+                    equipes.append({'nome': e, 'carro': l[ic]})
+        out['inscritos'][classe] = {'pilotos': pilotos, 'equipes': equipes}
+    return out
+
+
+def f1_inscritos(ano):
+    S = wiki_secao(f'{ano}_Formula_One_World_Championship', ['Entries'])
+    pilotos, equipes = [], []
+    for g in tabelas(S.get('Entries', '')):
+        cab = g[1] if len(g) > 1 else []
+        if 'Driver name' not in cab:
+            continue
+        ic, idr = g[0].index('Constructor'), cab.index('Driver name')
+        for l in g[2:]:
+            if len(l) <= idr: continue
+            c = re.sub(r'\[.*?\]', '', l[ic]).strip(); d = re.sub(r'\[.*?\]', '', l[idr]).strip()
+            if d and d not in ('TBA', 'TBC'): pilotos.append({'nome': d, 'equipe': c})
+            if c and c not in [x['nome'] for x in equipes]: equipes.append({'nome': c})
+    return {'pilotos': pilotos, 'equipes': equipes}
+
+
+# ---------------------------------------------------------------- montagem
+def montar():
+    cal = json.load(open(CAL))
+    dados = {'versao': 1, 'fontes': {'F1': 'Jolpica F1 API (api.jolpi.ca)', 'WEC': 'Wikipédia (CC BY-SA 4.0)'},
+             'calendarios': cal, 'resultados': {}, 'classificacao': {}}
+    for ano in (2026, 2027):
+        try:
+            f = f1_temporada(ano)
+        except Exception as e:
+            log('F1', ano, 'falhou:', e); f = None
+        if f is not None:
+            for rnd, r in f['resultados'].items():
+                dados['resultados'][f'F1-{ano}-{rnd}'] = r
+            bloco = {'pilotos': f['pilotos'], 'construtores': f['construtores'], 'rodada': f['rodada'],
+                     'total': len(cal[f'f1_{ano}']['etapas'])}
+            if not f['pilotos']:
+                try: bloco['inscritos'] = f1_inscritos(ano)
+                except Exception as e: log('F1 inscritos', ano, e)
+            dados['classificacao'][f'F1-{ano}'] = bloco
+            for e in cal[f'f1_{ano}']['etapas']:
+                h = f['horarios'].get(e['r'])
+                if h and h['corrida'][:10] == e['data']:  # só se a data bate com o nosso calendário
+                    e['hora'] = h['corrida']; e['sessoes'] = h['sessoes']
+        try:
+            w = wec_temporada(ano)
+        except Exception as e:
+            log('WEC', ano, 'falhou:', e); w = None
+        if w is not None:
+            for rnd, r in w['resultados'].items():
+                dados['resultados'][f'WEC-{ano}-{rnd}'] = r
+            dados['classificacao'][f'WEC-{ano}'] = {k: w[k] for k in ('hypercar_pilotos', 'hypercar_fabricantes', 'lmgt3_pilotos', 'lmgt3_equipes')}
+            dados['classificacao'][f'WEC-{ano}'].update(rodada=len(w['resultados']), total=len(cal[f'wec_{ano}']['etapas']))
+            if not w['hypercar_pilotos']:
+                dados['classificacao'][f'WEC-{ano}']['inscritos'] = w['inscritos']
+    # vencedor no próprio calendário (o app já mostra "Vencedor:" a partir dele)
+    for chave, serie in (('f1_2026', 'F1'), ('f1_2027', 'F1'), ('wec_2026', 'WEC'), ('wec_2027', 'WEC')):
+        ano = chave[-4:]
+        for e in cal[chave]['etapas']:
+            r = dados['resultados'].get(f"{serie}-{ano}-{e['r']}")
+            if not r: continue
+            if serie == 'F1' and r['podio'][0]: e['vencedor'] = r['podio'][0]['nome']
+            if serie == 'WEC' and r.get('hypercar'): e['vencedor'] = r['hypercar']['pilotos'].replace(' / ', ' · ')
+    # grids das 24 Horas (classe principal), um arquivo por prova em servidor/grids/<SERIE>-<ANO>-<ETAPA>.json
+    dados['grids'] = {}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'grids', '*-*-*.json'))):
+        try: dados['grids'][os.path.basename(f)[:-5]] = json.load(open(f))
+        except Exception as e: log('grid', f, e)
+    # 24 Horas: Le Mans herda o vencedor do WEC; as outras provas têm o vencedor anotado no calendário
+    for ano in ('2026', '2027'):
+        for e in cal.get(f'h24_{ano}', {}).get('etapas', []):
+            if e.get('tambem') == 'WEC' and not e.get('vencedor'):
+                w = next((x for x in cal[f'wec_{ano}']['etapas'] if x['circuito'] == e['circuito'] and x.get('vencedor')), None)
+                if w: e['vencedor'] = w['vencedor']
+    return dados
+
+
+def fim_de_semana(cal, hoje):
+    for k, b in cal.items():  # F1, WEC e 24 Horas
+        if k.startswith('_'): continue
+        for e in b.get('etapas', []):
+            d = date.fromisoformat(e['data'])
+            if d - timedelta(days=3) <= hoje <= d + timedelta(days=1):
+                return True
+    return False
+
+
+def main():
+    forcar = '--forcar' in sys.argv
+    est = json.load(open(ESTADO)) if os.path.exists(ESTADO) else {}
+    cal = json.load(open(CAL))
+    fds = fim_de_semana(cal, date.today())
+    intervalo = 5 * 60 - 30 if fds else 6 * 3600
+    if not forcar and time.time() - est.get('ultima', 0) < intervalo:
+        return
+    dados = montar()
+    corpo = json.dumps({k: v for k, v in dados.items()}, ensure_ascii=False, sort_keys=True)
+    h = hashlib.sha256(corpo.encode()).hexdigest()
+    agora = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    est['ultima'] = time.time(); est['verificado'] = agora; est['fim_de_semana'] = fds
+    # se alguma fonte falhou e veio vazia, não apaga o que já tínhamos
+    antigo = json.load(open(SAIDA)) if os.path.exists(SAIDA) else None
+    if antigo:
+        for k, v in antigo.get('classificacao', {}).items():
+            novo = dados['classificacao'].get(k)
+            if novo is None or (not any(novo.get(x) for x in ('pilotos', 'hypercar_pilotos')) and any(v.get(x) for x in ('pilotos', 'hypercar_pilotos'))):
+                dados['classificacao'][k] = v
+        for k, v in antigo.get('resultados', {}).items():
+            dados['resultados'].setdefault(k, v)
+        corpo = json.dumps(dados, ensure_ascii=False, sort_keys=True); h = hashlib.sha256(corpo.encode()).hexdigest()
+    if h != est.get('hash'):
+        dados['atualizadoEm'] = agora
+        os.makedirs(os.path.dirname(SAIDA), exist_ok=True)
+        for p in (x for x in (SAIDA, BASE_APP) if x):
+            tmp = p + '.tmp'
+            json.dump(dados, open(tmp, 'w'), ensure_ascii=False)
+            os.replace(tmp, p)
+        est['hash'] = h
+        log('dados novos publicados', 'fim de semana' if fds else '')
+    else:
+        log('sem novidades')
+    json.dump(est, open(ESTADO, 'w'))
+
+
+if __name__ == '__main__':
+    main()
