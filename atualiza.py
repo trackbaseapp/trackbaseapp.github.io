@@ -22,7 +22,7 @@ CAL = os.environ.get('TRACKBASE_CAL') or os.path.join(APP, 'src/data/calendarios
 SAIDA = os.environ.get('TRACKBASE_SAIDA') or os.path.join(RAIZ, 'publico/dados.json')
 BASE_APP = os.path.join(APP, 'src/data/dados-base.json') if os.path.isdir(APP) else None
 ESTADO = os.environ.get('TRACKBASE_ESTADO') or os.path.join(RAIZ, 'estado.json')
-LINK_APP = 'https://trackbaseapp.github.io'
+LINK_APP = 'https://apps.apple.com/br/app/trackbase-racing-data/id6848877196'
 UA = {'User-Agent': 'TrackBaseDataBot/0.1 (app de dados de corrida)'}
 
 
