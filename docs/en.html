@@ -3,34 +3,136 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrackBase: Racing Data</title>
-<meta name="description" content="Technical guides to cars and circuits, plus results, for Formula 1, the WEC and the 24-hour races.">
+<title>TrackBase: Racing Data · Formula 1, WEC and 24-hour races on iPhone</title>
+<meta name="description" content="A calendar with countdowns, guides to circuits, cars and drivers, plus standings and results for Formula 1, the WEC and the 24-hour races. Free for iPhone.">
+<meta name="apple-itunes-app" content="app-id=6848877196">
+<meta property="og:title" content="TrackBase: Racing Data">
+<meta property="og:description" content="A calendar with countdowns, guides to circuits, cars and drivers, plus standings and results for Formula 1, the WEC and the 24-hour races. Free for iPhone.">
+<meta property="og:image" content="img/pm-en-home.jpg">
 <link rel="alternate" hreflang="pt-BR" href="index.html">
-<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+:root{--bg:#0B0C10;--card:#14161B;--line:#23262D;--text:#ECEEF2;--dim:#9AA1AC;--red:#E10600;--blue:#1E88FF;--yellow:#F5C518}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:rgba(11,12,16,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:20px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--text);letter-spacing:.2px}.logo img{width:30px;height:30px;border-radius:8px}
+nav{margin-left:auto;display:flex;gap:20px;font-size:15px}nav a{color:var(--dim)}nav a:hover{color:var(--text);text-decoration:none}
+.hero{background:radial-gradient(1100px 520px at 50% -10%,rgba(225,6,0,.28),transparent 70%)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:24px}
+h1{font-size:clamp(36px,5.4vw,60px);line-height:1.05;letter-spacing:-1.2px;margin:0 0 18px;font-weight:800}
+h1 span{display:block;color:#FF4D4D}
+.sub{font-size:20px;color:var(--dim);margin:0 0 28px;max-width:30em}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--text);color:#000;font-weight:700;padding:14px 22px;border-radius:14px;font-size:17px}
+.btn:hover{text-decoration:none;opacity:.9}.btn svg{width:20px;height:20px}
+.gratis{display:block;margin-top:10px;font-size:14px;color:var(--dim)}
+.selos{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.selos li{font-size:14px;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+.fone{position:relative;width:100%;max-width:270px;justify-self:center;border-radius:13.6%/6.3%;padding:1.5%;background:#050506;box-shadow:0 0 0 2.5px #6E7178,0 0 0 3.5px #2B2D31,0 34px 70px rgba(0,0,0,.6)}
+.fone .vidro{position:relative;border-radius:12.4%/5.7%;overflow:hidden;background:#000}
+.fone .vidro img{width:100%;height:auto;display:block}
+.fone .vidro::after{content:"";position:absolute;top:1.05%;left:50%;transform:translateX(-50%);width:26%;aspect-ratio:3.5/1;background:#000;border-radius:99px}
+.fone::before{content:"";position:absolute;right:-4.5px;top:24%;width:3px;height:11%;background:#5D6067;border-radius:0 2px 2px 0;box-shadow:0 120px 0 -0.5px #5D6067}
+.fone::after{content:"";position:absolute;left:-4.5px;top:17%;width:3px;height:4.5%;background:#5D6067;border-radius:2px 0 0 2px;box-shadow:0 42px 0 0 #5D6067,0 84px 0 0 #5D6067}
+.series{padding:56px 0 8px}.series h2,.recursos>h2{text-align:center}
+h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.6px;line-height:1.15;margin:0 0 28px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card b{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.6px;padding:3px 8px;border-radius:6px;margin-bottom:10px;color:#fff}
+.f1 b{background:var(--red)}.wec b{background:var(--blue)}.h24 b{background:var(--yellow);color:#000}
+.card p{margin:0;color:var(--dim)}
+.recursos{padding:64px 0 24px}
+.bloco{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:28px 0}
+.bloco:nth-of-type(even) .txt{order:2}
+.bloco h3{font-size:clamp(24px,2.8vw,32px);letter-spacing:-.4px;line-height:1.2;margin:0 0 12px}
+.bloco p{color:var(--dim);font-size:18px;margin:0;max-width:26em}
+.bloco .fone{max-width:250px}
+.cta{text-align:center;padding:72px 0;background:radial-gradient(800px 360px at 50% 120%,rgba(225,6,0,.25),transparent 70%)}
+.cta img{width:88px;height:88px;border-radius:20px;margin-bottom:16px}
+.cta h2{margin-bottom:8px}.cta p{color:var(--dim);margin:0 0 24px}
+.info{border-top:1px solid var(--line);padding:56px 0 16px}
+.info .w{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info h2{font-size:26px;margin-bottom:14px}
+.info p{color:var(--dim);margin:0 0 16px}.info strong{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:13px;color:var(--dim)}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+@media (max-width:820px){
+ nav a:not(.lng){display:none}
+ .hero .w,.bloco,.info .w{grid-template-columns:1fr}
+ .hero .w{padding-top:40px;text-align:center}.sub{margin-left:auto;margin-right:auto}.selos{justify-content:center}
+ .bloco{gap:20px;text-align:center}.bloco .txt{order:0!important}.bloco p{margin:0 auto}
+ .cards{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
-<main>
-  <div class="marca">TrackBase</div>
-  <p class="dim"><small><a href="index.html" lang="pt-BR">Português</a> · English</small></p>
-  <h1>TrackBase: Racing Data</h1>
-  <p class="dim">Technical guides to cars and circuits, the calendar and results for Formula 1, the WEC and the 24-hour races.</p>
+<header><div class="w">
+  <a class="logo" href="en.html"><img src="img/icone.png" alt="">TrackBase: Racing Data</a>
+  <nav><a href="#recursos">Features</a><a href="#suporte">Support</a><a href="privacy.html">Privacy</a><a class="lng" href="index.html" lang="pt-BR">Português</a></nav>
+</div></header>
 
-  <h2>Support</h2>
-  <div class="card">
-    <p>Found a mistake in some data, a guide or the app itself? Write to <a href="https://github.com/trackbaseapp/trackbaseapp.github.io/issues">github.com/trackbaseapp (Issues)</a>. We reply in English or Portuguese.</p>
+<section class="hero"><div class="w">
+  <div>
+    <h1>Formula&nbsp;1, Endurance and 24-hour races <span>in one place</span></h1>
+    <p class="sub">A calendar with countdowns and reminders, guides to circuits, cars and drivers, and results updated during every race.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6848877196"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>Download on the App Store</a>
+    <span class="gratis">Free for iPhone</span>
+    <ul class="selos"><li>No sign-up</li><li>No ads</li><li>Works offline</li><li>English and Portuguese</li></ul>
   </div>
+  <div class="fone"><div class="vidro"><img src="img/pm-en-home.jpg" alt="TrackBase: Racing Data" width="540" height="1173"></div></div>
+</div></section>
 
-  <h2>Frequently asked questions</h2>
-  <p><strong>Where do the results come from?</strong><br>Formula 1: Jolpica F1, the open database that succeeded Ergast. WEC and 24-hour races: Wikipedia (CC BY-SA 4.0). The data is checked and refreshed every few minutes on race weekends.</p>
-  <p><strong>Does the app work offline?</strong><br>Yes. The guides, photos and maps are built into the app. Turn on "Offline use" in Profile to also keep the latest results and headlines.</p>
-  <p><strong>Do I need an account?</strong><br>No. TrackBase doesn't ask you to sign up.</p>
-  <p><strong>How do I change the language?</strong><br>The app follows your iPhone's language. To choose a different one, go to Profile › Language.</p>
+<section class="series"><div class="w">
+  <h2>Three worlds of motorsport</h2>
+  <div class="cards">
+    <div class="card f1"><b>FORMULA 1</b><p>All 11 cars and the drivers on the grid, with results from every GP.</p></div>
+    <div class="card wec"><b>WEC</b><p>Hypercar and LMGT3: the cars, teams and drivers of the World Endurance Championship.</p></div>
+    <div class="card h24"><b>24 HOURS</b><p>Le Mans, Daytona, Spa, Nürburgring and the other 24-hour races, with each grid.</p></div>
+  </div>
+</div></section>
 
-  <h2>Privacy</h2>
-  <p>TrackBase doesn't collect personal data. Read the <a href="privacy.html">privacy policy</a>.</p>
+<section class="recursos" id="recursos"><div class="w">
+  <div class="bloco"><div class="txt"><h3>Every circuit in detail</h3><p>Layout, length, corners, altitude and the history of the track and its city. Plus the races held there.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-circuito.jpg" alt="Every circuit in detail" loading="lazy" width="540" height="1173"></div></div></div>
+  <div class="bloco"><div class="txt"><h3>More than 30 circuits</h3><p>From the Formula 1 calendar to the 24 Hours of Le Mans, Daytona, Nürburgring and Spa.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-pistas.jpg" alt="More than 30 circuits" loading="lazy" width="540" height="1173"></div></div></div>
+  <div class="bloco"><div class="txt"><h3>Technical guides to every car</h3><p>Power, weight, dimensions, season stats and an X-ray of each part of the car.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-carro.jpg" alt="Technical guides to every car" loading="lazy" width="540" height="1173"></div></div></div>
+  <div class="bloco"><div class="txt"><h3>Every driver's career</h3><p>Titles, wins, the road to the top and the moments that defined their careers.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-piloto.jpg" alt="Every driver's career" loading="lazy" width="540" height="1173"></div></div></div>
+  <div class="bloco"><div class="txt"><h3>Always up-to-date standings</h3><p>Drivers and constructors, race by race, refreshed every few minutes on race weekends.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-classificacao.jpg" alt="Always up-to-date standings" loading="lazy" width="540" height="1173"></div></div></div>
+</div></section>
 
-  <hr>
-  <p><small>TrackBase is an independent, unofficial app, not affiliated with Formula 1, the FIA, the FIA WEC, the ACO, IMSA or SRO. Names of championships, teams, cars and drivers are trademarks of their owners. Maps © OpenStreetMap contributors (ODbL).</small></p>
-</main>
+<section class="cta"><div class="w">
+  <img src="img/icone.png" alt="">
+  <h2>Get TrackBase: Racing Data</h2>
+  <p>Free, no sign-up and no ads.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6848877196"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>Download on the App Store</a>
+</div></section>
+
+<section class="info" id="suporte"><div class="w">
+  <div>
+    <h2>Support</h2>
+    <p>Found a mistake in some data, a guide or the app itself? Write to <a href="mailto:support@trackbaseapp.com">support@trackbaseapp.com</a>. We reply in English or Portuguese.</p>
+    <p>TrackBase: Racing Data doesn't collect personal data. Read the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+  <div>
+    <h2>Frequently asked questions</h2>
+      <p><strong>Where do the results come from?</strong><br>Formula 1: Jolpica F1, the open database that succeeded Ergast. WEC and 24-hour races: Wikipedia (CC BY-SA 4.0). The data is checked and refreshed every few minutes on race weekends.</p>
+      <p><strong>Does the app work offline?</strong><br>Yes. The guides, photos and maps are built into the app. Turn on "Offline use" in Profile to also keep the latest results and headlines.</p>
+      <p><strong>Do I need an account?</strong><br>No. TrackBase: Racing Data doesn't ask you to sign up.</p>
+      <p><strong>How do I change the language?</strong><br>The app follows your iPhone's language. To choose a different one, go to Profile › Language.</p>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <span>TrackBase: Racing Data is an independent, unofficial app, not affiliated with Formula 1, the FIA, the FIA WEC, the ACO, IMSA or SRO. Names of championships, teams, cars and drivers are trademarks of their owners. Maps © OpenStreetMap contributors (ODbL).</span>
+  <span>© 2026 TrackBase: Racing Data</span>
+</div></footer>
 </body>
 </html>
