@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Agenda do iPhone: um calendário assinável (.ics) por categoria, em português e inglês.
+
+Lê o dados.json (calendários com horários oficiais) e grava docs/agenda/{pt,en}/{f1,wec,24h}.ics.
+O app abre webcal://trackbaseapp.com/agenda/pt/f1.ics e o iPhone assina; quando um horário muda aqui,
+a agenda da pessoa se atualiza sozinha. Só reescreve o arquivo se o conteúdo mudou (sem commits à toa).
+
+Uso: python3 agenda.py <dados.json> <pasta docs> [circuitos.json] [nomes-en.json]
+"""
+import json, os, re, sys
+from datetime import date, datetime, timedelta
+
+SERIES = {
+    'f1': ('f1_', 'F1', {'pt': 'TrackBase · Fórmula 1', 'en': 'TrackBase · Formula 1'}, '#E10600'),
+    'wec': ('wec_', 'WEC', {'pt': 'TrackBase · WEC', 'en': 'TrackBase · WEC'}, '#1E90FF'),
+    '24h': ('h24_', '24H', {'pt': 'TrackBase · 24 Horas', 'en': 'TrackBase · 24 Hours'}, '#F5B700'),
+}
+SESSOES_EN = {'TL1': 'FP1', 'TL2': 'FP2', 'TL3': 'FP3', 'Classificação': 'Qualifying', 'Classificação Sprint': 'Sprint Qualifying',
+              'Classificação da Sprint': 'Sprint Qualifying', 'Sprint': 'Sprint', 'Corrida': 'Race'}
+DURACAO_MIN = {'TL1': 60, 'TL2': 60, 'TL3': 60, 'Classificação': 60, 'Classificação Sprint': 45, 'Classificação da Sprint': 45, 'Sprint': 60, 'Corrida': 120}
+
+
+def esc(s):
+    return str(s).replace('\\', '\\\\').replace(';', '\\;').replace(',', '\\,').replace('\n', '\\n')
+
+
+def dobra(linha):
+    # RFC 5545: linhas de até 75 bytes, continuação começa com espaço
+    b = linha.encode()
+    if len(b) <= 75:
+        return linha
+    partes, atual = [], b''
+    for ch in linha:
+        c = ch.encode()
+        if len(atual) + len(c) > (75 if not partes else 74):
+            partes.append(atual.decode()); atual = b''
+        atual += c
+    partes.append(atual.decode())
+    return '\r\n '.join(partes)
+
+
+def utc(iso):
+    return datetime.fromisoformat(iso.replace('Z', '+00:00')).strftime('%Y%m%dT%H%M%SZ')
+
+
+def horas_do_evento(nome):
+    m = re.search(r'(\d+)\s*(Horas|Hours)', nome or '')
+    if m:
+        return int(m.group(1))
+    if re.search(r'1812|km', nome or ''):
+        return 10
+    return 6
+
+
+def nome_en(serie, e, en):
+    if serie == 'F1':
+        gp = e.get('gp', '')
+        return en.get('GP:' + gp) or f"{en.get(gp, gp)} GP"
+    ev = e.get('evento', '')
+    if ev in en:
+        return en[ev]
+    m = re.match(r'^(\d+) Horas d[eao] (.+)$', ev)
+    return f"{m.group(1)} Hours of {en.get(m.group(2), m.group(2))}" if m else ev
+
+
+def eventos(cal, chave, serie, lang, circ, en):
+    out = []
+    for k in sorted(x for x in cal if x.startswith(chave)):
+        ano = k.split('_')[1]
+        for e in cal[k].get('etapas', []):
+            nome = (f"GP {e.get('gp')}" if serie == 'F1' else e.get('evento', '')) if lang == 'pt' else nome_en(serie, e, en)
+            lugar = circ.get(e.get('circuito'), '')
+            uid0 = f"{serie}-{ano}-{e.get('r')}"
+            nota = 'Abra o TrackBase para a ficha do circuito.' if lang == 'pt' else 'Open TrackBase for the circuit guide.'
+            if serie == 'F1':
+                sess = [dict(s) for s in e.get('sessoes', []) if s.get('hora')]
+                if e.get('hora'):
+                    sess.append({'nome': 'Corrida', 'hora': e['hora']})
+                if sess:
+                    for s in sess:
+                        rot = s['nome'] if lang == 'pt' else SESSOES_EN.get(s['nome'], s['nome'])
+                        ini = s['hora']
+                        fim = (datetime.fromisoformat(ini.replace('Z', '+00:00')) + timedelta(minutes=DURACAO_MIN.get(s['nome'], 60))).isoformat()
+                        out.append(dict(uid=f"{uid0}-{re.sub(r'[^a-z0-9]', '', s['nome'].lower())}", titulo=f"{nome} · {rot}" if s['nome'] != 'Corrida' else f"🏁 {nome}",
+                                        ini=utc(ini), fim=utc(fim), lugar=lugar, nota=nota, alarme=s['nome'] == 'Corrida'))
+                    continue
+            elif e.get('hora'):
+                ini = e['hora']
+                fim = (datetime.fromisoformat(ini.replace('Z', '+00:00')) + timedelta(hours=horas_do_evento(e.get('evento')))).isoformat()
+                out.append(dict(uid=uid0, titulo=f"🏁 {nome}", ini=utc(ini), fim=utc(fim), lugar=lugar, nota=nota, alarme=True))
+                continue
+            # sem horário divulgado: evento de dia inteiro (24 h ocupam a véspera e o dia)
+            d = date.fromisoformat(e['data'])
+            d0 = d - timedelta(days=1) if (serie == '24H' or horas_do_evento(e.get('evento')) >= 24) else d
+            falta = ' (horário a confirmar)' if lang == 'pt' else ' (start time TBC)'
+            out.append(dict(uid=uid0, titulo=f"🏁 {nome}{falta}", dia0=d0.strftime('%Y%m%d'), dia1=(d + timedelta(days=1)).strftime('%Y%m%d'),
+                            lugar=lugar, nota=nota, alarme=False))
+    return out
+
+
+def ics(nome_cal, cor, evs):
+    L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//TrackBase//Agenda//PT', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+         f'X-WR-CALNAME:{esc(nome_cal)}', 'X-WR-TIMEZONE:UTC', f'X-APPLE-CALENDAR-COLOR:{cor}',
+         'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H']
+    for e in evs:
+        L += ['BEGIN:VEVENT', f"UID:{e['uid']}@trackbaseapp.com", 'DTSTAMP:20261220T000000Z']
+        if 'dia0' in e:
+            L += [f"DTSTART;VALUE=DATE:{e['dia0']}", f"DTEND;VALUE=DATE:{e['dia1']}", 'TRANSP:TRANSPARENT']
+        else:
+            L += [f"DTSTART:{e['ini']}", f"DTEND:{e['fim']}"]
+        L += [f"SUMMARY:{esc(e['titulo'])}"]
+        if e['lugar']:
+            L.append(f"LOCATION:{esc(e['lugar'])}")
+        L += [f"DESCRIPTION:{esc(e['nota'])}", 'URL:https://trackbaseapp.com']
+        if e.get('alarme'):
+            L += ['BEGIN:VALARM', 'ACTION:DISPLAY', f"DESCRIPTION:{esc(e['titulo'])}", 'TRIGGER:-PT1H', 'END:VALARM']
+        L.append('END:VEVENT')
+    L.append('END:VCALENDAR')
+    return '\r\n'.join(dobra(x) for x in L) + '\r\n'
+
+
+def gerar(dados_path, docs, circ_path=None, en_path=None):
+    cal = json.load(open(dados_path))['calendarios']
+    circ = json.load(open(circ_path)) if circ_path and os.path.exists(circ_path) else {}
+    en = json.load(open(en_path)) if en_path and os.path.exists(en_path) else {}
+    mudou = 0
+    for lang in ('pt', 'en'):
+        pasta = os.path.join(docs, 'agenda', lang)
+        os.makedirs(pasta, exist_ok=True)
+        for arq, (chave, serie, nomes, cor) in SERIES.items():
+            txt = ics(nomes[lang], cor, eventos(cal, chave, serie, lang, circ, en))
+            p = os.path.join(pasta, f'{arq}.ics')
+            if not os.path.exists(p) or open(p, encoding='utf-8', newline='').read() != txt:
+                with open(p, 'w', encoding='utf-8', newline='') as f:
+                    f.write(txt)
+                mudou += 1
+    return mudou
+
+
+if __name__ == '__main__':
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    print('agenda: arquivos atualizados =', gerar(*sys.argv[1:5]))

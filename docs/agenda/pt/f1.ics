@@ -1,0 +1,1496 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · Fórmula 1
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#E10600
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:F1-2026-1-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260306T013000Z
+DTEND:20260306T023000Z
+SUMMARY:GP Austrália · TL1
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-1-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260306T050000Z
+DTEND:20260306T060000Z
+SUMMARY:GP Austrália · TL2
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-1-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260307T013000Z
+DTEND:20260307T023000Z
+SUMMARY:GP Austrália · TL3
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-1-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260307T050000Z
+DTEND:20260307T060000Z
+SUMMARY:GP Austrália · Classificação
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-1-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260308T040000Z
+DTEND:20260308T060000Z
+SUMMARY:🏁 GP Austrália
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Austrália
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-2-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260313T033000Z
+DTEND:20260313T043000Z
+SUMMARY:GP China · TL1
+LOCATION:Shanghai International Circuit\, Xangai
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-2-classificaosprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260313T073000Z
+DTEND:20260313T083000Z
+SUMMARY:GP China · Classificação sprint
+LOCATION:Shanghai International Circuit\, Xangai
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-2-sprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260314T030000Z
+DTEND:20260314T040000Z
+SUMMARY:GP China · Sprint
+LOCATION:Shanghai International Circuit\, Xangai
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-2-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260314T070000Z
+DTEND:20260314T080000Z
+SUMMARY:GP China · Classificação
+LOCATION:Shanghai International Circuit\, Xangai
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-2-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260315T070000Z
+DTEND:20260315T090000Z
+SUMMARY:🏁 GP China
+LOCATION:Shanghai International Circuit\, Xangai
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP China
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-3-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260327T023000Z
+DTEND:20260327T033000Z
+SUMMARY:GP Japão · TL1
+LOCATION:Suzuka Circuit\, Suzuka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-3-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260327T060000Z
+DTEND:20260327T070000Z
+SUMMARY:GP Japão · TL2
+LOCATION:Suzuka Circuit\, Suzuka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-3-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260328T023000Z
+DTEND:20260328T033000Z
+SUMMARY:GP Japão · TL3
+LOCATION:Suzuka Circuit\, Suzuka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-3-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260328T060000Z
+DTEND:20260328T070000Z
+SUMMARY:GP Japão · Classificação
+LOCATION:Suzuka Circuit\, Suzuka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-3-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260329T050000Z
+DTEND:20260329T070000Z
+SUMMARY:🏁 GP Japão
+LOCATION:Suzuka Circuit\, Suzuka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Japão
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-4-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260501T160000Z
+DTEND:20260501T170000Z
+SUMMARY:GP Miami · TL1
+LOCATION:Miami International Autodrome\, Miami
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-4-classificaosprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260501T203000Z
+DTEND:20260501T213000Z
+SUMMARY:GP Miami · Classificação sprint
+LOCATION:Miami International Autodrome\, Miami
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-4-sprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260502T160000Z
+DTEND:20260502T170000Z
+SUMMARY:GP Miami · Sprint
+LOCATION:Miami International Autodrome\, Miami
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-4-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260502T200000Z
+DTEND:20260502T210000Z
+SUMMARY:GP Miami · Classificação
+LOCATION:Miami International Autodrome\, Miami
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-4-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260503T200000Z
+DTEND:20260503T220000Z
+SUMMARY:🏁 GP Miami
+LOCATION:Miami International Autodrome\, Miami
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Miami
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-5-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260522T163000Z
+DTEND:20260522T173000Z
+SUMMARY:GP Canadá · TL1
+LOCATION:Circuit Gilles Villeneuve\, Montreal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-5-classificaosprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260522T203000Z
+DTEND:20260522T213000Z
+SUMMARY:GP Canadá · Classificação sprint
+LOCATION:Circuit Gilles Villeneuve\, Montreal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-5-sprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260523T160000Z
+DTEND:20260523T170000Z
+SUMMARY:GP Canadá · Sprint
+LOCATION:Circuit Gilles Villeneuve\, Montreal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-5-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260523T200000Z
+DTEND:20260523T210000Z
+SUMMARY:GP Canadá · Classificação
+LOCATION:Circuit Gilles Villeneuve\, Montreal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-5-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260524T200000Z
+DTEND:20260524T220000Z
+SUMMARY:🏁 GP Canadá
+LOCATION:Circuit Gilles Villeneuve\, Montreal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Canadá
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-6-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260605T113000Z
+DTEND:20260605T123000Z
+SUMMARY:GP Mônaco · TL1
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-6-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260605T150000Z
+DTEND:20260605T160000Z
+SUMMARY:GP Mônaco · TL2
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-6-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260606T103000Z
+DTEND:20260606T113000Z
+SUMMARY:GP Mônaco · TL3
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-6-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260606T140000Z
+DTEND:20260606T150000Z
+SUMMARY:GP Mônaco · Classificação
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-6-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260607T130000Z
+DTEND:20260607T150000Z
+SUMMARY:🏁 GP Mônaco
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Mônaco
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-7-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260612T113000Z
+DTEND:20260612T123000Z
+SUMMARY:GP Barcelona-Catalunha · TL1
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-7-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260612T150000Z
+DTEND:20260612T160000Z
+SUMMARY:GP Barcelona-Catalunha · TL2
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-7-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260613T103000Z
+DTEND:20260613T113000Z
+SUMMARY:GP Barcelona-Catalunha · TL3
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-7-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260613T140000Z
+DTEND:20260613T150000Z
+SUMMARY:GP Barcelona-Catalunha · Classificação
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-7-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260614T130000Z
+DTEND:20260614T150000Z
+SUMMARY:🏁 GP Barcelona-Catalunha
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Barcelona-Catalunha
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-8-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260626T113000Z
+DTEND:20260626T123000Z
+SUMMARY:GP Áustria · TL1
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-8-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260626T150000Z
+DTEND:20260626T160000Z
+SUMMARY:GP Áustria · TL2
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-8-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260627T103000Z
+DTEND:20260627T113000Z
+SUMMARY:GP Áustria · TL3
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-8-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260627T140000Z
+DTEND:20260627T150000Z
+SUMMARY:GP Áustria · Classificação
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-8-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260628T130000Z
+DTEND:20260628T150000Z
+SUMMARY:🏁 GP Áustria
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Áustria
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-9-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260703T113000Z
+DTEND:20260703T123000Z
+SUMMARY:GP Grã-Bretanha · TL1
+LOCATION:Silverstone Circuit\, Silverstone
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-9-classificaosprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260703T153000Z
+DTEND:20260703T163000Z
+SUMMARY:GP Grã-Bretanha · Classificação sprint
+LOCATION:Silverstone Circuit\, Silverstone
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-9-sprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260704T110000Z
+DTEND:20260704T120000Z
+SUMMARY:GP Grã-Bretanha · Sprint
+LOCATION:Silverstone Circuit\, Silverstone
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-9-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260704T150000Z
+DTEND:20260704T160000Z
+SUMMARY:GP Grã-Bretanha · Classificação
+LOCATION:Silverstone Circuit\, Silverstone
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-9-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260705T140000Z
+DTEND:20260705T160000Z
+SUMMARY:🏁 GP Grã-Bretanha
+LOCATION:Silverstone Circuit\, Silverstone
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Grã-Bretanha
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-10-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260717T113000Z
+DTEND:20260717T123000Z
+SUMMARY:GP Bélgica · TL1
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-10-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260717T150000Z
+DTEND:20260717T160000Z
+SUMMARY:GP Bélgica · TL2
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-10-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260718T103000Z
+DTEND:20260718T113000Z
+SUMMARY:GP Bélgica · TL3
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-10-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260718T140000Z
+DTEND:20260718T150000Z
+SUMMARY:GP Bélgica · Classificação
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-10-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260719T130000Z
+DTEND:20260719T150000Z
+SUMMARY:🏁 GP Bélgica
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Bélgica
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-11-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260724T113000Z
+DTEND:20260724T123000Z
+SUMMARY:GP Hungria · TL1
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-11-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260724T150000Z
+DTEND:20260724T160000Z
+SUMMARY:GP Hungria · TL2
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-11-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260725T103000Z
+DTEND:20260725T113000Z
+SUMMARY:GP Hungria · TL3
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-11-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260725T140000Z
+DTEND:20260725T150000Z
+SUMMARY:GP Hungria · Classificação
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-11-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260726T130000Z
+DTEND:20260726T150000Z
+SUMMARY:🏁 GP Hungria
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Hungria
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-12-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260821T103000Z
+DTEND:20260821T113000Z
+SUMMARY:GP Holanda · TL1
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-12-classificaosprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260821T143000Z
+DTEND:20260821T153000Z
+SUMMARY:GP Holanda · Classificação sprint
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-12-sprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260822T100000Z
+DTEND:20260822T110000Z
+SUMMARY:GP Holanda · Sprint
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-12-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260822T140000Z
+DTEND:20260822T150000Z
+SUMMARY:GP Holanda · Classificação
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-12-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260823T130000Z
+DTEND:20260823T150000Z
+SUMMARY:🏁 GP Holanda
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Holanda
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-13-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260904T103000Z
+DTEND:20260904T113000Z
+SUMMARY:GP Itália · TL1
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-13-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260904T140000Z
+DTEND:20260904T150000Z
+SUMMARY:GP Itália · TL2
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-13-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260905T103000Z
+DTEND:20260905T113000Z
+SUMMARY:GP Itália · TL3
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-13-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260905T140000Z
+DTEND:20260905T150000Z
+SUMMARY:GP Itália · Classificação
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-13-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260906T130000Z
+DTEND:20260906T150000Z
+SUMMARY:🏁 GP Itália
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Itália
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-14-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260911T113000Z
+DTEND:20260911T123000Z
+SUMMARY:GP Espanha · TL1
+LOCATION:Madring\, Madri
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-14-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260911T150000Z
+DTEND:20260911T160000Z
+SUMMARY:GP Espanha · TL2
+LOCATION:Madring\, Madri
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-14-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260912T103000Z
+DTEND:20260912T113000Z
+SUMMARY:GP Espanha · TL3
+LOCATION:Madring\, Madri
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-14-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260912T140000Z
+DTEND:20260912T150000Z
+SUMMARY:GP Espanha · Classificação
+LOCATION:Madring\, Madri
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-14-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260913T130000Z
+DTEND:20260913T150000Z
+SUMMARY:🏁 GP Espanha
+LOCATION:Madring\, Madri
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Espanha
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-15-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260924T083000Z
+DTEND:20260924T093000Z
+SUMMARY:GP Azerbaijão · TL1
+LOCATION:Baku City Circuit\, Baku
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-15-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260924T120000Z
+DTEND:20260924T130000Z
+SUMMARY:GP Azerbaijão · TL2
+LOCATION:Baku City Circuit\, Baku
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-15-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260925T083000Z
+DTEND:20260925T093000Z
+SUMMARY:GP Azerbaijão · TL3
+LOCATION:Baku City Circuit\, Baku
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-15-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260925T120000Z
+DTEND:20260925T130000Z
+SUMMARY:GP Azerbaijão · Classificação
+LOCATION:Baku City Circuit\, Baku
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-15-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260926T110000Z
+DTEND:20260926T130000Z
+SUMMARY:🏁 GP Azerbaijão
+LOCATION:Baku City Circuit\, Baku
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Azerbaijão
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-16-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261002T043000Z
+DTEND:20261002T053000Z
+SUMMARY:GP Bahrein (em Sepang) · TL1
+LOCATION:Sepang International Circuit\, Sepang
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-16-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261002T080000Z
+DTEND:20261002T090000Z
+SUMMARY:GP Bahrein (em Sepang) · TL2
+LOCATION:Sepang International Circuit\, Sepang
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-16-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261003T043000Z
+DTEND:20261003T053000Z
+SUMMARY:GP Bahrein (em Sepang) · TL3
+LOCATION:Sepang International Circuit\, Sepang
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-16-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261003T080000Z
+DTEND:20261003T090000Z
+SUMMARY:GP Bahrein (em Sepang) · Classificação
+LOCATION:Sepang International Circuit\, Sepang
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-16-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261004T070000Z
+DTEND:20261004T090000Z
+SUMMARY:🏁 GP Bahrein (em Sepang)
+LOCATION:Sepang International Circuit\, Sepang
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Bahrein (em Sepang)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-17-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261009T083000Z
+DTEND:20261009T093000Z
+SUMMARY:GP Singapura · TL1
+LOCATION:Marina Bay Street Circuit\, Singapura
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-17-classificaosprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261009T123000Z
+DTEND:20261009T133000Z
+SUMMARY:GP Singapura · Classificação sprint
+LOCATION:Marina Bay Street Circuit\, Singapura
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-17-sprint@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261010T090000Z
+DTEND:20261010T100000Z
+SUMMARY:GP Singapura · Sprint
+LOCATION:Marina Bay Street Circuit\, Singapura
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-17-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261010T130000Z
+DTEND:20261010T140000Z
+SUMMARY:GP Singapura · Classificação
+LOCATION:Marina Bay Street Circuit\, Singapura
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-17-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261011T120000Z
+DTEND:20261011T140000Z
+SUMMARY:🏁 GP Singapura
+LOCATION:Marina Bay Street Circuit\, Singapura
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Singapura
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-18-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261023T173000Z
+DTEND:20261023T183000Z
+SUMMARY:GP Estados Unidos · TL1
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-18-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261023T210000Z
+DTEND:20261023T220000Z
+SUMMARY:GP Estados Unidos · TL2
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-18-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261024T173000Z
+DTEND:20261024T183000Z
+SUMMARY:GP Estados Unidos · TL3
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-18-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261024T210000Z
+DTEND:20261024T220000Z
+SUMMARY:GP Estados Unidos · Classificação
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-18-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261025T200000Z
+DTEND:20261025T220000Z
+SUMMARY:🏁 GP Estados Unidos
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Estados Unidos
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-19-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261030T183000Z
+DTEND:20261030T193000Z
+SUMMARY:GP Cidade do México · TL1
+LOCATION:Autódromo Hermanos Rodríguez\, Cidade do México
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-19-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261030T220000Z
+DTEND:20261030T230000Z
+SUMMARY:GP Cidade do México · TL2
+LOCATION:Autódromo Hermanos Rodríguez\, Cidade do México
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-19-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261031T173000Z
+DTEND:20261031T183000Z
+SUMMARY:GP Cidade do México · TL3
+LOCATION:Autódromo Hermanos Rodríguez\, Cidade do México
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-19-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261031T210000Z
+DTEND:20261031T220000Z
+SUMMARY:GP Cidade do México · Classificação
+LOCATION:Autódromo Hermanos Rodríguez\, Cidade do México
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-19-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261101T200000Z
+DTEND:20261101T220000Z
+SUMMARY:🏁 GP Cidade do México
+LOCATION:Autódromo Hermanos Rodríguez\, Cidade do México
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Cidade do México
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-20-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261106T153000Z
+DTEND:20261106T163000Z
+SUMMARY:GP São Paulo · TL1
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-20-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261106T190000Z
+DTEND:20261106T200000Z
+SUMMARY:GP São Paulo · TL2
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-20-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261107T143000Z
+DTEND:20261107T153000Z
+SUMMARY:GP São Paulo · TL3
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-20-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261107T180000Z
+DTEND:20261107T190000Z
+SUMMARY:GP São Paulo · Classificação
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-20-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261108T170000Z
+DTEND:20261108T190000Z
+SUMMARY:🏁 GP São Paulo
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP São Paulo
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-21@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Las Vegas (horário a confirmar)
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-22-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261127T133000Z
+DTEND:20261127T143000Z
+SUMMARY:GP Catar · TL1
+LOCATION:Lusail International Circuit\, Lusail
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-22-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261127T170000Z
+DTEND:20261127T180000Z
+SUMMARY:GP Catar · TL2
+LOCATION:Lusail International Circuit\, Lusail
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-22-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261128T143000Z
+DTEND:20261128T153000Z
+SUMMARY:GP Catar · TL3
+LOCATION:Lusail International Circuit\, Lusail
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-22-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261128T180000Z
+DTEND:20261128T190000Z
+SUMMARY:GP Catar · Classificação
+LOCATION:Lusail International Circuit\, Lusail
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-22-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261129T160000Z
+DTEND:20261129T180000Z
+SUMMARY:🏁 GP Catar
+LOCATION:Lusail International Circuit\, Lusail
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Catar
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-23-tl1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261204T093000Z
+DTEND:20261204T103000Z
+SUMMARY:GP Abu Dhabi · TL1
+LOCATION:Yas Marina Circuit\, Abu Dhabi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-23-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261204T130000Z
+DTEND:20261204T140000Z
+SUMMARY:GP Abu Dhabi · TL2
+LOCATION:Yas Marina Circuit\, Abu Dhabi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-23-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261205T103000Z
+DTEND:20261205T113000Z
+SUMMARY:GP Abu Dhabi · TL3
+LOCATION:Yas Marina Circuit\, Abu Dhabi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-23-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261205T140000Z
+DTEND:20261205T150000Z
+SUMMARY:GP Abu Dhabi · Classificação
+LOCATION:Yas Marina Circuit\, Abu Dhabi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-23-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261206T130000Z
+DTEND:20261206T150000Z
+SUMMARY:🏁 GP Abu Dhabi
+LOCATION:Yas Marina Circuit\, Abu Dhabi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Abu Dhabi
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Bahrein (horário a confirmar)
+LOCATION:Bahrain International Circuit\, Sakhir
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Arábia Saudita (horário a confirmar)
+LOCATION:Jeddah Corniche Circuit\, Jeddah
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Austrália (horário a confirmar)
+LOCATION:Albert Park Circuit\, Melbourne
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Japão (horário a confirmar)
+LOCATION:Suzuka Circuit\, Suzuka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP China (horário a confirmar)
+LOCATION:Shanghai International Circuit\, Xangai
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Miami (horário a confirmar)
+LOCATION:Miami International Autodrome\, Miami
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Canadá (horário a confirmar)
+LOCATION:Circuit Gilles Villeneuve\, Montreal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Mônaco (horário a confirmar)
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Portugal (horário a confirmar)
+LOCATION:Autódromo Internacional do Algarve\, Portimão
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Grã-Bretanha (horário a confirmar)
+LOCATION:Silverstone Circuit\, Silverstone
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-11@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Áustria (horário a confirmar)
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-12@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Bélgica (horário a confirmar)
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-13@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Hungria (horário a confirmar)
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-14@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Itália (horário a confirmar)
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-15@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Espanha (horário a confirmar)
+LOCATION:Madring\, Madri
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-16@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Azerbaijão (horário a confirmar)
+LOCATION:Baku City Circuit\, Baku
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-17@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Turquia (horário a confirmar)
+LOCATION:Istanbul Park\, Istambul
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-18@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Singapura (horário a confirmar)
+LOCATION:Marina Bay Street Circuit\, Singapura
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-19@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Estados Unidos (horário a confirmar)
+LOCATION:Circuit of the Americas\, Austin
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-20@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Cidade do México (horário a confirmar)
+LOCATION:Autódromo Hermanos Rodríguez\, Cidade do México
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-21@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP São Paulo (horário a confirmar)
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-22@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Las Vegas (horário a confirmar)
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-23@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Catar (horário a confirmar)
+LOCATION:Lusail International Circuit\, Lusail
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2027-24@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GP Abu Dhabi (horário a confirmar)
+LOCATION:Yas Marina Circuit\, Abu Dhabi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR

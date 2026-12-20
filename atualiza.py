@@ -442,6 +442,16 @@ def main():
     else:
         log('sem novidades')
     json.dump(est, open(ESTADO, 'w'))
+    # agenda do iPhone (.ics por categoria), ao lado do dados.json publicado no site
+    try:
+        import agenda
+        aqui = os.path.dirname(os.path.abspath(__file__))
+        docs = os.path.dirname(os.path.dirname(SAIDA))  # .../docs/dados/dados.json -> .../docs
+        if os.path.basename(docs) == 'docs' and os.path.exists(SAIDA):
+            n = agenda.gerar(SAIDA, docs, os.path.join(aqui, 'circuitos.json'), os.path.join(aqui, 'nomes-en.json'))
+            if n: log('agenda atualizada:', n, 'arquivos')
+    except Exception as e:
+        log('agenda: erro', e)
 
 
 if __name__ == '__main__':
