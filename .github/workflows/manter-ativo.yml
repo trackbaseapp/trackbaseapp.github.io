@@ -1,0 +1,22 @@
+name: Manter ativo
+# O GitHub desliga tarefas agendadas depois de 60 dias sem atividade no repositório.
+# Uma vez por semana, esta tarefa reativa as duas pelo próprio GitHub (zera o prazo).
+on:
+  schedule:
+    - cron: '17 9 * * 1'   # segunda, 9h17 UTC
+  workflow_dispatch: {}
+permissions:
+  actions: write
+jobs:
+  manter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Reativar as tarefas agendadas
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for wf in atualiza.yml manter-ativo.yml; do
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable"
+            echo "ok: $wf"
+          done
