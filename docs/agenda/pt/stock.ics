@@ -1,0 +1,277 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · Stock Car
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#8B5CF6
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:Stock-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Curvelo (horário a confirmar)
+LOCATION:Circuito dos Cristais\, Curvelo (MG)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Cascavel (horário a confirmar)
+LOCATION:Autódromo Internacional de Cascavel\, Cascavel (PR)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Interlagos (horário a confirmar)
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Goiânia (horário a confirmar)
+LOCATION:Autódromo Internacional Ayrton Senna\, Goiânia
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Cuiabá (horário a confirmar)
+LOCATION:Autódromo Internacional de Mato Grosso\, Cuiabá (MT)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Mogi Guaçu (horário a confirmar)
+LOCATION:Autódromo Velocittà\, Mogi Guaçu (SP)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Santa Cruz do Sul (horário a confirmar)
+LOCATION:Autódromo Internacional de Santa Cruz do Sul\, Santa Cruz do Sul 
+ (RS)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Curvelo (horário a confirmar)
+LOCATION:Circuito dos Cristais\, Curvelo (MG)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Corrida Endurance (horário a confirmar)
+LOCATION:Autódromo Internacional Nelson Piquet\, Brasília (DF)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Cascavel (horário a confirmar)
+LOCATION:Autódromo Internacional de Cascavel\, Cascavel (PR)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-11@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Corrida do Milhão (horário a confirmar)
+LOCATION:Velopark\, Nova Santa Rita (RS)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2026-12@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Super Final (horário a confirmar)
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Chapecó (horário a confirmar)
+LOCATION:Autódromo Internacional de Chapecó\, Chapecó (SC)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Interlagos (horário a confirmar)
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Brasília (horário a confirmar)
+LOCATION:Autódromo Internacional Nelson Piquet\, Brasília (DF)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Goiânia (horário a confirmar)
+LOCATION:Autódromo Internacional Ayrton Senna\, Goiânia
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Cuiabá (horário a confirmar)
+LOCATION:Autódromo Internacional de Mato Grosso\, Cuiabá (MT)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Mogi Guaçu (horário a confirmar)
+LOCATION:Autódromo Velocittà\, Mogi Guaçu (SP)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Cascavel (horário a confirmar)
+LOCATION:Autódromo Internacional de Cascavel\, Cascavel (PR)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Goiânia (horário a confirmar)
+LOCATION:Autódromo Internacional Ayrton Senna\, Goiânia
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Santa Cruz do Sul (horário a confirmar)
+LOCATION:Autódromo Internacional de Santa Cruz do Sul\, Santa Cruz do Sul 
+ (RS)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Curvelo (horário a confirmar)
+LOCATION:Circuito dos Cristais\, Curvelo (MG)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-11@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Velopark (horário a confirmar)
+LOCATION:Velopark\, Nova Santa Rita (RS)
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Stock-2027-12@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Super Final (horário a confirmar)
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR
