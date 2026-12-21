@@ -232,6 +232,81 @@ def wec_temporada(ano):
     return out
 
 
+# ---------------------------------------------------------------- IMSA (Wikipédia)
+IMSA_CLASSES = [('GTP', 'Grand Touring Prototype (GTP)'), ('LMP2', 'Le Mans Prototype 2 (LMP2)'),
+                ('GTDPRO', 'GT Daytona Pro (GTD Pro)'), ('GTD', 'GT Daytona (GTD)')]
+
+
+def _secoes_em_ordem(pagina):
+    wiki_secao(pagina, [])  # baixa e guarda
+    h = _paginas.get(pagina, '')
+    partes = re.split(r'<h[2-5][^>]*>(.*?)</h[2-5]>', h, flags=re.S)
+    return [(texto(partes[i]), partes[i + 1]) for i in range(1, len(partes) - 1, 2)]
+
+
+def _separa_pilotos(lista):
+    """'Nick Yelloly / Renger van der Zande' (carro dividido) vira uma linha por piloto, com a mesma posição."""
+    out = []
+    for x in lista:
+        for n in [p.strip() for p in x['nome'].split(' / ') if p.strip()]:
+            out.append({**x, 'nome': n})
+    return out
+
+
+def imsa_temporada(ano):
+    secs = _secoes_em_ordem(f'{ano}_IMSA_SportsCar_Championship')
+    titulos = [t for t, _ in secs]
+    out = {'resultados': {}, 'classificacao': {}, 'inscritos': {}}
+    corpo = dict(secs)
+    # vencedores: a tabela vem em pares de linhas (equipe, depois pilotos) por etapa
+    for g in tabelas(corpo.get('Race results', '')):
+        cab = g[0] if g else []
+        if 'GTP Winning Team' not in cab:
+            continue
+        col = {k: cab.index(n) for k, n in (('GTP', 'GTP Winning Team'), ('LMP2', 'LMP2 Winning Team'), ('GTDPRO', 'GTD Pro Winning Team'), ('GTD', 'GTD Winning Team')) if n in cab}
+        linhas = [l for l in g[1:] if l and num(l[0]) is not None]
+        for a, b in zip(linhas[0::2], linhas[1::2]):
+            rnd = int(num(a[0])); r = {}
+            for k, i in col.items():
+                if len(a) > i and a[i] and not re.search(r'did not|not participate|^—$', a[i], re.I):
+                    r[k] = {'carro': a[i], 'pilotos': b[i] if len(b) > i else ''}
+            if r: out['resultados'][rnd] = r
+    # classificações: Drivers' / Teams' / Manufacturers' têm subseções com o mesmo nome; vale a ordem
+    def bloco(grupo):
+        if grupo not in titulos: return {}
+        i = titulos.index(grupo) + 1; d = {}
+        while i < len(secs) and secs[i][0].startswith('Standings:'):
+            for k, n in IMSA_CLASSES:
+                if n in secs[i][0] or (k == 'GTD' and secs[i][0].endswith('(GTD)')):
+                    d[k] = secs[i][1]
+            i += 1
+        return d
+    pil, fab = bloco("Drivers' Championships"), bloco("Manufacturers' Championships")
+    c = out['classificacao']
+    for k, _ in IMSA_CLASSES:
+        c[f'{k.lower()}_pilotos'] = _separa_pilotos(classificacao(pil.get(k, ''), 'Drivers'))
+        if k != 'LMP2':
+            c[f'{k.lower()}_fabricantes'] = classificacao(fab.get(k, ''), 'Manufacturer')
+    # inscritos da classe GTP (temporada ainda zerada)
+    for g in tabelas(corpo.get('Grand Touring Prototype (GTP)', '')):
+        cab = g[0] if g else []
+        if 'Team' not in cab or 'Drivers' not in cab:
+            continue
+        it, idr = cab.index('Team'), cab.index('Drivers')
+        ich = cab.index('Chassis') if 'Chassis' in cab else None
+        pilotos, equipes = [], []
+        for l in g[1:]:
+            if len(l) <= idr: continue
+            e = re.sub(r'\[.*?\]', '', l[it]).strip(); d = re.sub(r'\[.*?\]', '', l[idr]).strip()
+            if d and d not in ('TBA', 'TBC') and d not in [p['nome'] for p in pilotos]:
+                pilotos.append({'nome': d, 'equipe': e})
+            if e and e not in [x['nome'] for x in equipes]:
+                equipes.append({'nome': e, 'carro': l[ich] if ich is not None else ''})
+        out['inscritos']['GTP'] = {'pilotos': pilotos, 'equipes': equipes}
+        break
+    return out
+
+
 def f1_inscritos(ano):
     S = wiki_secao(f'{ano}_Formula_One_World_Championship', ['Entries'])
     pilotos, equipes = [], []
@@ -371,6 +446,22 @@ def montar(est=None, forcar=False):
             dados['classificacao'][f'WEC-{ano}'].update(rodada=len(w['resultados']), total=len(cal[f'wec_{ano}']['etapas']))
             if not w['hypercar_pilotos']:
                 dados['classificacao'][f'WEC-{ano}']['inscritos'] = w['inscritos']
+        if f'imsa_{ano}' in cal:
+            try:
+                im = imsa_temporada(ano)
+            except Exception as e:
+                log('IMSA', ano, 'falhou:', e); im = None
+            if im is not None:
+                for rnd, r in im['resultados'].items():
+                    dados['resultados'][f'IMSA-{ano}-{rnd}'] = r
+                bloco = dict(im['classificacao'], rodada=len(im['resultados']), total=len(cal[f'imsa_{ano}']['etapas']))
+                if not bloco.get('gtp_pilotos'): bloco['inscritos'] = im['inscritos']
+                dados['classificacao'][f'IMSA-{ano}'] = bloco
+                for e in cal[f'imsa_{ano}']['etapas']:
+                    r = im['resultados'].get(e['r'], {})
+                    if r.get('GTP'): e['vencedor'] = r['GTP']['pilotos'].replace(' / ', ' · ')
+                    elif r: e['vencedor'] = next(iter(r.values()))['pilotos'].replace(' / ', ' · ')
+    dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'
     # vencedor no próprio calendário (o app já mostra "Vencedor:" a partir dele)
     for chave, serie in (('f1_2026', 'F1'), ('f1_2027', 'F1'), ('wec_2026', 'WEC'), ('wec_2027', 'WEC')):
         ano = chave[-4:]

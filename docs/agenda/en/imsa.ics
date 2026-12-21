@@ -1,0 +1,261 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · IMSA
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#17A34A
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:IMSA-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20260124T184000Z
+DTEND:20260125T184000Z
+SUMMARY:🏁 24 Hours of Daytona
+LOCATION:Daytona International Speedway\, Daytona Beach
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 24 Hours of Daytona
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+TRANSP:TRANSPARENT
+SUMMARY:🏁 12 Hours of Sebring (start time TBC)
+LOCATION:Sebring International Raceway\, Sebring
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Long Beach Grand Prix (start time TBC)
+LOCATION:Long Beach Street Circuit\, Long Beach
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Monterey SportsCar Championship (start time TBC)
+LOCATION:WeatherTech Raceway Laguna Seca\, Monterey
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Detroit Sports Car Classic (start time TBC)
+LOCATION:Detroit Street Circuit\, Detroit
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:🏁 6 Hours of Watkins Glen (start time TBC)
+LOCATION:Watkins Glen International\, Watkins Glen
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Chevrolet Grand Prix (start time TBC)
+LOCATION:Canadian Tire Motorsport Park\, Bowmanville
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+TRANSP:TRANSPARENT
+SUMMARY:🏁 6 Hours of Road America (start time TBC)
+LOCATION:Road America\, Elkhart Lake
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GT Challenge at VIR (start time TBC)
+LOCATION:Virginia International Raceway\, Alton
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Battle on the Bricks (start time TBC)
+LOCATION:Indianapolis Motor Speedway\, Speedway
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2026-11@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Petit Le Mans (start time TBC)
+LOCATION:Michelin Raceway Road Atlanta\, Braselton
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20270130T184000Z
+DTEND:20270131T184000Z
+SUMMARY:🏁 24 Hours of Daytona
+LOCATION:Daytona International Speedway\, Daytona Beach
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 24 Hours of Daytona
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🏁 12 Hours of Sebring (start time TBC)
+LOCATION:Sebring International Raceway\, Sebring
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Long Beach Grand Prix (start time TBC)
+LOCATION:Long Beach Street Circuit\, Long Beach
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Monterey SportsCar Championship (start time TBC)
+LOCATION:WeatherTech Raceway Laguna Seca\, Monterey
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Detroit Sports Car Classic (start time TBC)
+LOCATION:Detroit Street Circuit\, Detroit
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:🏁 6 Hours of Watkins Glen (start time TBC)
+LOCATION:Watkins Glen International\, Watkins Glen
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Chevrolet Grand Prix (start time TBC)
+LOCATION:Canadian Tire Motorsport Park\, Bowmanville
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+TRANSP:TRANSPARENT
+SUMMARY:🏁 6 Hours of Road America (start time TBC)
+LOCATION:Road America\, Elkhart Lake
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🏁 GT Challenge at VIR (start time TBC)
+LOCATION:Virginia International Raceway\, Alton
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Battle on the Bricks (start time TBC)
+LOCATION:Indianapolis Motor Speedway\, Speedway
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:IMSA-2027-11@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Petit Le Mans (start time TBC)
+LOCATION:Michelin Raceway Road Atlanta\, Braselton
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR

@@ -13,6 +13,7 @@ from datetime import date, datetime, timedelta
 SERIES = {
     'f1': ('f1_', 'F1', {'pt': 'TrackBase · Fórmula 1', 'en': 'TrackBase · Formula 1'}, '#E10600'),
     'wec': ('wec_', 'WEC', {'pt': 'TrackBase · WEC', 'en': 'TrackBase · WEC'}, '#1E90FF'),
+    'imsa': ('imsa_', 'IMSA', {'pt': 'TrackBase · IMSA', 'en': 'TrackBase · IMSA'}, '#17A34A'),
     '24h': ('h24_', '24H', {'pt': 'TrackBase · 24 Horas', 'en': 'TrackBase · 24 Hours'}, '#F5B700'),
 }
 SESSOES_EN = {'TL1': 'FP1', 'TL2': 'FP2', 'TL3': 'FP3', 'Classificação': 'Qualifying', 'Classificação Sprint': 'Sprint Qualifying',
@@ -43,6 +44,14 @@ def utc(iso):
     return datetime.fromisoformat(iso.replace('Z', '+00:00')).strftime('%Y%m%dT%H%M%SZ')
 
 
+def duracao_min(e):
+    """duração em minutos: campo 'duracao' (IMSA: "6 h", "2h40", "1h40") ou o nome da prova."""
+    m = re.match(r'^\s*(\d+)\s*h\s*(\d+)?', e.get('duracao') or '')
+    if m:
+        return int(m.group(1)) * 60 + int(m.group(2) or 0)
+    return horas_do_evento(e.get('evento')) * 60
+
+
 def horas_do_evento(nome):
     m = re.search(r'(\d+)\s*(Horas|Hours)', nome or '')
     if m:
@@ -60,7 +69,10 @@ def nome_en(serie, e, en):
     if ev in en:
         return en[ev]
     m = re.match(r'^(\d+) Horas d[eao] (.+)$', ev)
-    return f"{m.group(1)} Hours of {en.get(m.group(2), m.group(2))}" if m else ev
+    if m:
+        return f"{m.group(1)} Hours of {en.get(m.group(2), m.group(2))}"
+    g = re.match(r'^GP de (.+)$', ev)
+    return f"{g.group(1)} Grand Prix" if g else ev
 
 
 def eventos(cal, chave, serie, lang, circ, en):
@@ -86,12 +98,12 @@ def eventos(cal, chave, serie, lang, circ, en):
                     continue
             elif e.get('hora'):
                 ini = e['hora']
-                fim = (datetime.fromisoformat(ini.replace('Z', '+00:00')) + timedelta(hours=horas_do_evento(e.get('evento')))).isoformat()
+                fim = (datetime.fromisoformat(ini.replace('Z', '+00:00')) + timedelta(minutes=duracao_min(e))).isoformat()
                 out.append(dict(uid=uid0, titulo=f"🏁 {nome}", ini=utc(ini), fim=utc(fim), lugar=lugar, nota=nota, alarme=True))
                 continue
             # sem horário divulgado: evento de dia inteiro (24 h ocupam a véspera e o dia)
             d = date.fromisoformat(e['data'])
-            d0 = d - timedelta(days=1) if (serie == '24H' or horas_do_evento(e.get('evento')) >= 24) else d
+            d0 = d - timedelta(days=1) if (serie == '24H' or duracao_min(e) >= 24 * 60) else d
             falta = ' (horário a confirmar)' if lang == 'pt' else ' (start time TBC)'
             out.append(dict(uid=uid0, titulo=f"🏁 {nome}{falta}", dia0=d0.strftime('%Y%m%d'), dia1=(d + timedelta(days=1)).strftime('%Y%m%d'),
                             lugar=lugar, nota=nota, alarme=False))
