@@ -16,6 +16,7 @@ SERIES = {
     'imsa': ('imsa_', 'IMSA', {'pt': 'TrackBase · IMSA', 'en': 'TrackBase · IMSA'}, '#17A34A'),
     '24h': ('h24_', '24H', {'pt': 'TrackBase · 24 Horas', 'en': 'TrackBase · 24 Hours'}, '#F5B700'),
     'motogp': ('motogp_', 'MotoGP', {'pt': 'TrackBase · MotoGP', 'en': 'TrackBase · MotoGP'}, '#FF5A1F'),
+    'stock': ('stock_', 'Stock', {'pt': 'TrackBase · Stock Car', 'en': 'TrackBase · Stock Car'}, '#8B5CF6'),
 }
 SESSOES_EN = {'TL1': 'FP1', 'TL2': 'FP2', 'TL3': 'FP3', 'Classificação': 'Qualifying', 'Classificação Sprint': 'Sprint Qualifying',
               'Classificação da Sprint': 'Sprint Qualifying', 'Sprint': 'Sprint', 'Corrida': 'Race'}

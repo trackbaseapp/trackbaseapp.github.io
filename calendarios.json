@@ -1174,5 +1174,173 @@
     "sprint": true
    }
   ]
+ },
+ "stock_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Curvelo",
+    "circuito": "curvelo",
+    "data": "2026-03-08",
+    "vencedor": "Enzo Elias / Felipe Fraga"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2026-03-29",
+    "vencedor": "Guilherme Salas / Nelson Piquet Jr."
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-04-26",
+    "vencedor": "Léo Reis / Guilherme Salas"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Goiânia",
+    "circuito": "goiania",
+    "data": "2026-05-17",
+    "vencedor": "Felipe Fraga / Gaetano di Mauro"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Cuiabá",
+    "circuito": "cuiaba",
+    "data": "2026-06-20",
+    "vencedor": "Felipe Baptista / Nelson Piquet Jr.",
+    "nota": "corrida noturna"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Mogi Guaçu",
+    "circuito": "velocitta",
+    "data": "2026-07-26",
+    "vencedor": "Gaetano di Mauro / Felipe Baptista"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2026-08-09",
+    "vencedor": "Felipe Baptista / Felipe Fraga"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Curvelo",
+    "circuito": "curvelo",
+    "data": "2026-09-06",
+    "vencedor": "Léo Reis / César Ramos"
+   },
+   {
+    "r": 9,
+    "evento": "Corrida Endurance",
+    "circuito": "brasilia",
+    "data": "2026-09-27",
+    "vencedor": "Sérgio Sette Câmara e Lucas di Grassi",
+    "nota": "corrida única de duplas"
+   },
+   {
+    "r": 10,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2026-10-18",
+    "vencedor": "Felipe Fraga / Gabriel Casagrande"
+   },
+   {
+    "r": 11,
+    "evento": "Corrida do Milhão",
+    "circuito": "velopark",
+    "data": "2026-11-15",
+    "vencedor": "Gaetano di Mauro / Felipe Baptista"
+   },
+   {
+    "r": 12,
+    "evento": "Super Final",
+    "circuito": "interlagos",
+    "data": "2026-12-13",
+    "vencedor": "Felipe Massa / Guilherme Salas"
+   }
+  ]
+ },
+ "stock_2027": {
+  "status": "calendário divulgado em dezembro de 2026",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Chapecó",
+    "circuito": "chapeco",
+    "data": "2027-03-07"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Brasília",
+    "circuito": "brasilia",
+    "data": "2027-04-25"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Goiânia",
+    "circuito": "goiania",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Cuiabá",
+    "circuito": "cuiaba",
+    "data": "2027-05-23"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Mogi Guaçu",
+    "circuito": "velocitta",
+    "data": "2027-06-20"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2027-07-18"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Goiânia",
+    "circuito": "goiania",
+    "data": "2027-08-15"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2027-09-26"
+   },
+   {
+    "r": 10,
+    "evento": "Etapa de Curvelo",
+    "circuito": "curvelo",
+    "data": "2027-10-24"
+   },
+   {
+    "r": 11,
+    "evento": "Etapa do Velopark",
+    "circuito": "velopark",
+    "data": "2027-11-21"
+   },
+   {
+    "r": 12,
+    "evento": "Super Final",
+    "circuito": "interlagos",
+    "data": "2027-12-05"
+   }
+  ]
  }
 }
