@@ -833,5 +833,346 @@
     "classes": "todas as classes"
    }
   ]
+ },
+ "motogp_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "gp": "Tailândia",
+    "circuito": "buriram",
+    "data": "2026-03-01",
+    "sprint": true,
+    "vencedor": "Marco Bezzecchi"
+   },
+   {
+    "r": 2,
+    "gp": "Brasil",
+    "circuito": "goiania",
+    "data": "2026-03-22",
+    "sprint": true,
+    "vencedor": "Marco Bezzecchi"
+   },
+   {
+    "r": 3,
+    "gp": "Américas",
+    "circuito": "cota",
+    "data": "2026-03-29",
+    "sprint": true,
+    "vencedor": "Marco Bezzecchi"
+   },
+   {
+    "r": 4,
+    "gp": "Espanha",
+    "circuito": "jerez",
+    "data": "2026-04-26",
+    "sprint": true,
+    "vencedor": "Álex Márquez"
+   },
+   {
+    "r": 5,
+    "gp": "França",
+    "circuito": "le-mans-bugatti",
+    "data": "2026-05-10",
+    "sprint": true,
+    "vencedor": "Jorge Martín"
+   },
+   {
+    "r": 6,
+    "gp": "Catalunha",
+    "circuito": "barcelona",
+    "data": "2026-05-17",
+    "sprint": true,
+    "vencedor": "Fabio Di Giannantonio"
+   },
+   {
+    "r": 7,
+    "gp": "Itália",
+    "circuito": "mugello",
+    "data": "2026-05-31",
+    "sprint": true,
+    "vencedor": "Marco Bezzecchi"
+   },
+   {
+    "r": 8,
+    "gp": "Hungria",
+    "circuito": "balaton-park",
+    "data": "2026-06-07",
+    "sprint": true,
+    "vencedor": "Marc Márquez"
+   },
+   {
+    "r": 9,
+    "gp": "República Tcheca",
+    "circuito": "brno",
+    "data": "2026-06-21",
+    "sprint": true,
+    "vencedor": "Marc Márquez"
+   },
+   {
+    "r": 10,
+    "gp": "Holanda",
+    "circuito": "assen",
+    "data": "2026-06-28",
+    "sprint": true,
+    "vencedor": "Ai Ogura"
+   },
+   {
+    "r": 11,
+    "gp": "Alemanha",
+    "circuito": "sachsenring",
+    "data": "2026-07-12",
+    "sprint": true,
+    "vencedor": "Marc Márquez"
+   },
+   {
+    "r": 12,
+    "gp": "Grã-Bretanha",
+    "circuito": "silverstone",
+    "data": "2026-08-09",
+    "sprint": true,
+    "vencedor": "Raúl Fernández"
+   },
+   {
+    "r": 13,
+    "gp": "Aragão",
+    "circuito": "aragon",
+    "data": "2026-08-30",
+    "sprint": true,
+    "vencedor": "Marc Márquez"
+   },
+   {
+    "r": 14,
+    "gp": "San Marino",
+    "circuito": "misano",
+    "data": "2026-09-13",
+    "sprint": true,
+    "vencedor": "Marc Márquez"
+   },
+   {
+    "r": 15,
+    "gp": "Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2026-09-20",
+    "sprint": true,
+    "vencedor": "Pedro Acosta"
+   },
+   {
+    "r": 16,
+    "gp": "Japão",
+    "circuito": "motegi",
+    "data": "2026-10-04",
+    "sprint": true,
+    "vencedor": "Marc Márquez"
+   },
+   {
+    "r": 17,
+    "gp": "Indonésia",
+    "circuito": "mandalika",
+    "data": "2026-10-11",
+    "sprint": true,
+    "vencedor": "Marco Bezzecchi"
+   },
+   {
+    "r": 18,
+    "gp": "Austrália",
+    "circuito": "phillip-island",
+    "data": "2026-10-25",
+    "sprint": true,
+    "nota": "GP cancelado pela chuva (só a sprint foi disputada)"
+   },
+   {
+    "r": 19,
+    "gp": "Malásia",
+    "circuito": "sepang",
+    "data": "2026-11-01",
+    "sprint": true,
+    "vencedor": "Marc Márquez"
+   },
+   {
+    "r": 20,
+    "gp": "Catar",
+    "circuito": "lusail",
+    "data": "2026-11-08",
+    "sprint": true,
+    "vencedor": "Marco Bezzecchi",
+    "nota": "adiado de 12 de abril"
+   },
+   {
+    "r": 21,
+    "gp": "Portugal",
+    "circuito": "portimao",
+    "data": "2026-11-22",
+    "sprint": true,
+    "vencedor": "Marco Bezzecchi"
+   },
+   {
+    "r": 22,
+    "gp": "Valência",
+    "circuito": "valencia",
+    "data": "2026-11-29",
+    "sprint": true,
+    "vencedor": "Raúl Fernández"
+   }
+  ]
+ },
+ "motogp_2027": {
+  "status": "calendário provisório",
+  "etapas": [
+   {
+    "r": 1,
+    "gp": "Tailândia",
+    "circuito": "buriram",
+    "data": "2027-03-07",
+    "sprint": true
+   },
+   {
+    "r": 2,
+    "gp": "Catar",
+    "circuito": "lusail",
+    "data": "2027-03-14",
+    "sprint": true
+   },
+   {
+    "r": 3,
+    "gp": "Brasil",
+    "circuito": "goiania",
+    "data": "2027-04-04",
+    "sprint": true
+   },
+   {
+    "r": 4,
+    "gp": "Argentina",
+    "circuito": "buenos-aires",
+    "data": "2027-04-11",
+    "sprint": true
+   },
+   {
+    "r": 5,
+    "gp": "Américas",
+    "circuito": "cota",
+    "data": "2027-04-25",
+    "sprint": true
+   },
+   {
+    "r": 6,
+    "gp": "Espanha",
+    "circuito": "jerez",
+    "data": "2027-05-09",
+    "sprint": true
+   },
+   {
+    "r": 7,
+    "gp": "França",
+    "circuito": "le-mans-bugatti",
+    "data": "2027-05-16",
+    "sprint": true
+   },
+   {
+    "r": 8,
+    "gp": "Itália",
+    "circuito": "mugello",
+    "data": "2027-05-30",
+    "sprint": true
+   },
+   {
+    "r": 9,
+    "gp": "Catalunha",
+    "circuito": "barcelona",
+    "data": "2027-06-13",
+    "sprint": true
+   },
+   {
+    "r": 10,
+    "gp": "Holanda",
+    "circuito": "assen",
+    "data": "2027-06-27",
+    "sprint": true
+   },
+   {
+    "r": 11,
+    "gp": "Alemanha",
+    "circuito": "sachsenring",
+    "data": "2027-07-11",
+    "sprint": true
+   },
+   {
+    "r": 12,
+    "gp": "República Tcheca",
+    "circuito": "brno",
+    "data": "2027-07-18",
+    "sprint": true
+   },
+   {
+    "r": 13,
+    "gp": "Grã-Bretanha",
+    "circuito": "silverstone",
+    "data": "2027-08-15",
+    "sprint": true
+   },
+   {
+    "r": 14,
+    "gp": "Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2027-08-29",
+    "sprint": true
+   },
+   {
+    "r": 15,
+    "gp": "San Marino",
+    "circuito": "misano",
+    "data": "2027-09-12",
+    "sprint": true
+   },
+   {
+    "r": 16,
+    "gp": "Aragão",
+    "circuito": "aragon",
+    "data": "2027-09-19",
+    "sprint": true
+   },
+   {
+    "r": 17,
+    "gp": "Portugal",
+    "circuito": "portimao",
+    "data": "2027-10-03",
+    "sprint": true
+   },
+   {
+    "r": 18,
+    "gp": "Japão",
+    "circuito": "motegi",
+    "data": "2027-10-17",
+    "sprint": true
+   },
+   {
+    "r": 19,
+    "gp": "Malásia",
+    "circuito": "sepang",
+    "data": "2027-10-24",
+    "sprint": true
+   },
+   {
+    "r": 20,
+    "gp": "Indonésia",
+    "circuito": "mandalika",
+    "data": "2027-10-31",
+    "sprint": true
+   },
+   {
+    "r": 21,
+    "gp": "Austrália",
+    "circuito": "adelaide",
+    "data": "2027-11-14",
+    "sprint": true
+   },
+   {
+    "r": 22,
+    "gp": "Valência",
+    "circuito": "valencia",
+    "data": "2027-11-28",
+    "sprint": true
+   }
+  ]
  }
 }

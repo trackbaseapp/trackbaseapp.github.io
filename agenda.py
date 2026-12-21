@@ -15,6 +15,7 @@ SERIES = {
     'wec': ('wec_', 'WEC', {'pt': 'TrackBase · WEC', 'en': 'TrackBase · WEC'}, '#1E90FF'),
     'imsa': ('imsa_', 'IMSA', {'pt': 'TrackBase · IMSA', 'en': 'TrackBase · IMSA'}, '#17A34A'),
     '24h': ('h24_', '24H', {'pt': 'TrackBase · 24 Horas', 'en': 'TrackBase · 24 Hours'}, '#F5B700'),
+    'motogp': ('motogp_', 'MotoGP', {'pt': 'TrackBase · MotoGP', 'en': 'TrackBase · MotoGP'}, '#FF5A1F'),
 }
 SESSOES_EN = {'TL1': 'FP1', 'TL2': 'FP2', 'TL3': 'FP3', 'Classificação': 'Qualifying', 'Classificação Sprint': 'Sprint Qualifying',
               'Classificação da Sprint': 'Sprint Qualifying', 'Sprint': 'Sprint', 'Corrida': 'Race'}
@@ -62,7 +63,7 @@ def horas_do_evento(nome):
 
 
 def nome_en(serie, e, en):
-    if serie == 'F1':
+    if serie in ('F1', 'MotoGP'):
         gp = e.get('gp', '')
         return en.get('GP:' + gp) or f"{en.get(gp, gp)} GP"
     ev = e.get('evento', '')
@@ -80,7 +81,7 @@ def eventos(cal, chave, serie, lang, circ, en):
     for k in sorted(x for x in cal if x.startswith(chave)):
         ano = k.split('_')[1]
         for e in cal[k].get('etapas', []):
-            nome = (f"GP {e.get('gp')}" if serie == 'F1' else e.get('evento', '')) if lang == 'pt' else nome_en(serie, e, en)
+            nome = (f"GP {'das Américas' if e.get('gp') == 'Américas' else e.get('gp')}" if serie in ('F1', 'MotoGP') else e.get('evento', '')) if lang == 'pt' else nome_en(serie, e, en)
             lugar = circ.get(e.get('circuito'), '')
             uid0 = f"{serie}-{ano}-{e.get('r')}"
             nota = 'Abra o TrackBase para a ficha do circuito.' if lang == 'pt' else 'Open TrackBase for the circuit guide.'
