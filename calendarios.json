@@ -13,7 +13,9 @@
    "https://sportscar365.com/other-series/creventic/24hseries/up2race-secures-commanding-24h-barcelona-win/",
    "https://www.timeslive.co.za/motoring/2026-09-21-michelin-24h-series-to-race-at-kyalami-in-january-2027/",
    "https://en.wikipedia.org/wiki/2026_IMSA_SportsCar_Championship",
-   "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship"
+   "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship",
+   "https://en.wikipedia.org/wiki/2026_NASCAR_Cup_Series",
+   "https://en.wikipedia.org/wiki/2027_NASCAR_Cup_Series"
   ],
   "observacao": "Datas = dia da corrida. F1 2027 conferido em 10/12/2026 com a Wikipédia e o anúncio oficial da F1 (16/09/2026): Itália R14 (5/set), Espanha R15 (12/set, Madring), 10 sprints. 24 Horas conferidas em 12/12/2026."
  },
@@ -1340,6 +1342,484 @@
     "evento": "Super Final",
     "circuito": "interlagos",
     "data": "2027-12-05"
+   }
+  ]
+ },
+ "nascar_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Daytona 500",
+    "circuito": "daytona",
+    "data": "2026-02-15",
+    "hora": "2026-02-15T18:30:00Z"
+   },
+   {
+    "r": 2,
+    "evento": "Autotrader 400",
+    "circuito": "atlanta",
+    "data": "2026-02-22",
+    "hora": "2026-02-22T20:00:00Z"
+   },
+   {
+    "r": 3,
+    "evento": "DuraMAX Texas Grand Prix",
+    "circuito": "cota",
+    "data": "2026-03-01",
+    "hora": "2026-03-01T20:30:00Z"
+   },
+   {
+    "r": 4,
+    "evento": "Straight Talk Wireless 500",
+    "circuito": "phoenix",
+    "data": "2026-03-08",
+    "hora": "2026-03-08T19:30:00Z"
+   },
+   {
+    "r": 5,
+    "evento": "Pennzoil 400",
+    "circuito": "las-vegas-ms",
+    "data": "2026-03-15",
+    "hora": "2026-03-15T20:00:00Z"
+   },
+   {
+    "r": 6,
+    "evento": "Goodyear 400",
+    "circuito": "darlington",
+    "data": "2026-03-22",
+    "hora": "2026-03-22T19:00:00Z"
+   },
+   {
+    "r": 7,
+    "evento": "Cook Out 400",
+    "circuito": "martinsville",
+    "data": "2026-03-29",
+    "hora": "2026-03-29T19:30:00Z"
+   },
+   {
+    "r": 8,
+    "evento": "Food City 500",
+    "circuito": "bristol",
+    "data": "2026-04-12",
+    "hora": "2026-04-12T19:00:00Z"
+   },
+   {
+    "r": 9,
+    "evento": "AdventHealth 400",
+    "circuito": "kansas",
+    "data": "2026-04-19",
+    "hora": "2026-04-19T18:00:00Z"
+   },
+   {
+    "r": 10,
+    "evento": "Jack Link's 500",
+    "circuito": "talladega",
+    "data": "2026-04-26",
+    "hora": "2026-04-26T19:00:00Z"
+   },
+   {
+    "r": 11,
+    "evento": "Würth 400",
+    "circuito": "texas",
+    "data": "2026-05-03",
+    "hora": "2026-05-03T19:30:00Z"
+   },
+   {
+    "r": 12,
+    "evento": "Go Bowling at The Glen",
+    "circuito": "watkins-glen",
+    "data": "2026-05-10",
+    "hora": "2026-05-10T19:00:00Z"
+   },
+   {
+    "r": 13,
+    "evento": "Coca-Cola 600",
+    "circuito": "charlotte",
+    "data": "2026-05-24",
+    "hora": "2026-05-24T22:00:00Z"
+   },
+   {
+    "r": 14,
+    "evento": "Cracker Barrel 400",
+    "circuito": "nashville",
+    "data": "2026-05-31",
+    "hora": "2026-05-31T23:00:00Z"
+   },
+   {
+    "r": 15,
+    "evento": "FireKeepers Casino 400",
+    "circuito": "michigan",
+    "data": "2026-06-07",
+    "hora": "2026-06-07T19:00:00Z"
+   },
+   {
+    "r": 16,
+    "evento": "The Great American Getaway 400",
+    "circuito": "pocono",
+    "data": "2026-06-14",
+    "hora": "2026-06-14T17:00:00Z"
+   },
+   {
+    "r": 17,
+    "evento": "Anduril 250",
+    "circuito": "coronado",
+    "data": "2026-06-21",
+    "hora": "2026-06-21T20:00:00Z"
+   },
+   {
+    "r": 18,
+    "evento": "Toyota/Save Mart 350",
+    "circuito": "sonoma",
+    "data": "2026-06-28",
+    "hora": "2026-06-28T19:30:00Z"
+   },
+   {
+    "r": 19,
+    "evento": "eero 400",
+    "circuito": "chicagoland",
+    "data": "2026-07-05",
+    "hora": "2026-07-05T22:00:00Z"
+   },
+   {
+    "r": 20,
+    "evento": "Quaker State 400",
+    "circuito": "atlanta",
+    "data": "2026-07-12",
+    "hora": "2026-07-12T23:00:00Z"
+   },
+   {
+    "r": 21,
+    "evento": "Window World 450",
+    "circuito": "north-wilkesboro",
+    "data": "2026-07-19",
+    "hora": "2026-07-19T23:00:00Z"
+   },
+   {
+    "r": 22,
+    "evento": "Brickyard 400",
+    "circuito": "indianapolis-oval",
+    "data": "2026-07-26",
+    "hora": "2026-07-26T18:00:00Z"
+   },
+   {
+    "r": 23,
+    "evento": "Iowa Corn 350",
+    "circuito": "iowa",
+    "data": "2026-08-09",
+    "hora": "2026-08-09T19:30:00Z"
+   },
+   {
+    "r": 24,
+    "evento": "Cook Out 400",
+    "circuito": "richmond",
+    "data": "2026-08-15",
+    "hora": "2026-08-15T23:00:00Z"
+   },
+   {
+    "r": 25,
+    "evento": "Dollar Tree 301",
+    "circuito": "new-hampshire",
+    "data": "2026-08-23",
+    "hora": "2026-08-23T18:00:00Z"
+   },
+   {
+    "r": 26,
+    "evento": "Coke Zero Sugar 400",
+    "circuito": "daytona",
+    "data": "2026-08-29",
+    "hora": "2026-08-29T23:30:00Z"
+   },
+   {
+    "r": 27,
+    "evento": "Cook Out Southern 500",
+    "circuito": "darlington",
+    "data": "2026-09-06",
+    "hora": "2026-09-06T21:00:00Z"
+   },
+   {
+    "r": 28,
+    "evento": "Enjoy Illinois 300",
+    "circuito": "gateway",
+    "data": "2026-09-13",
+    "hora": "2026-09-13T19:00:00Z"
+   },
+   {
+    "r": 29,
+    "evento": "Bass Pro Shops Night Race",
+    "circuito": "bristol",
+    "data": "2026-09-19",
+    "hora": "2026-09-19T23:30:00Z"
+   },
+   {
+    "r": 30,
+    "evento": "Hollywood Casino 400",
+    "circuito": "kansas",
+    "data": "2026-09-27",
+    "hora": "2026-09-27T19:00:00Z"
+   },
+   {
+    "r": 31,
+    "evento": "South Point 400",
+    "circuito": "las-vegas-ms",
+    "data": "2026-10-04",
+    "hora": "2026-10-04T21:30:00Z"
+   },
+   {
+    "r": 32,
+    "evento": "Bank of America 400",
+    "circuito": "charlotte",
+    "data": "2026-10-11",
+    "hora": "2026-10-11T19:00:00Z"
+   },
+   {
+    "r": 33,
+    "evento": "Freeway Insurance 500",
+    "circuito": "phoenix",
+    "data": "2026-10-18",
+    "hora": "2026-10-18T19:00:00Z"
+   },
+   {
+    "r": 34,
+    "evento": "YellaWood 500",
+    "circuito": "talladega",
+    "data": "2026-10-25",
+    "hora": "2026-10-25T18:00:00Z"
+   },
+   {
+    "r": 35,
+    "evento": "Xfinity 500",
+    "circuito": "martinsville",
+    "data": "2026-11-01",
+    "hora": "2026-11-01T19:00:00Z"
+   },
+   {
+    "r": 36,
+    "evento": "Season Finale 400",
+    "circuito": "homestead",
+    "data": "2026-11-08",
+    "hora": "2026-11-08T20:00:00Z"
+   }
+  ]
+ },
+ "nascar_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Daytona 500",
+    "circuito": "daytona",
+    "data": "2027-02-21"
+   },
+   {
+    "r": 2,
+    "evento": "Autotrader 400",
+    "circuito": "atlanta",
+    "data": "2027-02-28"
+   },
+   {
+    "r": 3,
+    "evento": "DuraMAX Grand Prix",
+    "circuito": "cota",
+    "data": "2027-03-07"
+   },
+   {
+    "r": 4,
+    "evento": "Straight Talk Wireless 500",
+    "circuito": "phoenix",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 5,
+    "evento": "Pennzoil 400",
+    "circuito": "las-vegas-ms",
+    "data": "2027-03-21"
+   },
+   {
+    "r": 6,
+    "evento": "Goodyear 400",
+    "circuito": "darlington",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 7,
+    "evento": "Food City 500",
+    "circuito": "bristol",
+    "data": "2027-04-11"
+   },
+   {
+    "r": 8,
+    "evento": "Cook Out 400",
+    "circuito": "martinsville",
+    "data": "2027-04-18"
+   },
+   {
+    "r": 9,
+    "evento": "Jack Link's 500",
+    "circuito": "talladega",
+    "data": "2027-04-25"
+   },
+   {
+    "r": 10,
+    "evento": "Würth 400",
+    "circuito": "texas",
+    "data": "2027-05-02"
+   },
+   {
+    "r": 11,
+    "evento": "AdventHealth 400",
+    "circuito": "kansas",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 12,
+    "evento": "Ecosave 400",
+    "circuito": "dover",
+    "data": "2027-05-16"
+   },
+   {
+    "r": 13,
+    "evento": "Coca-Cola 600",
+    "circuito": "charlotte",
+    "data": "2027-05-30"
+   },
+   {
+    "r": 14,
+    "evento": "Cracker Barrel 400",
+    "circuito": "nashville",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 15,
+    "evento": "The Great American Getaway 400",
+    "circuito": "pocono",
+    "data": "2027-06-13"
+   },
+   {
+    "r": 16,
+    "evento": "FireKeepers Casino 400",
+    "circuito": "michigan",
+    "data": "2027-06-20"
+   },
+   {
+    "r": 17,
+    "evento": "eero 400",
+    "circuito": "chicagoland",
+    "data": "2027-06-27"
+   },
+   {
+    "r": 18,
+    "evento": "Iowa Corn 350",
+    "circuito": "iowa",
+    "data": "2027-07-04"
+   },
+   {
+    "r": 19,
+    "evento": "Toyota/Save Mart 350",
+    "circuito": "sonoma",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 20,
+    "evento": "Dollar Tree 400",
+    "circuito": "atlanta",
+    "data": "2027-07-18"
+   },
+   {
+    "r": 21,
+    "evento": "Brickyard 400",
+    "circuito": "indianapolis-oval",
+    "data": "2027-07-25"
+   },
+   {
+    "r": 22,
+    "evento": "Anduril 250",
+    "circuito": "coronado",
+    "data": "2027-08-01"
+   },
+   {
+    "r": 23,
+    "evento": "Bass Pro Shops Night Race",
+    "circuito": "bristol",
+    "data": "2027-08-14"
+   },
+   {
+    "r": 24,
+    "evento": "Enjoy Illinois 300",
+    "circuito": "gateway",
+    "data": "2027-08-22"
+   },
+   {
+    "r": 25,
+    "evento": "Coke Zero Sugar 400",
+    "circuito": "daytona",
+    "data": "2027-08-28"
+   },
+   {
+    "r": 26,
+    "evento": "Cook Out Southern 500",
+    "circuito": "darlington",
+    "data": "2027-09-05"
+   },
+   {
+    "r": 27,
+    "evento": "Cook Out 400",
+    "circuito": "richmond",
+    "data": "2027-09-11"
+   },
+   {
+    "r": 28,
+    "evento": "Busch Light at The Glen",
+    "circuito": "watkins-glen",
+    "data": "2027-09-19"
+   },
+   {
+    "r": 29,
+    "evento": "Dollar Tree 301",
+    "circuito": "new-hampshire",
+    "data": "2027-09-26"
+   },
+   {
+    "r": 30,
+    "evento": "Hollywood Casino 400",
+    "circuito": "kansas",
+    "data": "2027-10-03"
+   },
+   {
+    "r": 31,
+    "evento": "South Point 400",
+    "circuito": "las-vegas-ms",
+    "data": "2027-10-10"
+   },
+   {
+    "r": 32,
+    "evento": "Bank of America 400",
+    "circuito": "charlotte",
+    "data": "2027-10-17"
+   },
+   {
+    "r": 33,
+    "evento": "Freeway Insurance 500",
+    "circuito": "phoenix",
+    "data": "2027-10-24"
+   },
+   {
+    "r": 34,
+    "evento": "YellaWood 500",
+    "circuito": "talladega",
+    "data": "2027-10-31"
+   },
+   {
+    "r": 35,
+    "evento": "Xfinity 500",
+    "circuito": "martinsville",
+    "data": "2027-11-07"
+   },
+   {
+    "r": 36,
+    "evento": "Season Finale 400",
+    "circuito": "homestead",
+    "data": "2027-11-14"
    }
   ]
  }

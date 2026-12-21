@@ -335,6 +335,57 @@ def stock_temporada(ano):
     return out
 
 
+# ---------------------------------------------------------------- NASCAR Cup Series (Wikipédia)
+def nascar_temporada(ano):
+    pag = f'{ano}_NASCAR_Cup_Series'
+    S = wiki_secao(pag, ['Race results', "Drivers' championship", "Manufacturers' championship", 'Chartered teams', 'Full-time chartered teams'])
+    out = {'resultados': {}, 'pilotos': [], 'construtores': [], 'inscritos': {'pilotos': [], 'equipes': []}}
+    # equipe e marca de cada piloto (tabela de equipes com contrato)
+    eq = {}
+    for g in tabelas(S.get('Chartered teams', '') or S.get('Full-time chartered teams', '')):
+        cab = next((l for l in g if 'Driver' in l and 'Team' in l), None)
+        if not cab: continue
+        for l in g[g.index(cab) + 1:]:
+            if len(l) < len(cab): continue
+            d = re.sub(r'\s+\d+$', '', l[cab.index('Driver')]).strip()  # 'Alex Bowman 32' (nota) vira 'Alex Bowman'
+            t, m, n = l[cab.index('Team')], l[cab.index('Manufacturer')], l[cab.index('No.')]
+            if d and d not in eq:
+                eq[d] = {'equipe': t, 'marca': m, 'numero': n}
+                out['inscritos']['pilotos'].append({'nome': d, 'equipe': t, 'carro': m, 'numero': n})
+            if t and t not in [x['nome'] for x in out['inscritos']['equipes']]:
+                out['inscritos']['equipes'].append({'nome': t, 'carro': m})
+    for g in tabelas(S.get('Race results', '')):
+        cab = next((l for l in g if 'Winning driver' in l), None)
+        if not cab: continue
+        for l in g[g.index(cab) + 1:]:
+            if len(l) != len(cab) or num(l[0]) is None: continue
+            w = l[cab.index('Winning driver')]
+            if not w: continue
+            out['resultados'][int(num(l[0]))] = {'vencedor': w, 'marca': l[cab.index('Manufacturer')],
+                                                'pole': l[cab.index('Pole position')], 'mais_voltas': l[cab.index('Most laps led')]}
+    for g in tabelas(S.get("Drivers' championship", '')):
+        cab = next((l for l in g if l[:2] == ['Pos.', 'Driver'] and 'Pts.' in l), None)
+        if not cab: continue
+        ip = cab.index('Pts.')
+        for l in g[g.index(cab) + 1:]:
+            if l[:2] == ['Pos.', 'Driver']: continue  # cabeçalho repetido (depois do corte do Chase)
+            if len(l) <= ip or num(l[0]) is None or num(l[ip]) is None: continue
+            nome = l[1]; info = eq.get(nome, {})
+            item = {'pos': int(num(l[0])), 'nome': nome, 'equipe': info.get('equipe', ''), 'marca': info.get('marca', ''), 'pontos': num(l[ip])}
+            v = sum(1 for x in l[2:ip] if re.sub(r'[^0-9]', '', x) == '1')
+            if v: item['vitorias'] = v
+            out['pilotos'].append(item)
+        break
+    for g in tabelas(S.get("Manufacturers' championship", '')):
+        cab = next((l for l in g if l[:2] == ['Pos', 'Manufacturer']), None)
+        if not cab: continue
+        for l in g[g.index(cab) + 1:]:
+            if len(l) >= 4 and num(l[0]) is not None:
+                out['construtores'].append({'pos': int(num(l[0])), 'nome': l[1], 'vitorias': num(l[2]), 'pontos': num(l[3])})
+        break
+    return out
+
+
 # ---------------------------------------------------------------- IMSA (Wikipédia)
 IMSA_CLASSES = [('GTP', 'Grand Touring Prototype (GTP)'), ('LMP2', 'Le Mans Prototype 2 (LMP2)'),
                 ('GTDPRO', 'GT Daytona Pro (GTD Pro)'), ('GTD', 'GT Daytona (GTD)')]
@@ -598,7 +649,23 @@ def montar(est=None, forcar=False):
                     if not r: continue
                     ws = [c['vencedor'] for c in r['corridas']]
                     e['vencedor'] = ws[0] if len(ws) == 1 else ' / '.join(ws)
+        if f'nascar_{ano}' in cal:
+            try:
+                nc = nascar_temporada(ano)
+            except Exception as e:
+                log('NASCAR', ano, 'falhou:', e); nc = None
+            if nc is not None:
+                for rnd, r in nc['resultados'].items():
+                    dados['resultados'][f'NASCAR-{ano}-{rnd}'] = r
+                bloco = {'pilotos': nc['pilotos'], 'construtores': nc['construtores'], 'rodada': len(nc['resultados']),
+                         'total': len(cal[f'nascar_{ano}']['etapas'])}
+                if not nc['pilotos']: bloco['inscritos'] = nc['inscritos']
+                dados['classificacao'][f'NASCAR-{ano}'] = bloco
+                for e in cal[f'nascar_{ano}']['etapas']:
+                    r = nc['resultados'].get(e['r'])
+                    if r: e['vencedor'] = r['vencedor']
     dados['fontes']['Stock'] = 'Wikipédia (CC BY-SA 4.0)'
+    dados['fontes']['NASCAR'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['MotoGP'] = 'Wikipédia (CC BY-SA 4.0)'
     # vencedor no próprio calendário (o app já mostra "Vencedor:" a partir dele)
