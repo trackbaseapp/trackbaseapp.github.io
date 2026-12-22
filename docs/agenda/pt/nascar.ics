@@ -29,6 +29,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260222T200000Z
 DTEND:20260223T020000Z
 SUMMARY:🏁 Autotrader 400
+LOCATION:EchoPark Speedway (Atlanta)\, Hampton
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -58,6 +59,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260308T193000Z
 DTEND:20260309T013000Z
 SUMMARY:🏁 Straight Talk Wireless 500
+LOCATION:Phoenix Raceway\, Avondale
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -72,6 +74,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260315T200000Z
 DTEND:20260316T020000Z
 SUMMARY:🏁 Pennzoil 400
+LOCATION:Las Vegas Motor Speedway\, Las Vegas
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -86,6 +89,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260322T190000Z
 DTEND:20260323T010000Z
 SUMMARY:🏁 Goodyear 400
+LOCATION:Darlington Raceway\, Darlington
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -100,6 +104,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260329T193000Z
 DTEND:20260330T013000Z
 SUMMARY:🏁 Cook Out 400
+LOCATION:Martinsville Speedway\, Ridgeway
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -114,6 +119,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260412T190000Z
 DTEND:20260413T010000Z
 SUMMARY:🏁 Food City 500
+LOCATION:Bristol Motor Speedway\, Bristol
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -128,6 +134,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260419T180000Z
 DTEND:20260420T000000Z
 SUMMARY:🏁 AdventHealth 400
+LOCATION:Kansas Speedway\, Kansas City
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -142,6 +149,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260426T190000Z
 DTEND:20260427T010000Z
 SUMMARY:🏁 Jack Link's 500
+LOCATION:Talladega Superspeedway\, Lincoln
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -156,6 +164,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260503T193000Z
 DTEND:20260504T013000Z
 SUMMARY:🏁 Würth 400
+LOCATION:Texas Motor Speedway\, Fort Worth
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -185,6 +194,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260524T220000Z
 DTEND:20260525T040000Z
 SUMMARY:🏁 Coca-Cola 600
+LOCATION:Charlotte Motor Speedway\, Concord
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -199,6 +209,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260531T230000Z
 DTEND:20260601T050000Z
 SUMMARY:🏁 Cracker Barrel 400
+LOCATION:Nashville Superspeedway\, Lebanon
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -213,6 +224,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260607T190000Z
 DTEND:20260608T010000Z
 SUMMARY:🏁 FireKeepers Casino 400
+LOCATION:Michigan International Speedway\, Brooklyn
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -227,6 +239,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260614T170000Z
 DTEND:20260614T230000Z
 SUMMARY:🏁 The Great American Getaway 400
+LOCATION:Pocono Raceway\, Blakeslee
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -241,6 +254,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260621T200000Z
 DTEND:20260622T020000Z
 SUMMARY:🏁 Anduril 250
+LOCATION:Coronado Street Course\, San Diego
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -255,6 +269,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260628T193000Z
 DTEND:20260629T013000Z
 SUMMARY:🏁 Toyota/Save Mart 350
+LOCATION:Sonoma Raceway\, Sonoma
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -269,6 +284,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260705T220000Z
 DTEND:20260706T040000Z
 SUMMARY:🏁 eero 400
+LOCATION:Chicagoland Speedway\, Joliet
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -283,6 +299,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260712T230000Z
 DTEND:20260713T050000Z
 SUMMARY:🏁 Quaker State 400
+LOCATION:EchoPark Speedway (Atlanta)\, Hampton
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -297,6 +314,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260719T230000Z
 DTEND:20260720T050000Z
 SUMMARY:🏁 Window World 450
+LOCATION:North Wilkesboro Speedway\, North Wilkesboro
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -311,6 +329,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260726T180000Z
 DTEND:20260727T000000Z
 SUMMARY:🏁 Brickyard 400
+LOCATION:Indianapolis Motor Speedway (oval)\, Speedway
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -325,6 +344,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260809T193000Z
 DTEND:20260810T013000Z
 SUMMARY:🏁 Iowa Corn 350
+LOCATION:Iowa Speedway\, Newton
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -339,6 +359,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260815T230000Z
 DTEND:20260816T050000Z
 SUMMARY:🏁 Cook Out 400
+LOCATION:Richmond Raceway\, Richmond
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -353,6 +374,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260823T180000Z
 DTEND:20260824T000000Z
 SUMMARY:🏁 Dollar Tree 301
+LOCATION:New Hampshire Motor Speedway\, Loudon
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -382,6 +404,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260906T210000Z
 DTEND:20260907T030000Z
 SUMMARY:🏁 Cook Out Southern 500
+LOCATION:Darlington Raceway\, Darlington
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -396,6 +419,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260913T190000Z
 DTEND:20260914T010000Z
 SUMMARY:🏁 Enjoy Illinois 300
+LOCATION:World Wide Technology Raceway\, Madison
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -410,6 +434,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260919T233000Z
 DTEND:20260920T053000Z
 SUMMARY:🏁 Bass Pro Shops Night Race
+LOCATION:Bristol Motor Speedway\, Bristol
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -424,6 +449,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20260927T190000Z
 DTEND:20260928T010000Z
 SUMMARY:🏁 Hollywood Casino 400
+LOCATION:Kansas Speedway\, Kansas City
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -438,6 +464,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20261004T213000Z
 DTEND:20261005T033000Z
 SUMMARY:🏁 South Point 400
+LOCATION:Las Vegas Motor Speedway\, Las Vegas
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -452,6 +479,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20261011T190000Z
 DTEND:20261012T010000Z
 SUMMARY:🏁 Bank of America 400
+LOCATION:Charlotte Motor Speedway\, Concord
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -466,6 +494,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20261018T190000Z
 DTEND:20261019T010000Z
 SUMMARY:🏁 Freeway Insurance 500
+LOCATION:Phoenix Raceway\, Avondale
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -480,6 +509,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20261025T180000Z
 DTEND:20261026T000000Z
 SUMMARY:🏁 YellaWood 500
+LOCATION:Talladega Superspeedway\, Lincoln
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -494,6 +524,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20261101T190000Z
 DTEND:20261102T010000Z
 SUMMARY:🏁 Xfinity 500
+LOCATION:Martinsville Speedway\, Ridgeway
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -508,6 +539,7 @@ DTSTAMP:20261220T000000Z
 DTSTART:20261108T200000Z
 DTEND:20261109T020000Z
 SUMMARY:🏁 Season Finale 400
+LOCATION:Homestead–Miami Speedway\, Homestead
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 BEGIN:VALARM
@@ -534,6 +566,7 @@ DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Autotrader 400 (horário a confirmar)
+LOCATION:EchoPark Speedway (Atlanta)\, Hampton
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -555,6 +588,7 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Straight Talk Wireless 500 (horário a confirmar)
+LOCATION:Phoenix Raceway\, Avondale
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -565,6 +599,7 @@ DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Pennzoil 400 (horário a confirmar)
+LOCATION:Las Vegas Motor Speedway\, Las Vegas
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -575,6 +610,7 @@ DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Goodyear 400 (horário a confirmar)
+LOCATION:Darlington Raceway\, Darlington
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -585,6 +621,7 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Food City 500 (horário a confirmar)
+LOCATION:Bristol Motor Speedway\, Bristol
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -595,6 +632,7 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Cook Out 400 (horário a confirmar)
+LOCATION:Martinsville Speedway\, Ridgeway
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -605,6 +643,7 @@ DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Jack Link's 500 (horário a confirmar)
+LOCATION:Talladega Superspeedway\, Lincoln
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -615,6 +654,7 @@ DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Würth 400 (horário a confirmar)
+LOCATION:Texas Motor Speedway\, Fort Worth
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -625,6 +665,7 @@ DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
 SUMMARY:🏁 AdventHealth 400 (horário a confirmar)
+LOCATION:Kansas Speedway\, Kansas City
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -635,6 +676,7 @@ DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Ecosave 400 (horário a confirmar)
+LOCATION:Dover Motor Speedway\, Dover
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -645,6 +687,7 @@ DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Coca-Cola 600 (horário a confirmar)
+LOCATION:Charlotte Motor Speedway\, Concord
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -655,6 +698,7 @@ DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Cracker Barrel 400 (horário a confirmar)
+LOCATION:Nashville Superspeedway\, Lebanon
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -665,6 +709,7 @@ DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 TRANSP:TRANSPARENT
 SUMMARY:🏁 The Great American Getaway 400 (horário a confirmar)
+LOCATION:Pocono Raceway\, Blakeslee
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -675,6 +720,7 @@ DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 TRANSP:TRANSPARENT
 SUMMARY:🏁 FireKeepers Casino 400 (horário a confirmar)
+LOCATION:Michigan International Speedway\, Brooklyn
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -685,6 +731,7 @@ DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 TRANSP:TRANSPARENT
 SUMMARY:🏁 eero 400 (horário a confirmar)
+LOCATION:Chicagoland Speedway\, Joliet
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -695,6 +742,7 @@ DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Iowa Corn 350 (horário a confirmar)
+LOCATION:Iowa Speedway\, Newton
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -705,6 +753,7 @@ DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Toyota/Save Mart 350 (horário a confirmar)
+LOCATION:Sonoma Raceway\, Sonoma
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -715,6 +764,7 @@ DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Dollar Tree 400 (horário a confirmar)
+LOCATION:EchoPark Speedway (Atlanta)\, Hampton
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -725,6 +775,7 @@ DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Brickyard 400 (horário a confirmar)
+LOCATION:Indianapolis Motor Speedway (oval)\, Speedway
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -735,6 +786,7 @@ DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Anduril 250 (horário a confirmar)
+LOCATION:Coronado Street Course\, San Diego
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -745,6 +797,7 @@ DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Bass Pro Shops Night Race (horário a confirmar)
+LOCATION:Bristol Motor Speedway\, Bristol
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -755,6 +808,7 @@ DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Enjoy Illinois 300 (horário a confirmar)
+LOCATION:World Wide Technology Raceway\, Madison
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -776,6 +830,7 @@ DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Cook Out Southern 500 (horário a confirmar)
+LOCATION:Darlington Raceway\, Darlington
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -786,6 +841,7 @@ DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Cook Out 400 (horário a confirmar)
+LOCATION:Richmond Raceway\, Richmond
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -807,6 +863,7 @@ DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Dollar Tree 301 (horário a confirmar)
+LOCATION:New Hampshire Motor Speedway\, Loudon
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -817,6 +874,7 @@ DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Hollywood Casino 400 (horário a confirmar)
+LOCATION:Kansas Speedway\, Kansas City
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -827,6 +885,7 @@ DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 TRANSP:TRANSPARENT
 SUMMARY:🏁 South Point 400 (horário a confirmar)
+LOCATION:Las Vegas Motor Speedway\, Las Vegas
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -837,6 +896,7 @@ DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Bank of America 400 (horário a confirmar)
+LOCATION:Charlotte Motor Speedway\, Concord
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -847,6 +907,7 @@ DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Freeway Insurance 500 (horário a confirmar)
+LOCATION:Phoenix Raceway\, Avondale
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -857,6 +918,7 @@ DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 TRANSP:TRANSPARENT
 SUMMARY:🏁 YellaWood 500 (horário a confirmar)
+LOCATION:Talladega Superspeedway\, Lincoln
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -867,6 +929,7 @@ DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Xfinity 500 (horário a confirmar)
+LOCATION:Martinsville Speedway\, Ridgeway
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
@@ -877,6 +940,7 @@ DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
 TRANSP:TRANSPARENT
 SUMMARY:🏁 Season Finale 400 (horário a confirmar)
+LOCATION:Homestead–Miami Speedway\, Homestead
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
