@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · NASCAR Brasil
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#14B8A6
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:NASCARBR-2026-0@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+TRANSP:TRANSPARENT
+SUMMARY:🏁 The Duel (start time TBC)
+LOCATION:Circuito Panamericano Pirelli\, Elias Fausto (SP)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Santa Cruz do Sul (start time TBC)
+LOCATION:Autódromo Internacional de Santa Cruz do Sul\, Santa Cruz do Sul 
+ (RS)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sunset Race (start time TBC)
+LOCATION:Autódromo Internacional de Cascavel\, Cascavel (PR)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Grand Prix Sonic (start time TBC)
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Velocittà (start time TBC)
+LOCATION:Autódromo Velocittà\, Mogi Guaçu (SP)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Night Challenge (start time TBC)
+LOCATION:Autódromo Internacional de Mato Grosso\, Cuiabá (MT)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Londrina (start time TBC)
+LOCATION:Autódromo Internacional Ayrton Senna\, Londrina (PR)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Oval de Curvelo (start time TBC)
+LOCATION:Circuito dos Cristais\, Curvelo (MG)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Oval de Chapecó (start time TBC)
+LOCATION:Autódromo Internacional de Chapecó\, Chapecó (SC)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2026-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Grande Final (start time TBC)
+LOCATION:Autódromo Internacional Nelson Piquet\, Brasília (DF)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Opening (start time TBC)
+LOCATION:Autódromo Internacional de Santa Cruz do Sul\, Santa Cruz do Sul 
+ (RS)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sunset Race (start time TBC)
+LOCATION:Autódromo Internacional de Cascavel\, Cascavel (PR)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Anel Externo de Chapecó (start time TBC)
+LOCATION:Autódromo Internacional de Chapecó\, Chapecó (SC)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Interlagos (start time TBC)
+LOCATION:Autódromo José Carlos Pace\, São Paulo
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Night Challenge (start time TBC)
+LOCATION:Autódromo Internacional de Mato Grosso\, Cuiabá (MT)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Velocittà (start time TBC)
+LOCATION:Autódromo Velocittà\, Mogi Guaçu (SP)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Oval de Curvelo (start time TBC)
+LOCATION:Circuito dos Cristais\, Curvelo (MG)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Londrina (start time TBC)
+LOCATION:Autódromo Internacional Ayrton Senna\, Londrina (PR)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:NASCARBR-2027-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Grande Final (start time TBC)
+LOCATION:Autódromo Internacional Ayrton Senna\, Goiânia
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR
