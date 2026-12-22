@@ -15,7 +15,10 @@
    "https://en.wikipedia.org/wiki/2026_IMSA_SportsCar_Championship",
    "https://en.wikipedia.org/wiki/2027_IMSA_SportsCar_Championship",
    "https://en.wikipedia.org/wiki/2026_NASCAR_Cup_Series",
-   "https://en.wikipedia.org/wiki/2027_NASCAR_Cup_Series"
+   "https://en.wikipedia.org/wiki/2027_NASCAR_Cup_Series",
+   "https://en.wikipedia.org/wiki/2026_NASCAR_Brasil_Series",
+   "https://www.nascarbrasil.com.br/calendario2026/",
+   "https://www.conectandosc.com.br/post/nascar-brasil-confirma-nove-etapas-para-a-temporada-2027"
   ],
   "observacao": "Datas = dia da corrida. F1 2027 conferido em 10/12/2026 com a Wikipédia e o anúncio oficial da F1 (16/09/2026): Itália R14 (5/set), Espanha R15 (12/set, Madring), 10 sprints. 24 Horas conferidas em 12/12/2026."
  },
@@ -1820,6 +1823,150 @@
     "evento": "Season Finale 400",
     "circuito": "homestead",
     "data": "2027-11-14"
+   }
+  ]
+ },
+ "nascarbr_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 0,
+    "evento": "O Duelo",
+    "circuito": "panamericano",
+    "data": "2026-03-22",
+    "vencedor": "Vitor Genz",
+    "nota": "prova de pré-temporada, não vale pontos",
+    "campeonato": "Pré-temporada"
+   },
+   {
+    "r": 1,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2026-04-12",
+    "vencedor": "Thiago Camilo / Gabriel Casagrande"
+   },
+   {
+    "r": 2,
+    "evento": "Sunset Race",
+    "circuito": "cascavel",
+    "data": "2026-05-03",
+    "vencedor": "Gabriel Casagrande / Nicolas Costa"
+   },
+   {
+    "r": 3,
+    "evento": "Grand Prix Sonic",
+    "circuito": "interlagos",
+    "data": "2026-05-31",
+    "vencedor": "Nicolas Costa / Nicolas Costa"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa do Velocittà",
+    "circuito": "velocitta",
+    "data": "2026-06-28",
+    "vencedor": "Vitor Genz / Galid Osman"
+   },
+   {
+    "r": 5,
+    "evento": "Night Challenge",
+    "circuito": "cuiaba",
+    "data": "2026-08-02",
+    "vencedor": "Gabriel Casagrande / Arthur Gama",
+    "nota": "corrida noturna"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Londrina",
+    "circuito": "londrina",
+    "data": "2026-08-23",
+    "vencedor": "Thiago Camilo / Gabriel Casagrande",
+    "nota": "no lugar de Goiânia, fechada para reforma"
+   },
+   {
+    "r": 7,
+    "evento": "Oval de Curvelo",
+    "circuito": "curvelo",
+    "data": "2026-09-20",
+    "vencedor": "Thiago Camilo / Tatiana Calderón",
+    "nota": "traçado oval"
+   },
+   {
+    "r": 8,
+    "evento": "Oval de Chapecó",
+    "circuito": "chapeco",
+    "data": "2026-11-01",
+    "vencedor": "Gabriel Casagrande / Gabriel Casagrande / Arthur Gama",
+    "nota": "abre os playoffs · 3 corridas"
+   },
+   {
+    "r": 9,
+    "evento": "Grande Final",
+    "circuito": "brasilia",
+    "data": "2026-11-29",
+    "vencedor": "Cacá Bueno / Cacá Bueno / Gabriel Casagrande",
+    "nota": "final dos playoffs · 3 corridas"
+   }
+  ]
+ },
+ "nascarbr_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Opening",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 2,
+    "evento": "Sunset Race",
+    "circuito": "cascavel",
+    "data": "2027-04-11"
+   },
+   {
+    "r": 3,
+    "evento": "Anel Externo de Chapecó",
+    "circuito": "chapeco",
+    "data": "2027-05-16",
+    "nota": "estreia no anel externo"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 5,
+    "evento": "Night Challenge",
+    "circuito": "cuiaba",
+    "data": "2027-07-04",
+    "nota": "corrida noturna no anel externo"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa do Velocittà",
+    "circuito": "velocitta",
+    "data": "2027-08-01"
+   },
+   {
+    "r": 7,
+    "evento": "Oval de Curvelo",
+    "circuito": "curvelo",
+    "data": "2027-09-12",
+    "nota": "traçado oval"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Londrina",
+    "circuito": "londrina",
+    "data": "2027-10-24"
+   },
+   {
+    "r": 9,
+    "evento": "Grande Final",
+    "circuito": "goiania",
+    "data": "2027-12-12"
    }
   ]
  }

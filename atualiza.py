@@ -664,6 +664,12 @@ def montar(est=None, forcar=False):
                 for e in cal[f'nascar_{ano}']['etapas']:
                     r = nc['resultados'].get(e['r'])
                     if r: e['vencedor'] = r['vencedor']
+    # NASCAR Brasil: a página da Wikipédia de 2026 parou no meio do ano; classificação final fixa, conferida
+    # com a classificação oficial da NASCAR Brasil (29/11/2026), em servidor/nascarbr_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'nascarbr_2026.json')
+    if 'nascarbr_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['NASCARBR-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['NASCARBR'] = 'NASCAR Brasil e Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['Stock'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['NASCAR'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'

@@ -1,0 +1,262 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Arthur Gama",
+   "numero": "9",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Chevrolet",
+   "pontos": 336,
+   "vitorias": 2
+  },
+  {
+   "pos": 2,
+   "nome": "Gabriel Casagrande",
+   "numero": "83",
+   "equipe": "AMattheis Vogel",
+   "marca": "Chevrolet",
+   "pontos": 330,
+   "vitorias": 7
+  },
+  {
+   "pos": 3,
+   "nome": "Thiago Camilo",
+   "numero": "21",
+   "equipe": "Full Time Sports",
+   "marca": "Ford",
+   "pontos": 261,
+   "vitorias": 3
+  },
+  {
+   "pos": 4,
+   "nome": "Vitor Genz",
+   "numero": "46",
+   "equipe": "Full Time Sports",
+   "marca": "Ford",
+   "pontos": 206,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Cacá Bueno",
+   "numero": "0",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 201,
+   "vitorias": 2
+  },
+  {
+   "pos": 6,
+   "nome": "Nicolas Costa",
+   "numero": "69",
+   "equipe": "AMattheis Vogel",
+   "marca": "Chevrolet",
+   "pontos": 169,
+   "vitorias": 3
+  },
+  {
+   "pos": 7,
+   "nome": "Alfredinho Ibiapina",
+   "numero": "8",
+   "equipe": "Full Time Sports",
+   "marca": "Ford",
+   "pontos": 152
+  },
+  {
+   "pos": 8,
+   "nome": "Murilo Rocha",
+   "numero": "55",
+   "equipe": "Full Time Sports",
+   "marca": "Ford",
+   "pontos": 147
+  },
+  {
+   "pos": 9,
+   "nome": "Galid Osman",
+   "numero": "99",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Chevrolet",
+   "pontos": 143,
+   "vitorias": 1
+  },
+  {
+   "pos": 10,
+   "nome": "Witold Ramasauskas",
+   "numero": "11",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 108
+  },
+  {
+   "pos": 11,
+   "nome": "Gui Backes",
+   "numero": "28",
+   "equipe": "AMattheis Vogel",
+   "marca": "Ford",
+   "pontos": 106
+  },
+  {
+   "pos": 12,
+   "nome": "Tatiana Calderón",
+   "numero": "25",
+   "equipe": "SG28 by Pole Motorsport",
+   "marca": "Ford",
+   "pontos": 105,
+   "vitorias": 1
+  },
+  {
+   "pos": 13,
+   "nome": "Ricardo Maurício",
+   "numero": "90",
+   "equipe": "Cavaleiro by Pole",
+   "marca": "Chevrolet",
+   "pontos": 92
+  },
+  {
+   "pos": 14,
+   "nome": "Ricardo Zonta",
+   "numero": "10",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Chevrolet",
+   "pontos": 70
+  },
+  {
+   "pos": 15,
+   "nome": "Jorge Martelli",
+   "numero": "87",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 67
+  },
+  {
+   "pos": 16,
+   "nome": "Denis Navarro",
+   "numero": "5",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Chevrolet",
+   "pontos": 64
+  },
+  {
+   "pos": 17,
+   "nome": "Gustavo Bandeira",
+   "numero": "85",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 64
+  },
+  {
+   "pos": 18,
+   "nome": "Victor Andrade",
+   "numero": "22",
+   "equipe": "Full Time Sports",
+   "marca": "Ford",
+   "pontos": 60
+  },
+  {
+   "pos": 19,
+   "nome": "Sergio Ramalho",
+   "numero": "27",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 56
+  },
+  {
+   "pos": 20,
+   "nome": "Felipe Tozzo",
+   "numero": "57",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 52
+  },
+  {
+   "pos": 21,
+   "nome": "Tito Giaffone",
+   "numero": "15",
+   "equipe": "Full Time Sports",
+   "marca": "Ford",
+   "pontos": 46
+  },
+  {
+   "pos": 22,
+   "nome": "Bruna Tomaselli",
+   "numero": "97",
+   "equipe": "SG28 by Pole Motorsport",
+   "marca": "Ford",
+   "pontos": 44
+  },
+  {
+   "pos": 23,
+   "nome": "Firás Fahs",
+   "numero": "3",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 41
+  },
+  {
+   "pos": 24,
+   "nome": "Felipe Malinowski",
+   "numero": "19",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Chevrolet",
+   "pontos": 36
+  },
+  {
+   "pos": 25,
+   "nome": "Juninho Berlanda",
+   "numero": "17",
+   "equipe": "AMattheis Vogel",
+   "marca": "Ford",
+   "pontos": 30
+  },
+  {
+   "pos": 26,
+   "nome": "Dudes Castroneves",
+   "numero": "34",
+   "equipe": "Pole Motorsport",
+   "marca": "Ford",
+   "pontos": 25
+  },
+  {
+   "pos": 27,
+   "nome": "Alex Seid",
+   "numero": "90",
+   "equipe": "Cavaleiro by Pole",
+   "marca": "Chevrolet",
+   "pontos": 16
+  },
+  {
+   "pos": 28,
+   "nome": "Allam Khodair",
+   "numero": "18",
+   "equipe": "AMattheis Vogel",
+   "marca": "Ford",
+   "pontos": 14
+  },
+  {
+   "pos": 29,
+   "nome": "Antonella Bassani",
+   "numero": "72",
+   "equipe": "Full Time Sports",
+   "marca": "Ford",
+   "pontos": 14
+  },
+  {
+   "pos": 30,
+   "nome": "Thomas Krasonis",
+   "numero": "13",
+   "equipe": "AMattheis Vogel",
+   "marca": "Chevrolet",
+   "pontos": 8
+  },
+  {
+   "pos": 31,
+   "nome": "Lucas Foresti",
+   "numero": "11",
+   "equipe": "Team RC",
+   "marca": "Chevrolet",
+   "pontos": 3
+  }
+ ],
+ "rodada": 9,
+ "total": 9
+}
