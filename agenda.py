@@ -19,6 +19,7 @@ SERIES = {
     'stock': ('stock_', 'Stock', {'pt': 'TrackBase · Stock Car', 'en': 'TrackBase · Stock Car'}, '#8B5CF6'),
     'nascar': ('nascar_', 'NASCAR', {'pt': 'TrackBase · NASCAR', 'en': 'TrackBase · NASCAR'}, '#E11D74'),
     'nascarbr': ('nascarbr_', 'NASCARBR', {'pt': 'TrackBase · NASCAR Brasil', 'en': 'TrackBase · NASCAR Brasil'}, '#14B8A6'),
+    'indy': ('indy_', 'INDY', {'pt': 'TrackBase · IndyCar', 'en': 'TrackBase · IndyCar'}, '#4361EE'),
 }
 SESSOES_EN = {'TL1': 'FP1', 'TL2': 'FP2', 'TL3': 'FP3', 'Classificação': 'Qualifying', 'Classificação Sprint': 'Sprint Qualifying',
               'Classificação da Sprint': 'Sprint Qualifying', 'Sprint': 'Sprint', 'Corrida': 'Race'}

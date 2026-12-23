@@ -18,7 +18,9 @@
    "https://en.wikipedia.org/wiki/2027_NASCAR_Cup_Series",
    "https://en.wikipedia.org/wiki/2026_NASCAR_Brasil_Series",
    "https://www.nascarbrasil.com.br/calendario2026/",
-   "https://www.conectandosc.com.br/post/nascar-brasil-confirma-nove-etapas-para-a-temporada-2027"
+   "https://www.conectandosc.com.br/post/nascar-brasil-confirma-nove-etapas-para-a-temporada-2027",
+   "https://en.wikipedia.org/wiki/2026_IndyCar_Series",
+   "https://en.wikipedia.org/wiki/2027_IndyCar_Series"
   ],
   "observacao": "Datas = dia da corrida. F1 2027 conferido em 10/12/2026 com a Wikipédia e o anúncio oficial da F1 (16/09/2026): Itália R14 (5/set), Espanha R15 (12/set, Madring), 10 sprints. 24 Horas conferidas em 12/12/2026."
  },
@@ -1967,6 +1969,252 @@
     "evento": "Grande Final",
     "circuito": "goiania",
     "data": "2027-12-12"
+   }
+  ]
+ },
+ "indy_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "GP de St. Petersburg",
+    "circuito": "st-petersburg",
+    "data": "2026-03-01",
+    "vencedor": "Álex Palou"
+   },
+   {
+    "r": 2,
+    "evento": "Good Ranchers 250",
+    "circuito": "phoenix",
+    "data": "2026-03-07",
+    "vencedor": "Josef Newgarden"
+   },
+   {
+    "r": 3,
+    "evento": "GP de Arlington",
+    "circuito": "arlington",
+    "data": "2026-03-15",
+    "vencedor": "Kyle Kirkwood"
+   },
+   {
+    "r": 4,
+    "evento": "Indy GP do Alabama",
+    "circuito": "barber",
+    "data": "2026-03-29",
+    "vencedor": "Álex Palou"
+   },
+   {
+    "r": 5,
+    "evento": "GP de Long Beach",
+    "circuito": "long-beach",
+    "data": "2026-04-19",
+    "vencedor": "Álex Palou"
+   },
+   {
+    "r": 6,
+    "evento": "GP de Indianápolis (misto)",
+    "circuito": "indianapolis",
+    "data": "2026-05-09",
+    "vencedor": "Christian Lundgaard"
+   },
+   {
+    "r": 7,
+    "evento": "500 Milhas de Indianápolis",
+    "circuito": "indianapolis-oval",
+    "data": "2026-05-24",
+    "vencedor": "Felix Rosenqvist"
+   },
+   {
+    "r": 8,
+    "evento": "GP de Detroit",
+    "circuito": "detroit",
+    "data": "2026-05-31",
+    "vencedor": "Álex Palou"
+   },
+   {
+    "r": 9,
+    "evento": "Bommarito 500",
+    "circuito": "gateway",
+    "data": "2026-06-07",
+    "vencedor": "Josef Newgarden"
+   },
+   {
+    "r": 10,
+    "evento": "GP de Road America",
+    "circuito": "road-america",
+    "data": "2026-06-21",
+    "vencedor": "Christian Lundgaard"
+   },
+   {
+    "r": 11,
+    "evento": "Indy 200 de Mid-Ohio",
+    "circuito": "mid-ohio",
+    "data": "2026-07-05",
+    "vencedor": "Pato O'Ward"
+   },
+   {
+    "r": 12,
+    "evento": "GP de Nashville",
+    "circuito": "nashville",
+    "data": "2026-07-20",
+    "vencedor": "Álex Palou"
+   },
+   {
+    "r": 13,
+    "evento": "GP de Portland",
+    "circuito": "portland",
+    "data": "2026-08-09",
+    "vencedor": "Álex Palou"
+   },
+   {
+    "r": 14,
+    "evento": "Indy de Markham",
+    "circuito": "markham",
+    "data": "2026-08-16",
+    "vencedor": "Marcus Ericsson"
+   },
+   {
+    "r": 15,
+    "evento": "Freedom 250, GP de Washington",
+    "circuito": "washington",
+    "data": "2026-08-23",
+    "vencedor": "Kyle Kirkwood"
+   },
+   {
+    "r": 16,
+    "evento": "Milwaukee Mile 250 (corrida 1)",
+    "circuito": "milwaukee",
+    "data": "2026-08-29",
+    "vencedor": "Pato O'Ward"
+   },
+   {
+    "r": 17,
+    "evento": "Milwaukee Mile 250 (corrida 2)",
+    "circuito": "milwaukee",
+    "data": "2026-08-30",
+    "vencedor": "Pato O'Ward"
+   },
+   {
+    "r": 18,
+    "evento": "GP de Monterey",
+    "circuito": "laguna-seca",
+    "data": "2026-09-06",
+    "vencedor": "Scott McLaughlin"
+   }
+  ]
+ },
+ "indy_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "GP de St. Petersburg",
+    "circuito": "st-petersburg",
+    "data": "2027-03-07"
+   },
+   {
+    "r": 2,
+    "evento": "Würth 250",
+    "circuito": "phoenix",
+    "data": "2027-03-13"
+   },
+   {
+    "r": 3,
+    "evento": "GP de Arlington",
+    "circuito": "arlington",
+    "data": "2027-03-21"
+   },
+   {
+    "r": 4,
+    "evento": "Indy GP do Alabama",
+    "circuito": "barber",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 5,
+    "evento": "GP de Long Beach",
+    "circuito": "long-beach",
+    "data": "2027-04-18"
+   },
+   {
+    "r": 6,
+    "evento": "Corrida de Kansas",
+    "circuito": "kansas",
+    "data": "2027-05-08",
+    "nota": "Volta da IndyCar ao oval de Kansas"
+   },
+   {
+    "r": 7,
+    "evento": "GP de Indianápolis (misto)",
+    "circuito": "indianapolis",
+    "data": "2027-05-15"
+   },
+   {
+    "r": 8,
+    "evento": "500 Milhas de Indianápolis",
+    "circuito": "indianapolis-oval",
+    "data": "2027-05-30"
+   },
+   {
+    "r": 9,
+    "evento": "GP de Detroit",
+    "circuito": "detroit",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 10,
+    "evento": "Bommarito 500",
+    "circuito": "gateway",
+    "data": "2027-06-13"
+   },
+   {
+    "r": 11,
+    "evento": "GP de Road America",
+    "circuito": "road-america",
+    "data": "2027-06-27"
+   },
+   {
+    "r": 12,
+    "evento": "Indy 200 de Mid-Ohio",
+    "circuito": "mid-ohio",
+    "data": "2027-07-04"
+   },
+   {
+    "r": 13,
+    "evento": "GP de Barcelona",
+    "circuito": "barcelona",
+    "data": "2027-07-18",
+    "nota": "Primeira corrida da IndyCar Series na Europa"
+   },
+   {
+    "r": 14,
+    "evento": "GP de Portland",
+    "circuito": "portland",
+    "data": "2027-08-01"
+   },
+   {
+    "r": 15,
+    "evento": "Indy de Markham",
+    "circuito": "markham",
+    "data": "2027-08-15"
+   },
+   {
+    "r": 16,
+    "evento": "Milwaukee Mile 250 (corrida 1)",
+    "circuito": "milwaukee",
+    "data": "2027-08-28"
+   },
+   {
+    "r": 17,
+    "evento": "Milwaukee Mile 250 (corrida 2)",
+    "circuito": "milwaukee",
+    "data": "2027-08-29"
+   },
+   {
+    "r": 18,
+    "evento": "GP de Monterey",
+    "circuito": "laguna-seca",
+    "data": "2027-09-05"
    }
   ]
  }

@@ -1,0 +1,254 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Álex Palou",
+   "numero": "10",
+   "equipe": "Chip Ganassi Racing",
+   "marca": "Honda",
+   "pontos": 631,
+   "vitorias": 6
+  },
+  {
+   "pos": 2,
+   "nome": "Kyle Kirkwood",
+   "numero": "27",
+   "equipe": "Andretti Global",
+   "marca": "Honda",
+   "pontos": 545,
+   "vitorias": 2
+  },
+  {
+   "pos": 3,
+   "nome": "Christian Lundgaard",
+   "numero": "7",
+   "equipe": "Arrow McLaren",
+   "marca": "Chevrolet",
+   "pontos": 535,
+   "vitorias": 2
+  },
+  {
+   "pos": 4,
+   "nome": "Pato O'Ward",
+   "numero": "5",
+   "equipe": "Arrow McLaren",
+   "marca": "Chevrolet",
+   "pontos": 522,
+   "vitorias": 3
+  },
+  {
+   "pos": 5,
+   "nome": "David Malukas",
+   "numero": "12",
+   "equipe": "Team Penske",
+   "marca": "Chevrolet",
+   "pontos": 514,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Scott McLaughlin",
+   "numero": "3",
+   "equipe": "Team Penske",
+   "marca": "Chevrolet",
+   "pontos": 483,
+   "vitorias": 1
+  },
+  {
+   "pos": 7,
+   "nome": "Marcus Ericsson",
+   "numero": "28",
+   "equipe": "Andretti Global",
+   "marca": "Honda",
+   "pontos": 429,
+   "vitorias": 1
+  },
+  {
+   "pos": 8,
+   "nome": "Josef Newgarden",
+   "numero": "2",
+   "equipe": "Team Penske",
+   "marca": "Chevrolet",
+   "pontos": 423,
+   "vitorias": 2
+  },
+  {
+   "pos": 9,
+   "nome": "Felix Rosenqvist",
+   "numero": "60",
+   "equipe": "Meyer Shank Racing",
+   "marca": "Honda",
+   "pontos": 412,
+   "vitorias": 1
+  },
+  {
+   "pos": 10,
+   "nome": "Rinus VeeKay",
+   "numero": "76",
+   "equipe": "Juncos Hollinger Racing",
+   "marca": "Chevrolet",
+   "pontos": 378,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Will Power",
+   "numero": "26",
+   "equipe": "Andretti Global",
+   "marca": "Honda",
+   "pontos": 368,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Scott Dixon",
+   "numero": "9",
+   "equipe": "Chip Ganassi Racing",
+   "marca": "Honda",
+   "pontos": 331,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Kyffin Simpson",
+   "numero": "8",
+   "equipe": "Chip Ganassi Racing",
+   "marca": "Honda",
+   "pontos": 327,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Marcus Armstrong",
+   "numero": "66",
+   "equipe": "Meyer Shank Racing",
+   "marca": "Honda",
+   "pontos": 320,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Alexander Rossi",
+   "numero": "20",
+   "equipe": "Ed Carpenter Racing",
+   "marca": "Chevrolet",
+   "pontos": 307,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Graham Rahal",
+   "numero": "15",
+   "equipe": "Rahal Letterman Lanigan",
+   "marca": "Honda",
+   "pontos": 302,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Santino Ferrucci",
+   "numero": "14",
+   "equipe": "A. J. Foyt Racing",
+   "marca": "Chevrolet",
+   "pontos": 280,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Louis Foster",
+   "numero": "45",
+   "equipe": "Rahal Letterman Lanigan",
+   "marca": "Honda",
+   "pontos": 267,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Romain Grosjean",
+   "numero": "18",
+   "equipe": "Dale Coyne Racing",
+   "marca": "Honda",
+   "pontos": 259,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Nolan Siegel",
+   "numero": "6",
+   "equipe": "Arrow McLaren",
+   "marca": "Chevrolet",
+   "pontos": 259,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Christian Rasmussen",
+   "numero": "21",
+   "equipe": "Ed Carpenter Racing",
+   "marca": "Chevrolet",
+   "pontos": 245,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Dennis Hauger",
+   "numero": "19",
+   "equipe": "Dale Coyne Racing",
+   "marca": "Honda",
+   "pontos": 228,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Mick Schumacher",
+   "numero": "47",
+   "equipe": "Rahal Letterman Lanigan",
+   "marca": "Honda",
+   "pontos": 213,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Caio Collet",
+   "numero": "4",
+   "equipe": "A. J. Foyt Racing",
+   "marca": "Chevrolet",
+   "pontos": 203,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Sting Ray Robb",
+   "numero": "77",
+   "equipe": "Juncos Hollinger Racing",
+   "marca": "Chevrolet",
+   "pontos": 182,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Hélio Castroneves",
+   "numero": "06",
+   "equipe": "Meyer Shank Racing",
+   "marca": "Honda",
+   "pontos": 5,
+   "vitorias": 0
+  }
+ ],
+ "motores": [
+  {
+   "pos": 1,
+   "nome": "Honda",
+   "pontos": 1571,
+   "vitorias": 10
+  },
+  {
+   "pos": 2,
+   "nome": "Chevrolet",
+   "pontos": 1216,
+   "vitorias": 8
+  }
+ ],
+ "rodada": 18,
+ "total": 18
+}

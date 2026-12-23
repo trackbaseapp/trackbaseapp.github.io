@@ -670,6 +670,11 @@ def montar(est=None, forcar=False):
     if 'nascarbr_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['NASCARBR-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['NASCARBR'] = 'NASCAR Brasil e Wikipédia (CC BY-SA 4.0)'
+    # IndyCar 2026 encerrada: classificação final da Wikipédia (temporada 2026), em servidor/indy_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'indy_2026.json')
+    if 'indy_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['INDY-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['INDY'] = 'Wikipédia (temporada 2026 da IndyCar, CC BY-SA 4.0)'
     dados['fontes']['Stock'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['NASCAR'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'
