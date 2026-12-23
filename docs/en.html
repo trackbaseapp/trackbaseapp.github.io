@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TrackBase: Racing Data · Formula 1, WEC and 24-hour races on iPhone</title>
-<meta name="description" content="A calendar with countdowns, guides to circuits, cars and drivers, plus standings and results for Formula 1, the WEC and the 24-hour races. Free for iPhone.">
+<title>TrackBase: Racing Data · F1, WEC, MotoGP, NASCAR, IndyCar and more on iPhone</title>
+<meta name="description" content="A calendar, guides to circuits, cars and drivers, plus standings and results for Formula 1, WEC, IMSA, the 24-hour races, MotoGP, Stock Car, NASCAR Cup, NASCAR Brasil and IndyCar. Free for iPhone.">
 <meta name="apple-itunes-app" content="app-id=6848877196">
 <meta property="og:title" content="TrackBase: Racing Data">
-<meta property="og:description" content="A calendar with countdowns, guides to circuits, cars and drivers, plus standings and results for Formula 1, the WEC and the 24-hour races. Free for iPhone.">
+<meta property="og:description" content="A calendar, guides to circuits, cars and drivers, plus standings and results for Formula 1, WEC, IMSA, the 24-hour races, MotoGP, Stock Car, NASCAR Cup, NASCAR Brasil and IndyCar. Free for iPhone.">
 <meta property="og:image" content="img/pm-en-home.jpg">
 <link rel="alternate" hreflang="pt-BR" href="index.html">
 <link rel="icon" href="img/favicon.png">
@@ -43,7 +43,7 @@ h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.6px;line-height:1.15;margin
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
 .card b{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.6px;padding:3px 8px;border-radius:6px;margin-bottom:10px;color:#fff}
-.f1 b{background:var(--red)}.wec b{background:var(--blue)}.h24 b{background:var(--yellow);color:#000}
+.f1 b{background:var(--red)}.wec b{background:var(--blue)}.h24 b{background:var(--yellow);color:#000}.imsa b{background:#17A34A}.motogp b{background:#FF5A1F}.stock b{background:#8B5CF6}.nascar b{background:#E11D74}.nascarbr b{background:#14B8A6}.indy b{background:#4361EE}
 .card p{margin:0;color:var(--dim)}
 .recursos{padding:64px 0 24px}
 .bloco{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:28px 0}
@@ -77,8 +77,8 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-betwee
 
 <section class="hero"><div class="w">
   <div>
-    <h1>Formula&nbsp;1, Endurance and 24-hour races <span>in one place</span></h1>
-    <p class="sub">A calendar with countdowns and reminders, guides to circuits, cars and drivers, and results updated during every race.</p>
+    <h1>All of motorsport <span>in one place</span></h1>
+    <p class="sub">Formula 1, endurance, MotoGP, NASCAR, Stock Car and IndyCar: a calendar with countdowns and reminders, guides to circuits, cars and drivers, and results updated during every race.</p>
     <a class="btn" href="https://apps.apple.com/app/id6848877196"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg>Download on the App Store</a>
     <span class="gratis">Free for iPhone</span>
     <ul class="selos"><li>No sign-up</li><li>No ads</li><li>Works offline</li><li>English and Portuguese</li></ul>
@@ -87,24 +87,30 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-betwee
 </div></section>
 
 <section class="series"><div class="w">
-  <h2>Three worlds of motorsport</h2>
+  <h2>Nine championships</h2>
   <div class="cards">
     <div class="card f1"><b>FORMULA 1</b><p>All 11 cars and the drivers on the grid, with results from every GP.</p></div>
     <div class="card wec"><b>WEC</b><p>Hypercar and LMGT3: the cars, teams and drivers of the World Endurance Championship.</p></div>
+    <div class="card imsa"><b>IMSA</b><p>The North American endurance championship, from Daytona to Petit Le Mans.</p></div>
     <div class="card h24"><b>24 HOURS</b><p>Le Mans, Daytona, Spa, Nürburgring and the other 24-hour races, with each grid.</p></div>
+    <div class="card motogp"><b>MOTOGP</b><p>The bikes, teams and riders of the Grand Prix motorcycle world championship.</p></div>
+    <div class="card stock"><b>STOCK CAR</b><p>Brazil's top series, with every round and the drivers on the grid.</p></div>
+    <div class="card nascar"><b>NASCAR CUP</b><p>The ovals, cars and drivers of America's top stock car series.</p></div>
+    <div class="card nascarbr"><b>NASCAR BRASIL</b><p>Brazilian NASCAR, with the calendar, cars and drivers.</p></div>
+    <div class="card indy"><b>INDYCAR</b><p>The Indianapolis 500 and the whole season, with Honda and Chevrolet.</p></div>
   </div>
 </div></section>
 
 <section class="recursos" id="recursos"><div class="w">
   <div class="bloco"><div class="txt"><h3>Every circuit in detail</h3><p>Layout, length, corners, altitude and the history of the track and its city. Plus the races held there.</p></div>
     <div class="fone"><div class="vidro"><img src="img/pm-en-circuito.jpg" alt="Every circuit in detail" loading="lazy" width="540" height="1173"></div></div></div>
-  <div class="bloco"><div class="txt"><h3>More than 30 circuits</h3><p>From the Formula 1 calendar to the 24 Hours of Le Mans, Daytona, Nürburgring and Spa.</p></div>
-    <div class="fone"><div class="vidro"><img src="img/pm-en-pistas.jpg" alt="More than 30 circuits" loading="lazy" width="540" height="1173"></div></div></div>
-  <div class="bloco"><div class="txt"><h3>Technical guides to every car</h3><p>Power, weight, dimensions, season stats and an X-ray of each part of the car.</p></div>
-    <div class="fone"><div class="vidro"><img src="img/pm-en-carro.jpg" alt="Technical guides to every car" loading="lazy" width="540" height="1173"></div></div></div>
-  <div class="bloco"><div class="txt"><h3>Every driver's career</h3><p>Titles, wins, the road to the top and the moments that defined their careers.</p></div>
-    <div class="fone"><div class="vidro"><img src="img/pm-en-piloto.jpg" alt="Every driver's career" loading="lazy" width="540" height="1173"></div></div></div>
-  <div class="bloco"><div class="txt"><h3>Always up-to-date standings</h3><p>Drivers and constructors, race by race, refreshed every few minutes on race weekends.</p></div>
+  <div class="bloco"><div class="txt"><h3>More than 100 circuits</h3><p>From Interlagos to Indianapolis, from Monaco to the NASCAR ovals: every track with its layout, guide and photos.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-pistas.jpg" alt="More than 100 circuits" loading="lazy" width="540" height="1173"></div></div></div>
+  <div class="bloco"><div class="txt"><h3>Technical guides to cars and bikes</h3><p>Power, weight, dimensions, sponsors, season stats and an X-ray of each part.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-carro.jpg" alt="Technical guides to cars and bikes" loading="lazy" width="540" height="1173"></div></div></div>
+  <div class="bloco"><div class="txt"><h3>Nearly 300 drivers, all with photos</h3><p>Titles, wins, the road to the top and the moments that defined their careers.</p></div>
+    <div class="fone"><div class="vidro"><img src="img/pm-en-piloto.jpg" alt="Nearly 300 drivers, all with photos" loading="lazy" width="540" height="1173"></div></div></div>
+  <div class="bloco"><div class="txt"><h3>Always up-to-date standings</h3><p>Drivers, teams and manufacturers in every championship, refreshed every few minutes on race weekends.</p></div>
     <div class="fone"><div class="vidro"><img src="img/pm-en-classificacao.jpg" alt="Always up-to-date standings" loading="lazy" width="540" height="1173"></div></div></div>
 </div></section>
 
@@ -123,7 +129,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-betwee
   </div>
   <div>
     <h2>Frequently asked questions</h2>
-      <p><strong>Where do the results come from?</strong><br>Formula 1: Jolpica F1, the open database that succeeded Ergast. WEC and 24-hour races: Wikipedia (CC BY-SA 4.0). The data is checked and refreshed every few minutes on race weekends.</p>
+      <p><strong>Where do the results come from?</strong><br>Formula 1: Jolpica F1, the open database that succeeded Ergast. Other championships: Wikipedia (CC BY-SA 4.0) and official sites. The data is checked and refreshed every few minutes on race weekends.</p>
       <p><strong>Does the app work offline?</strong><br>Yes. The guides, photos and maps are built into the app. Turn on "Offline use" in Profile to also keep the latest results and headlines.</p>
       <p><strong>Do I need an account?</strong><br>No. TrackBase: Racing Data doesn't ask you to sign up.</p>
       <p><strong>How do I change the language?</strong><br>The app follows your iPhone's language. To choose a different one, go to Profile › Language.</p>
@@ -131,7 +137,7 @@ footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-betwee
 </div></section>
 
 <footer><div class="w">
-  <span>TrackBase: Racing Data is an independent, unofficial app, not affiliated with Formula 1, the FIA, the FIA WEC, the ACO, IMSA or SRO. Names of championships, teams, cars and drivers are trademarks of their owners. Maps © OpenStreetMap contributors (ODbL).</span>
+  <span>TrackBase: Racing Data is an independent, unofficial app, not affiliated with Formula 1, the FIA, the FIA WEC, the ACO, IMSA, SRO, MotoGP, Dorna, Vicar, NASCAR or IndyCar. Names of championships, teams, cars and drivers are trademarks of their owners. Maps © OpenStreetMap contributors (ODbL).</span>
   <span>© 2026 TrackBase: Racing Data</span>
 </div></footer>
 </body>
