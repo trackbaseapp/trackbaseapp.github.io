@@ -20,7 +20,9 @@
    "https://www.nascarbrasil.com.br/calendario2026/",
    "https://www.conectandosc.com.br/post/nascar-brasil-confirma-nove-etapas-para-a-temporada-2027",
    "https://en.wikipedia.org/wiki/2026_IndyCar_Series",
-   "https://en.wikipedia.org/wiki/2027_IndyCar_Series"
+   "https://en.wikipedia.org/wiki/2027_IndyCar_Series",
+   "https://en.wikipedia.org/wiki/2026_GT_World_Challenge_Europe",
+   "https://en.wikipedia.org/wiki/2027_GT_World_Challenge_Europe"
   ],
   "observacao": "Datas = dia da corrida. F1 2027 conferido em 10/12/2026 com a Wikipédia e o anúncio oficial da F1 (16/09/2026): Itália R14 (5/set), Espanha R15 (12/set, Madring), 10 sprints. 24 Horas conferidas em 12/12/2026."
  },
@@ -580,7 +582,8 @@
     "circuito": "spa",
     "data": "2026-06-28",
     "vencedor": "Feller · Preining · Buus",
-    "carro": "#80 Lionspeed GP · Porsche 911 GT3 R"
+    "carro": "#80 Lionspeed GP · Porsche 911 GT3 R",
+    "tambem": "GTWC"
    },
    {
     "r": 6,
@@ -642,7 +645,8 @@
     "evento": "24 Horas de Spa",
     "campeonato": "GT World Challenge / IGTC",
     "circuito": "spa",
-    "data": "2027-06-27"
+    "data": "2027-06-27",
+    "tambem": "GTWC"
    },
    {
     "r": 7,
@@ -2215,6 +2219,175 @@
     "evento": "GP de Monterey",
     "circuito": "laguna-seca",
     "data": "2027-09-05"
+   }
+  ]
+ },
+ "gtwc_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "6 Horas de Paul Ricard",
+    "circuito": "paul-ricard",
+    "data": "2026-04-12",
+    "campeonato": "Endurance Cup",
+    "vencedor": "Drudi · Sørensen · Thiim",
+    "carro": "#7 Comtoyou Racing · Aston Martin Vantage AMR GT3 Evo"
+   },
+   {
+    "r": 2,
+    "evento": "Sprint de Brands Hatch",
+    "circuito": "brands-hatch",
+    "data": "2026-05-03",
+    "campeonato": "Sprint Cup",
+    "vencedor": "Leclerc · Neubauer / Buus · Feller"
+   },
+   {
+    "r": 3,
+    "evento": "3 Horas de Monza",
+    "circuito": "monza",
+    "data": "2026-05-31",
+    "campeonato": "Endurance Cup",
+    "vencedor": "Levi · Mazzola · Øgaard",
+    "carro": "#66 Tresor Attempto Racing · Audi R8 LMS Evo II",
+    "nota": "Vitória de um carro da classe Silver"
+   },
+   {
+    "r": 4,
+    "evento": "24 Horas de Spa",
+    "circuito": "spa",
+    "data": "2026-06-28",
+    "campeonato": "Endurance Cup",
+    "vencedor": "Buus · Feller · Preining",
+    "carro": "#80 Lionspeed GP · Porsche 911 GT3 R"
+   },
+   {
+    "r": 5,
+    "evento": "Sprint de Misano",
+    "circuito": "misano",
+    "data": "2026-07-19",
+    "campeonato": "Sprint Cup",
+    "vencedor": "Van der Linde · Weerts / Van der Linde · Weerts"
+   },
+   {
+    "r": 6,
+    "evento": "Sprint de Magny-Cours",
+    "circuito": "magny-cours",
+    "data": "2026-08-02",
+    "campeonato": "Sprint Cup",
+    "vencedor": "Gounon · Juncadella / Buus · Feller"
+   },
+   {
+    "r": 7,
+    "evento": "3 Horas de Nürburgring",
+    "circuito": "nurburgring-gp",
+    "data": "2026-08-30",
+    "campeonato": "Endurance Cup",
+    "vencedor": "Drudi · Sørensen · Thiim",
+    "carro": "#7 Comtoyou Racing · Aston Martin Vantage AMR GT3 Evo"
+   },
+   {
+    "r": 8,
+    "evento": "Sprint de Zandvoort",
+    "circuito": "zandvoort",
+    "data": "2026-09-20",
+    "campeonato": "Sprint Cup",
+    "vencedor": "Fleming · Prette / Green · Vermeulen"
+   },
+   {
+    "r": 9,
+    "evento": "Sprint de Barcelona",
+    "circuito": "barcelona",
+    "data": "2026-10-04",
+    "campeonato": "Sprint Cup",
+    "vencedor": "Aka · Pereira / Green · Vermeulen"
+   },
+   {
+    "r": 10,
+    "evento": "3 Horas de Portimão",
+    "circuito": "portimao",
+    "data": "2026-10-17",
+    "campeonato": "Endurance Cup",
+    "vencedor": "Aron · Götz · Schiller",
+    "carro": "#17 Mercedes-AMG Team GetSpeed · Mercedes-AMG GT3 Evo"
+   }
+  ]
+ },
+ "gtwc_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "6 Horas de Paul Ricard",
+    "circuito": "paul-ricard",
+    "data": "2027-04-18",
+    "campeonato": "Endurance Cup"
+   },
+   {
+    "r": 2,
+    "evento": "Sprint de Brands Hatch",
+    "circuito": "brands-hatch",
+    "data": "2027-05-02",
+    "campeonato": "Sprint Cup"
+   },
+   {
+    "r": 3,
+    "evento": "3 Horas de Imola",
+    "circuito": "imola",
+    "data": "2027-05-23",
+    "campeonato": "Endurance Cup",
+    "nota": "Imola volta no lugar de Monza"
+   },
+   {
+    "r": 4,
+    "evento": "24 Horas de Spa",
+    "circuito": "spa",
+    "data": "2027-06-27",
+    "campeonato": "Endurance Cup"
+   },
+   {
+    "r": 5,
+    "evento": "Sprint de Misano",
+    "circuito": "misano",
+    "data": "2027-07-18",
+    "campeonato": "Sprint Cup"
+   },
+   {
+    "r": 6,
+    "evento": "Sprint de Magny-Cours",
+    "circuito": "magny-cours",
+    "data": "2027-08-01",
+    "campeonato": "Sprint Cup"
+   },
+   {
+    "r": 7,
+    "evento": "3 Horas de Nürburgring",
+    "circuito": "nurburgring-gp",
+    "data": "2027-08-29",
+    "campeonato": "Endurance Cup"
+   },
+   {
+    "r": 8,
+    "evento": "Sprint de Zandvoort",
+    "circuito": "zandvoort",
+    "data": "2027-09-19",
+    "campeonato": "Sprint Cup"
+   },
+   {
+    "r": 9,
+    "evento": "Sprint de Hungaroring",
+    "circuito": "hungaroring",
+    "data": "2027-10-03",
+    "campeonato": "Sprint Cup",
+    "nota": "Hungaroring volta ao calendário no lugar de Barcelona na Sprint Cup"
+   },
+   {
+    "r": 10,
+    "evento": "3 Horas de Barcelona",
+    "circuito": "barcelona",
+    "data": "2027-10-24",
+    "campeonato": "Endurance Cup",
+    "nota": "Final da temporada"
    }
   ]
  }

@@ -1,0 +1,1151 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Lucas Auer",
+   "numero": "48",
+   "equipe": "Mercedes-AMG Team Mann-Filter",
+   "marca": "Mercedes",
+   "pontos": 131.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 1,
+   "nome": "Maro Engel",
+   "numero": "48",
+   "equipe": "Mercedes-AMG Team Mann-Filter",
+   "marca": "Mercedes",
+   "pontos": 131.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 2,
+   "nome": "Bastian Buus",
+   "numero": "80",
+   "equipe": "Lionspeed GP",
+   "marca": "Porsche",
+   "pontos": 120,
+   "vitorias": 3
+  },
+  {
+   "pos": 2,
+   "nome": "Ricardo Feller",
+   "numero": "80",
+   "equipe": "Lionspeed GP",
+   "marca": "Porsche",
+   "pontos": 120,
+   "vitorias": 3
+  },
+  {
+   "pos": 3,
+   "nome": "Kelvin van der Linde",
+   "numero": "32",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 97,
+   "vitorias": 2
+  },
+  {
+   "pos": 3,
+   "nome": "Charles Weerts",
+   "numero": "32",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 97,
+   "vitorias": 2
+  },
+  {
+   "pos": 4,
+   "nome": "Luca Stolz",
+   "numero": "48",
+   "equipe": "Mercedes-AMG Team Mann-Filter",
+   "marca": "Mercedes",
+   "pontos": 86,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Daniel Juncadella",
+   "numero": "3",
+   "equipe": "Mercedes-AMG Team Verstappen Racing",
+   "marca": "Mercedes",
+   "pontos": 80,
+   "vitorias": 1
+  },
+  {
+   "pos": 6,
+   "nome": "Arthur Leclerc",
+   "numero": "50",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 76.5,
+   "vitorias": 1
+  },
+  {
+   "pos": 7,
+   "nome": "Nicki Thiim",
+   "numero": "7",
+   "equipe": "Comtoyou Racing",
+   "marca": "Aston Martin",
+   "pontos": 75.5,
+   "vitorias": 2
+  },
+  {
+   "pos": 8,
+   "nome": "Thomas Neubauer",
+   "numero": "50",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 65.5,
+   "vitorias": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Dorian Boccolacci",
+   "numero": "2",
+   "equipe": "Boutsen VDS",
+   "marca": "Porsche",
+   "pontos": 65.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Morris Schuring",
+   "numero": "2",
+   "equipe": "Boutsen VDS",
+   "marca": "Porsche",
+   "pontos": 60,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Marco Sørensen",
+   "numero": "7",
+   "equipe": "Comtoyou Racing",
+   "marca": "Aston Martin",
+   "pontos": 59,
+   "vitorias": 2
+  },
+  {
+   "pos": 11,
+   "nome": "Mattia Drudi",
+   "numero": "7",
+   "equipe": "Comtoyou Racing",
+   "marca": "Aston Martin",
+   "pontos": 59,
+   "vitorias": 2
+  },
+  {
+   "pos": 12,
+   "nome": "Jordan Pepper",
+   "numero": "32",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 58,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Thierry Vermeulen",
+   "numero": "60",
+   "equipe": "Emil Frey Racing",
+   "marca": "Ferrari",
+   "pontos": 56.5,
+   "vitorias": 2
+  },
+  {
+   "pos": 13,
+   "nome": "Ben Green",
+   "numero": "0",
+   "equipe": "Emil Frey Racing",
+   "marca": "Corvette",
+   "pontos": 56.5,
+   "vitorias": 2
+  },
+  {
+   "pos": 14,
+   "nome": "Jules Gounon",
+   "numero": "3",
+   "equipe": "Mercedes-AMG Team Verstappen Racing",
+   "marca": "Mercedes",
+   "pontos": 53.5,
+   "vitorias": 1
+  },
+  {
+   "pos": 15,
+   "nome": "Tom Fleming",
+   "numero": "58",
+   "equipe": "Garage 59",
+   "marca": "McLaren",
+   "pontos": 51.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Louis Prette",
+   "numero": "58",
+   "equipe": "Garage 59",
+   "marca": "McLaren",
+   "pontos": 51.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Chris Lulham",
+   "numero": "3",
+   "equipe": "Mercedes-AMG Team Verstappen Racing",
+   "marca": "Mercedes",
+   "pontos": 49.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Thomas Preining",
+   "numero": "80",
+   "equipe": "Lionspeed GP",
+   "marca": "Porsche",
+   "pontos": 48,
+   "vitorias": 1
+  },
+  {
+   "pos": 18,
+   "nome": "Dean MacDonald",
+   "numero": "59",
+   "equipe": "Garage 59",
+   "marca": "McLaren",
+   "pontos": 47.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Max Hesse",
+   "numero": "46",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 46.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Valentino Rossi",
+   "numero": "46",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 46.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Fabian Schiller",
+   "numero": "17",
+   "equipe": "Mercedes-AMG Team GetSpeed",
+   "marca": "Mercedes",
+   "pontos": 41,
+   "vitorias": 1
+  },
+  {
+   "pos": 20,
+   "nome": "Maximilian Götz",
+   "numero": "17",
+   "equipe": "Mercedes-AMG Team GetSpeed",
+   "marca": "Mercedes",
+   "pontos": 41,
+   "vitorias": 1
+  },
+  {
+   "pos": 21,
+   "nome": "Alessio Picariello",
+   "numero": "2",
+   "equipe": "Boutsen VDS",
+   "marca": "Porsche",
+   "pontos": 36,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Ariel Levi",
+   "numero": "66",
+   "equipe": "Tresor Attempto Racing",
+   "marca": "Audi",
+   "pontos": 34.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Benjamin Goethe",
+   "numero": "58",
+   "equipe": "Garage 59",
+   "marca": "McLaren",
+   "pontos": 32,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Dylan Pereira",
+   "numero": "99",
+   "equipe": "Tresor Attempto Racing",
+   "marca": "Audi",
+   "pontos": 31,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Alex Aka",
+   "numero": "99",
+   "equipe": "Tresor Attempto Racing",
+   "marca": "Audi",
+   "pontos": 31,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Marvin Kirchhöfer",
+   "numero": "59",
+   "equipe": "Garage 59",
+   "marca": "McLaren",
+   "pontos": 31,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Joseph Loake",
+   "numero": "59",
+   "equipe": "Garage 59",
+   "marca": "McLaren",
+   "pontos": 29.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Tommaso Mosca",
+   "numero": "51",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Luca Engstler",
+   "numero": "96",
+   "equipe": "Rutronik Racing",
+   "marca": "Lamborghini",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Patric Niederhauser",
+   "numero": "96",
+   "equipe": "Rutronik Racing",
+   "marca": "Lamborghini",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Matisse Lismont",
+   "numero": "30",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 27.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Ignacio Montenegro",
+   "numero": "30",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 27.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 30,
+   "nome": "Amaury Cordeel",
+   "numero": "30",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 26,
+   "vitorias": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Augusto Farfus",
+   "numero": "98",
+   "equipe": "ROWE Racing",
+   "marca": "BMW",
+   "pontos": 26,
+   "vitorias": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Jake Dennis",
+   "numero": "98",
+   "equipe": "ROWE Racing",
+   "marca": "BMW",
+   "pontos": 26,
+   "vitorias": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Raffaele Marciello",
+   "numero": "98",
+   "equipe": "ROWE Racing",
+   "marca": "BMW",
+   "pontos": 26,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Rocco Mazzola",
+   "numero": "66",
+   "equipe": "Tresor Attempto Racing",
+   "marca": "Audi",
+   "pontos": 25,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Sebastian Øgaard",
+   "numero": "66",
+   "equipe": "Tresor Attempto Racing",
+   "marca": "Audi",
+   "pontos": 25,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Christopher Haase",
+   "numero": "84",
+   "equipe": "Eastalent Racing",
+   "marca": "Audi",
+   "pontos": 20,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Simon Reicher",
+   "numero": "84",
+   "equipe": "Eastalent Racing",
+   "marca": "Audi",
+   "pontos": 20,
+   "vitorias": 0
+  },
+  {
+   "pos": 34,
+   "nome": "Dennis Marschall",
+   "numero": "74",
+   "equipe": "Kessel Racing",
+   "marca": "Ferrari",
+   "pontos": 18,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Matteo Cairoli",
+   "numero": "14",
+   "equipe": "Emil Frey Racing",
+   "marca": "Ferrari",
+   "pontos": 17.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Konsta Lappalainen",
+   "numero": "60",
+   "equipe": "Emil Frey Racing",
+   "marca": "Ferrari",
+   "pontos": 17.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 36,
+   "nome": "Dustin Blattner",
+   "numero": "74",
+   "equipe": "Kessel Racing",
+   "marca": "Ferrari",
+   "pontos": 17,
+   "vitorias": 0
+  },
+  {
+   "pos": 37,
+   "nome": "Kobe Pauwels",
+   "numero": "21",
+   "equipe": "Comtoyou Racing",
+   "marca": "Aston Martin",
+   "pontos": 16.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 38,
+   "nome": "Nicklas Nielsen",
+   "numero": "51",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 16,
+   "vitorias": 0
+  },
+  {
+   "pos": 38,
+   "nome": "Alessio Rovera",
+   "numero": "51",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 16,
+   "vitorias": 0
+  },
+  {
+   "pos": 39,
+   "nome": "Maxime Martin",
+   "numero": "17",
+   "equipe": "Mercedes-AMG Team GetSpeed",
+   "marca": "Mercedes",
+   "pontos": 16,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Thomas Drouet",
+   "numero": "64",
+   "equipe": "HRT Ford Racing",
+   "marca": "Ford",
+   "pontos": 16,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Arjun Maini",
+   "numero": "64",
+   "equipe": "HRT Ford Racing",
+   "marca": "Ford",
+   "pontos": 16,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Fabio Scherer",
+   "numero": "64",
+   "equipe": "HRT Ford Racing",
+   "marca": "Ford",
+   "pontos": 16,
+   "vitorias": 0
+  },
+  {
+   "pos": 41,
+   "nome": "Andrea Frassineti",
+   "numero": "99",
+   "equipe": "Tresor Attempto Racing",
+   "marca": "Audi",
+   "pontos": 15.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 42,
+   "nome": "Romain Andriolo",
+   "numero": "555",
+   "equipe": "CSA Racing",
+   "marca": "McLaren",
+   "pontos": 15.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 43,
+   "nome": "Lorens Lecertua",
+   "numero": "25",
+   "equipe": "CSA Racing",
+   "marca": "Audi",
+   "pontos": 15,
+   "vitorias": 0
+  },
+  {
+   "pos": 43,
+   "nome": "Baptiste Moulin",
+   "numero": "555",
+   "equipe": "CSA Racing",
+   "marca": "McLaren",
+   "pontos": 15,
+   "vitorias": 0
+  },
+  {
+   "pos": 44,
+   "nome": "Matías Zagazeta",
+   "numero": "52",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 13,
+   "vitorias": 0
+  },
+  {
+   "pos": 45,
+   "nome": "Dan Harper",
+   "numero": "46",
+   "equipe": "Team WRT",
+   "marca": "BMW",
+   "pontos": 13,
+   "vitorias": 0
+  },
+  {
+   "pos": 46,
+   "nome": "Mathys Jaubert",
+   "numero": "74",
+   "equipe": "Kessel Racing",
+   "marca": "Ferrari",
+   "pontos": 13,
+   "vitorias": 0
+  },
+  {
+   "pos": 46,
+   "nome": "Ben Tuck",
+   "numero": "74",
+   "equipe": "Kessel Racing",
+   "marca": "Ferrari",
+   "pontos": 13,
+   "vitorias": 0
+  },
+  {
+   "pos": 47,
+   "nome": "Simon Birch",
+   "numero": "71",
+   "equipe": "Selected Car Racing",
+   "marca": "Ferrari",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 47,
+   "nome": "Matt Campbell",
+   "numero": "22",
+   "equipe": "Schumacher CLRT",
+   "marca": "Porsche",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 47,
+   "nome": "Ayhancan Güven",
+   "numero": "22",
+   "equipe": "Schumacher CLRT",
+   "marca": "Porsche",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 47,
+   "nome": "Frédéric Makowiecki",
+   "numero": "22",
+   "equipe": "Schumacher CLRT",
+   "marca": "Porsche",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 47,
+   "nome": "Malte Ebdrup",
+   "numero": "71",
+   "equipe": "Selected Car Racing",
+   "marca": "Ferrari",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 47,
+   "nome": "Frederik Schandorff",
+   "numero": "71",
+   "equipe": "Selected Car Racing",
+   "marca": "Ferrari",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 48,
+   "nome": "Markus Winkelhock",
+   "numero": "84",
+   "equipe": "Eastalent Racing",
+   "marca": "Audi",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 49,
+   "nome": "Lilou Wadoux",
+   "numero": "50",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 11,
+   "vitorias": 0
+  },
+  {
+   "pos": 50,
+   "nome": "David Pittard",
+   "numero": "991",
+   "equipe": "KPX Motorsport",
+   "marca": "BMW",
+   "pontos": 11,
+   "vitorias": 0
+  },
+  {
+   "pos": 51,
+   "nome": "Sean Gelael",
+   "numero": "50",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 52,
+   "nome": "Jens Klingmann",
+   "numero": "998",
+   "equipe": "ROWE Racing",
+   "marca": "BMW",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 52,
+   "nome": "Tim Tramnitz",
+   "numero": "998",
+   "equipe": "ROWE Racing",
+   "marca": "BMW",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 52,
+   "nome": "Ugo de Wilde",
+   "numero": "998",
+   "equipe": "ROWE Racing",
+   "marca": "BMW",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 53,
+   "nome": "James Kellett",
+   "numero": "991",
+   "equipe": "Paradine Competition",
+   "marca": "BMW",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 53,
+   "nome": "Leyton Fourie",
+   "numero": "991",
+   "equipe": "Paradine Competition",
+   "marca": "BMW",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 53,
+   "nome": "Darren Leung",
+   "numero": "991",
+   "equipe": "Paradine Competition",
+   "marca": "BMW",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 54,
+   "nome": "Mattia Michelotto",
+   "numero": "163",
+   "equipe": "VSR",
+   "marca": "Lamborghini",
+   "pontos": 8.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 54,
+   "nome": "Loris Spinelli",
+   "numero": "163",
+   "equipe": "VSR",
+   "marca": "Lamborghini",
+   "pontos": 8.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 55,
+   "nome": "Arthur Rougier",
+   "numero": "111",
+   "equipe": "CSA Racing",
+   "marca": "McLaren",
+   "pontos": 8.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 55,
+   "nome": "James Kell",
+   "numero": "111",
+   "equipe": "CSA Racing",
+   "marca": "McLaren",
+   "pontos": 8.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 56,
+   "nome": "Ben Dörr",
+   "numero": "23",
+   "equipe": "Team RJN",
+   "marca": "McLaren",
+   "pontos": 8,
+   "vitorias": 0
+  },
+  {
+   "pos": 56,
+   "nome": "Horatio Fitz-Simon",
+   "numero": "23",
+   "equipe": "Team RJN",
+   "marca": "McLaren",
+   "pontos": 8,
+   "vitorias": 0
+  },
+  {
+   "pos": 56,
+   "nome": "Max Lynn",
+   "numero": "23",
+   "equipe": "Team RJN",
+   "marca": "McLaren",
+   "pontos": 8,
+   "vitorias": 0
+  },
+  {
+   "pos": 57,
+   "nome": "Henrique Chaves",
+   "numero": "34",
+   "equipe": "natural elements by Walkenhorst Motorsport",
+   "marca": "Aston Martin",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 57,
+   "nome": "Christian Krognes",
+   "numero": "34",
+   "equipe": "natural elements by Walkenhorst Motorsport",
+   "marca": "Aston Martin",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 57,
+   "nome": "Jamie Day",
+   "numero": "34",
+   "equipe": "natural elements by Walkenhorst Motorsport",
+   "marca": "Aston Martin",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 58,
+   "nome": "Robin Knutsson",
+   "numero": "10",
+   "equipe": "Boutsen VDS",
+   "marca": "Porsche",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 58,
+   "nome": "Gilles Magnus",
+   "numero": "10",
+   "equipe": "Boutsen VDS",
+   "marca": "Porsche",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 59,
+   "nome": "Peter Dempsey",
+   "numero": "70",
+   "equipe": "AF Corse",
+   "marca": "Ferrari",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 59,
+   "nome": "Eddie Cheever III",
+   "numero": "93",
+   "equipe": "Ziggo Sport Tempesta Racing",
+   "marca": "Porsche",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 60,
+   "nome": "Marco Mapelli",
+   "numero": "96",
+   "equipe": "Rutronik Racing",
+   "marca": "Lamborghini",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 61,
+   "nome": "Sven Müller",
+   "numero": "97",
+   "equipe": "Rutronik Racing",
+   "marca": "Porsche",
+   "pontos": 4.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 62,
+   "nome": "Simon Gachet",
+   "numero": "111",
+   "equipe": "CSA Racing",
+   "marca": "McLaren",
+   "pontos": 4.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 63,
+   "nome": "Nico Menzel",
+   "numero": "10",
+   "equipe": "Boutsen VDS",
+   "marca": "Porsche",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 63,
+   "nome": "César Gazeau",
+   "numero": "6",
+   "equipe": "GetSpeed Team BartoneBros",
+   "marca": "Mercedes",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 63,
+   "nome": "Anthony Bartone",
+   "numero": "6",
+   "equipe": "GetSpeed Team BartoneBros",
+   "marca": "Mercedes",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 63,
+   "nome": "Aurélien Panis",
+   "numero": "6",
+   "equipe": "GetSpeed Team BartoneBros",
+   "marca": "Mercedes",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 63,
+   "nome": "Lorenzo Patrese",
+   "numero": "74",
+   "equipe": "Kessel Racing",
+   "marca": "Ferrari",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 64,
+   "nome": "Jop Rappange",
+   "numero": "77",
+   "equipe": "KPX Motorsport",
+   "marca": "BMW",
+   "pontos": 2,
+   "vitorias": 0
+  },
+  {
+   "pos": 65,
+   "nome": "Jonny Adam",
+   "numero": "56",
+   "equipe": "Ecurie Ecosse Blackthorn",
+   "marca": "Aston Martin",
+   "pontos": 2,
+   "vitorias": 0
+  },
+  {
+   "pos": 65,
+   "nome": "Giacomo Petrobelli",
+   "numero": "56",
+   "equipe": "Ecurie Ecosse Blackthorn",
+   "marca": "Aston Martin",
+   "pontos": 2,
+   "vitorias": 0
+  },
+  {
+   "pos": 65,
+   "nome": "Lorcan Hanafin",
+   "numero": "56",
+   "equipe": "Ecurie Ecosse Blackthorn",
+   "marca": "Aston Martin",
+   "pontos": 2,
+   "vitorias": 0
+  },
+  {
+   "pos": 67,
+   "nome": "Francesco Simonazzi",
+   "numero": "54",
+   "equipe": "Dinamic GT",
+   "marca": "Porsche",
+   "pontos": 1,
+   "vitorias": 0
+  },
+  {
+   "pos": 67,
+   "nome": "Angus Whiteside",
+   "numero": "54",
+   "equipe": "Dinamic GT",
+   "marca": "Porsche",
+   "pontos": 1,
+   "vitorias": 0
+  },
+  {
+   "pos": 67,
+   "nome": "Tanart Sathienthirakul",
+   "numero": "54",
+   "equipe": "Dinamic GT",
+   "marca": "Porsche",
+   "pontos": 1,
+   "vitorias": 0
+  }
+ ],
+ "equipes": [
+  {
+   "pos": 1,
+   "nome": "Team WRT",
+   "pontos": 152.5
+  },
+  {
+   "pos": 2,
+   "nome": "Winward Racing",
+   "pontos": 138.5
+  },
+  {
+   "pos": 3,
+   "nome": "Lionspeed GP",
+   "pontos": 122
+  },
+  {
+   "pos": 4,
+   "nome": "AF Corse",
+   "pontos": 99.5
+  },
+  {
+   "pos": 5,
+   "nome": "Garage 59",
+   "pontos": 93.5
+  },
+  {
+   "pos": 6,
+   "nome": "2 Seas Motorsport",
+   "pontos": 92
+  },
+  {
+   "pos": 7,
+   "nome": "Boutsen VDS",
+   "pontos": 82.5
+  },
+  {
+   "pos": 8,
+   "nome": "Comtoyou Racing",
+   "pontos": 81
+  },
+  {
+   "pos": 9,
+   "nome": "Emil Frey Racing",
+   "pontos": 71
+  },
+  {
+   "pos": 10,
+   "nome": "Tresor Attempto Racing",
+   "pontos": 67.5
+  },
+  {
+   "pos": 11,
+   "nome": "GetSpeed",
+   "pontos": 44.5
+  },
+  {
+   "pos": 12,
+   "nome": "ROWE Racing",
+   "pontos": 39
+  },
+  {
+   "pos": 13,
+   "nome": "Rutronik Racing",
+   "pontos": 34
+  },
+  {
+   "pos": 14,
+   "nome": "CSA Racing",
+   "pontos": 30.5
+  },
+  {
+   "pos": 15,
+   "nome": "Eastalent Racing",
+   "pontos": 23
+  },
+  {
+   "pos": 16,
+   "nome": "Kessel Racing",
+   "pontos": 21
+  },
+  {
+   "pos": 17,
+   "nome": "HRT Ford Racing",
+   "pontos": 16
+  },
+  {
+   "pos": 18,
+   "nome": "Walkenhorst Motorsport",
+   "pontos": 14
+  },
+  {
+   "pos": 19,
+   "nome": "Paradine Competition",
+   "pontos": 11
+  },
+  {
+   "pos": 20,
+   "nome": "VSR",
+   "pontos": 10.5
+  },
+  {
+   "pos": 21,
+   "nome": "Team RJN",
+   "pontos": 8
+  },
+  {
+   "pos": 22,
+   "nome": "Ziggo Sport Tempesta Racing",
+   "pontos": 6
+  },
+  {
+   "pos": 23,
+   "nome": "Optimum Motorsport",
+   "pontos": 2.5
+  },
+  {
+   "pos": 24,
+   "nome": "KPX Motorsport",
+   "pontos": 2
+  },
+  {
+   "pos": 25,
+   "nome": "Ecurie Ecosse Blackthorn",
+   "pontos": 2
+  },
+  {
+   "pos": 26,
+   "nome": "Dinamic GT",
+   "pontos": 1
+  },
+  {
+   "pos": 26,
+   "nome": "Rinaldi Racing",
+   "pontos": 1
+  }
+ ],
+ "rodada": 10,
+ "total": 10
+}

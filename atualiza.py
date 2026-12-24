@@ -675,6 +675,11 @@ def montar(est=None, forcar=False):
     if 'indy_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['INDY-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['INDY'] = 'Wikipédia (temporada 2026 da IndyCar, CC BY-SA 4.0)'
+    # GT World Challenge Europe 2026 encerrado: classificação geral da Wikipédia, em servidor/gtwc_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gtwc_2026.json')
+    if 'gtwc_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['GTWC-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['GTWC'] = 'Wikipédia (temporada 2026 do GT World Challenge Europe, CC BY-SA 4.0)'
     dados['fontes']['Stock'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['NASCAR'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'

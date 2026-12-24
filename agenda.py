@@ -20,6 +20,7 @@ SERIES = {
     'nascar': ('nascar_', 'NASCAR', {'pt': 'TrackBase · NASCAR', 'en': 'TrackBase · NASCAR'}, '#E11D74'),
     'nascarbr': ('nascarbr_', 'NASCARBR', {'pt': 'TrackBase · NASCAR Brasil', 'en': 'TrackBase · NASCAR Brasil'}, '#14B8A6'),
     'indy': ('indy_', 'INDY', {'pt': 'TrackBase · IndyCar', 'en': 'TrackBase · IndyCar'}, '#4361EE'),
+    'gtwc': ('gtwc_', 'GTWC', {'pt': 'TrackBase · GT World Challenge', 'en': 'TrackBase · GT World Challenge'}, '#84CC16'),
 }
 SESSOES_EN = {'TL1': 'FP1', 'TL2': 'FP2', 'TL3': 'FP3', 'Classificação': 'Qualifying', 'Classificação Sprint': 'Sprint Qualifying',
               'Classificação da Sprint': 'Sprint Qualifying', 'Sprint': 'Sprint', 'Corrida': 'Race'}
