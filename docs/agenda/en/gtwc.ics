@@ -1,0 +1,231 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · GT World Challenge
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#84CC16
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:GTWC-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+TRANSP:TRANSPARENT
+SUMMARY:🏁 6 Hours of Paul Ricard (start time TBC)
+LOCATION:Circuit Paul Ricard\, Le Castellet
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Brands Hatch (start time TBC)
+LOCATION:Brands Hatch\, West Kingsdown (Kent)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+TRANSP:TRANSPARENT
+SUMMARY:🏁 3 Hours of Monza (start time TBC)
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:🏁 24 Hours of Spa (start time TBC)
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Misano (start time TBC)
+LOCATION:Misano World Circuit Marco Simoncelli\, Misano Adriatico
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Magny-Cours (start time TBC)
+LOCATION:Circuit de Nevers Magny-Cours\, Magny-Cours
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+TRANSP:TRANSPARENT
+SUMMARY:🏁 3 Hours of Nürburgring (start time TBC)
+LOCATION:Nürburgring (circuito GP)\, Nürburg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Zandvoort (start time TBC)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Barcelona (start time TBC)
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2026-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+TRANSP:TRANSPARENT
+SUMMARY:🏁 3 Hours of Portimão (start time TBC)
+LOCATION:Autódromo Internacional do Algarve\, Portimão
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🏁 6 Hours of Paul Ricard (start time TBC)
+LOCATION:Circuit Paul Ricard\, Le Castellet
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Brands Hatch (start time TBC)
+LOCATION:Brands Hatch\, West Kingsdown (Kent)
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🏁 3 Hours of Imola (start time TBC)
+LOCATION:Autodromo Enzo e Dino Ferrari\, Ímola
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:🏁 24 Hours of Spa (start time TBC)
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Misano (start time TBC)
+LOCATION:Misano World Circuit Marco Simoncelli\, Misano Adriatico
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Magny-Cours (start time TBC)
+LOCATION:Circuit de Nevers Magny-Cours\, Magny-Cours
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:🏁 3 Hours of Nürburgring (start time TBC)
+LOCATION:Nürburgring (circuito GP)\, Nürburg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Zandvoort (start time TBC)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Sprint de Hungaroring (start time TBC)
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:GTWC-2027-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:🏁 3 Hours of Barcelona (start time TBC)
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR
