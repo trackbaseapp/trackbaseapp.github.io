@@ -1,0 +1,270 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Pascal Wehrlein",
+   "numero": "94",
+   "equipe": "Porsche",
+   "marca": "Porsche",
+   "pontos": 169,
+   "vitorias": 3
+  },
+  {
+   "pos": 2,
+   "nome": "Jake Dennis",
+   "numero": "27",
+   "equipe": "Andretti",
+   "marca": "Porsche",
+   "pontos": 164,
+   "vitorias": 2
+  },
+  {
+   "pos": 3,
+   "nome": "Mitch Evans",
+   "numero": "9",
+   "equipe": "Jaguar TCS Racing",
+   "marca": "Jaguar",
+   "pontos": 160,
+   "vitorias": 2
+  },
+  {
+   "pos": 4,
+   "nome": "Oliver Rowland",
+   "numero": "1",
+   "equipe": "Nissan",
+   "marca": "Nissan",
+   "pontos": 137,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Edoardo Mortara",
+   "numero": "48",
+   "equipe": "Mahindra Racing",
+   "marca": "Mahindra",
+   "pontos": 137,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "António Félix da Costa",
+   "numero": "13",
+   "equipe": "Jaguar TCS Racing",
+   "marca": "Jaguar",
+   "pontos": 128,
+   "vitorias": 2
+  },
+  {
+   "pos": 7,
+   "nome": "Nyck de Vries",
+   "numero": "21",
+   "equipe": "Mahindra Racing",
+   "marca": "Mahindra",
+   "pontos": 115,
+   "vitorias": 2
+  },
+  {
+   "pos": 8,
+   "nome": "Nick Cassidy",
+   "numero": "37",
+   "equipe": "Citroën Racing",
+   "marca": "Citroën",
+   "pontos": 114,
+   "vitorias": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Nico Müller",
+   "numero": "51",
+   "equipe": "Porsche",
+   "marca": "Porsche",
+   "pontos": 102,
+   "vitorias": 1
+  },
+  {
+   "pos": 10,
+   "nome": "Sébastien Buemi",
+   "numero": "16",
+   "equipe": "Envision Racing",
+   "marca": "Jaguar",
+   "pontos": 97,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Taylor Barnard",
+   "numero": "77",
+   "equipe": "DS Penske",
+   "marca": "DS",
+   "pontos": 68,
+   "vitorias": 1
+  },
+  {
+   "pos": 12,
+   "nome": "Jean-Éric Vergne",
+   "numero": "25",
+   "equipe": "Citroën Racing",
+   "marca": "Citroën",
+   "pontos": 68,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Pepe Martí",
+   "numero": "3",
+   "equipe": "Cupra Kiro",
+   "marca": "Porsche",
+   "pontos": 66,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Felipe Drugovich",
+   "numero": "28",
+   "equipe": "Andretti",
+   "marca": "Porsche",
+   "pontos": 65,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Dan Ticktum",
+   "numero": "33",
+   "equipe": "Cupra Kiro",
+   "marca": "Porsche",
+   "pontos": 62,
+   "vitorias": 1
+  },
+  {
+   "pos": 16,
+   "nome": "Joel Eriksson",
+   "numero": "14",
+   "equipe": "Envision Racing",
+   "marca": "Jaguar",
+   "pontos": 55,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Lucas di Grassi",
+   "numero": "11",
+   "equipe": "Lola Yamaha ABT",
+   "marca": "Lola-Yamaha",
+   "pontos": 32,
+   "vitorias": 1
+  },
+  {
+   "pos": 18,
+   "nome": "Maximilian Günther",
+   "numero": "7",
+   "equipe": "DS Penske",
+   "marca": "DS",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Norman Nato",
+   "numero": "23",
+   "equipe": "Nissan",
+   "marca": "Nissan",
+   "pontos": 20,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Zane Maloney",
+   "numero": "22",
+   "equipe": "Lola Yamaha ABT",
+   "marca": "Lola-Yamaha",
+   "pontos": 3,
+   "vitorias": 0
+  }
+ ],
+ "equipes": [
+  {
+   "pos": 1,
+   "nome": "Jaguar TCS Racing",
+   "pontos": 288
+  },
+  {
+   "pos": 2,
+   "nome": "Porsche",
+   "pontos": 271
+  },
+  {
+   "pos": 3,
+   "nome": "Mahindra Racing",
+   "pontos": 252
+  },
+  {
+   "pos": 4,
+   "nome": "Andretti",
+   "pontos": 229
+  },
+  {
+   "pos": 5,
+   "nome": "Citroën Racing",
+   "pontos": 182
+  },
+  {
+   "pos": 6,
+   "nome": "Nissan",
+   "pontos": 157
+  },
+  {
+   "pos": 7,
+   "nome": "Envision Racing",
+   "pontos": 152
+  },
+  {
+   "pos": 8,
+   "nome": "Cupra Kiro",
+   "pontos": 128
+  },
+  {
+   "pos": 9,
+   "nome": "DS Penske",
+   "pontos": 91
+  },
+  {
+   "pos": 10,
+   "nome": "Lola Yamaha ABT",
+   "pontos": 35
+  }
+ ],
+ "construtores": [
+  {
+   "pos": 1,
+   "nome": "Porsche",
+   "pontos": 498
+  },
+  {
+   "pos": 2,
+   "nome": "Jaguar",
+   "pontos": 400
+  },
+  {
+   "pos": 3,
+   "nome": "Stellantis (DS e Citroën)",
+   "pontos": 292
+  },
+  {
+   "pos": 4,
+   "nome": "Mahindra",
+   "pontos": 251
+  },
+  {
+   "pos": 5,
+   "nome": "Nissan",
+   "pontos": 189
+  },
+  {
+   "pos": 6,
+   "nome": "Lola-Yamaha",
+   "pontos": 85
+  }
+ ],
+ "rodada": 17,
+ "total": 17
+}

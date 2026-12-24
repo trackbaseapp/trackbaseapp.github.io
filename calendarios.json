@@ -2390,5 +2390,285 @@
     "nota": "Final da temporada"
    }
   ]
+ },
+ "fe_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "E-Prix de São Paulo",
+    "circuito": "sao-paulo-street",
+    "data": "2025-12-06",
+    "vencedor": "Jake Dennis",
+    "carro": "Andretti · Porsche",
+    "nota": "abertura da temporada 2025–26, ainda em dezembro de 2025"
+   },
+   {
+    "r": 2,
+    "evento": "E-Prix da Cidade do México",
+    "circuito": "hermanos-rodriguez",
+    "data": "2026-01-10",
+    "vencedor": "Nick Cassidy",
+    "carro": "Citroën Racing · Citroën"
+   },
+   {
+    "r": 3,
+    "evento": "E-Prix de Miami",
+    "circuito": "miami",
+    "data": "2026-01-31",
+    "vencedor": "Mitch Evans",
+    "carro": "Jaguar TCS Racing · Jaguar"
+   },
+   {
+    "r": 4,
+    "evento": "E-Prix de Jeddah (corrida 1)",
+    "circuito": "jeddah",
+    "data": "2026-02-13",
+    "vencedor": "Pascal Wehrlein",
+    "carro": "Porsche · Porsche"
+   },
+   {
+    "r": 5,
+    "evento": "E-Prix de Jeddah (corrida 2)",
+    "circuito": "jeddah",
+    "data": "2026-02-14",
+    "vencedor": "António Félix da Costa",
+    "carro": "Jaguar TCS Racing · Jaguar"
+   },
+   {
+    "r": 6,
+    "evento": "E-Prix de Madri",
+    "circuito": "jarama",
+    "data": "2026-03-21",
+    "vencedor": "António Félix da Costa",
+    "carro": "Jaguar TCS Racing · Jaguar",
+    "nota": "estreia do Jarama, a pista mais longa da história da Fórmula E"
+   },
+   {
+    "r": 7,
+    "evento": "E-Prix de Berlim (corrida 1)",
+    "circuito": "tempelhof",
+    "data": "2026-05-02",
+    "vencedor": "Nico Müller",
+    "carro": "Porsche · Porsche"
+   },
+   {
+    "r": 8,
+    "evento": "E-Prix de Berlim (corrida 2)",
+    "circuito": "tempelhof",
+    "data": "2026-05-03",
+    "vencedor": "Mitch Evans",
+    "carro": "Jaguar TCS Racing · Jaguar"
+   },
+   {
+    "r": 9,
+    "evento": "E-Prix de Mônaco (corrida 1)",
+    "circuito": "monaco",
+    "data": "2026-05-16",
+    "vencedor": "Nyck de Vries",
+    "carro": "Mahindra Racing · Mahindra"
+   },
+   {
+    "r": 10,
+    "evento": "E-Prix de Mônaco (corrida 2)",
+    "circuito": "monaco",
+    "data": "2026-05-17",
+    "vencedor": "Oliver Rowland",
+    "carro": "Nissan · Nissan"
+   },
+   {
+    "r": 11,
+    "evento": "E-Prix de Sanya",
+    "circuito": "sanya",
+    "data": "2026-06-20",
+    "vencedor": "Jake Dennis",
+    "carro": "Andretti · Porsche"
+   },
+   {
+    "r": 12,
+    "evento": "E-Prix de Xangai (corrida 1)",
+    "circuito": "shanghai",
+    "data": "2026-07-04",
+    "vencedor": "Pascal Wehrlein",
+    "carro": "Porsche · Porsche"
+   },
+   {
+    "r": 13,
+    "evento": "E-Prix de Xangai (corrida 2)",
+    "circuito": "shanghai",
+    "data": "2026-07-05",
+    "vencedor": "Lucas di Grassi",
+    "carro": "Lola Yamaha ABT · Lola-Yamaha"
+   },
+   {
+    "r": 14,
+    "evento": "E-Prix de Tóquio (corrida 1)",
+    "circuito": "tokyo-street",
+    "data": "2026-07-25",
+    "vencedor": "Dan Ticktum",
+    "carro": "Cupra Kiro · Porsche"
+   },
+   {
+    "r": 15,
+    "evento": "E-Prix de Tóquio (corrida 2)",
+    "circuito": "tokyo-street",
+    "data": "2026-07-26",
+    "vencedor": "Nyck de Vries",
+    "carro": "Mahindra Racing · Mahindra"
+   },
+   {
+    "r": 16,
+    "evento": "E-Prix de Londres (corrida 1)",
+    "circuito": "excel-london",
+    "data": "2026-08-15",
+    "vencedor": "Pascal Wehrlein",
+    "carro": "Porsche · Porsche"
+   },
+   {
+    "r": 17,
+    "evento": "E-Prix de Londres (corrida 2)",
+    "circuito": "excel-london",
+    "data": "2026-08-16",
+    "vencedor": "Taylor Barnard",
+    "carro": "DS Penske · DS",
+    "nota": "Final da temporada"
+   }
+  ]
+ },
+ "fe_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "E-Prix da Cidade do México",
+    "circuito": "hermanos-rodriguez",
+    "data": "2027-01-16",
+    "nota": "estreia do carro Gen4"
+   },
+   {
+    "r": 2,
+    "evento": "E-Prix de Austin",
+    "circuito": "cota",
+    "data": "2027-02-06",
+    "nota": "primeira corrida da Fórmula E no Circuito das Américas"
+   },
+   {
+    "r": 3,
+    "evento": "E-Prix de Miami",
+    "circuito": "miami",
+    "data": "2027-02-20"
+   },
+   {
+    "r": 4,
+    "evento": "E-Prix de São Paulo",
+    "circuito": "sao-paulo-street",
+    "data": "2027-03-13"
+   },
+   {
+    "r": 5,
+    "evento": "E-Prix de Sanya",
+    "circuito": "sanya",
+    "data": "2027-04-03"
+   },
+   {
+    "r": 6,
+    "evento": "E-Prix de Jeddah (corrida 1)",
+    "circuito": "jeddah",
+    "data": "2027-04-16"
+   },
+   {
+    "r": 7,
+    "evento": "E-Prix de Jeddah (corrida 2)",
+    "circuito": "jeddah",
+    "data": "2027-04-17"
+   },
+   {
+    "r": 8,
+    "evento": "E-Prix de Mônaco (corrida 1)",
+    "circuito": "monaco",
+    "data": "2027-05-01"
+   },
+   {
+    "r": 9,
+    "evento": "E-Prix de Mônaco (corrida 2)",
+    "circuito": "monaco",
+    "data": "2027-05-02"
+   },
+   {
+    "r": 10,
+    "evento": "E-Prix de Berlim (corrida 1)",
+    "circuito": "tempelhof",
+    "data": "2027-05-08"
+   },
+   {
+    "r": 11,
+    "evento": "E-Prix de Berlim (corrida 2)",
+    "circuito": "tempelhof",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 12,
+    "evento": "E-Prix da Grã-Bretanha (corrida 1)",
+    "circuito": "brands-hatch",
+    "data": "2027-05-29",
+    "nota": "Fórmula E estreia em Brands Hatch"
+   },
+   {
+    "r": 13,
+    "evento": "E-Prix da Grã-Bretanha (corrida 2)",
+    "circuito": "brands-hatch",
+    "data": "2027-05-30"
+   },
+   {
+    "r": 14,
+    "evento": "E-Prix da Holanda (corrida 1)",
+    "circuito": "zandvoort",
+    "data": "2027-06-18",
+    "nota": "primeira corrida da Fórmula E em Zandvoort"
+   },
+   {
+    "r": 15,
+    "evento": "E-Prix da Holanda (corrida 2)",
+    "circuito": "zandvoort",
+    "data": "2027-06-19"
+   },
+   {
+    "r": 16,
+    "evento": "E-Prix de Madri (corrida 1)",
+    "circuito": "jarama",
+    "data": "2027-06-26"
+   },
+   {
+    "r": 17,
+    "evento": "E-Prix de Madri (corrida 2)",
+    "circuito": "jarama",
+    "data": "2027-06-27"
+   },
+   {
+    "r": 18,
+    "evento": "E-Prix de Xangai (corrida 1)",
+    "circuito": "shanghai",
+    "data": "2027-07-10"
+   },
+   {
+    "r": 19,
+    "evento": "E-Prix de Xangai (corrida 2)",
+    "circuito": "shanghai",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 20,
+    "evento": "E-Prix de Tóquio (corrida 1)",
+    "circuito": "tokyo-street",
+    "data": "2027-07-24"
+   },
+   {
+    "r": 21,
+    "evento": "E-Prix de Tóquio (corrida 2)",
+    "circuito": "tokyo-street",
+    "data": "2027-07-25",
+    "nota": "Final da temporada"
+   }
+  ]
  }
 }
