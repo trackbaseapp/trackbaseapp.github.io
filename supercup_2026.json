@@ -1,0 +1,398 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Flynt Schuring",
+   "numero": "12",
+   "equipe": "Schumacher CLRT",
+   "marca": "Porsche",
+   "pontos": 132.5,
+   "vitorias": 3
+  },
+  {
+   "pos": 2,
+   "nome": "Robert de Haan",
+   "numero": "1",
+   "equipe": "BWT Lechner Racing",
+   "marca": "Porsche",
+   "pontos": 107.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Theo Oeverhaus",
+   "numero": "15",
+   "equipe": "Martinet by Alméras",
+   "marca": "Porsche",
+   "pontos": 95.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Chester Kieffer",
+   "numero": "11",
+   "equipe": "Schumacher CLRT",
+   "marca": "Porsche",
+   "pontos": 82.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Marcus Amand",
+   "numero": "2",
+   "equipe": "BWT Lechner Racing",
+   "marca": "Porsche",
+   "pontos": 74.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 6,
+   "nome": "Paul Cauhaupé",
+   "numero": "16",
+   "equipe": "Martinet by Alméras",
+   "marca": "Porsche",
+   "pontos": 67.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 7,
+   "nome": "Gustav Burton",
+   "numero": "26",
+   "equipe": "Team GP Elite",
+   "marca": "Porsche",
+   "pontos": 66.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Andrea Bristot",
+   "numero": "7",
+   "equipe": "Dinamic Motorsport",
+   "marca": "Porsche",
+   "pontos": 64.5,
+   "vitorias": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Jaap van Lagen",
+   "numero": "17",
+   "equipe": "Martinet by Alméras",
+   "marca": "Porsche",
+   "pontos": 63.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Wouter Boerekamps",
+   "numero": "25",
+   "equipe": "Team GP Elite",
+   "marca": "Porsche",
+   "pontos": 56.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Dirk Schouten",
+   "numero": "22",
+   "equipe": "Looping by CarTech",
+   "marca": "Porsche",
+   "pontos": 52.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Keagan Masters",
+   "numero": "4",
+   "equipe": "Proton Competition",
+   "marca": "Porsche",
+   "pontos": 52.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Matheus Ferreira",
+   "numero": "27",
+   "equipe": "Team GP Elite",
+   "marca": "Porsche",
+   "pontos": 43.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Jack Young",
+   "numero": "29",
+   "equipe": "Target Competition",
+   "marca": "Porsche",
+   "pontos": 33.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Liam McNeilly",
+   "numero": "18",
+   "equipe": "Ombra Racing",
+   "marca": "Porsche",
+   "pontos": 32.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Caleb Sumich",
+   "numero": "3",
+   "equipe": "BWT Lechner Racing",
+   "marca": "Porsche",
+   "pontos": 22.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Aldo Festante",
+   "numero": "28",
+   "equipe": "Target Competition",
+   "marca": "Porsche",
+   "pontos": 16.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Filip Ugran",
+   "numero": "20",
+   "equipe": "Ombra Racing",
+   "marca": "Porsche",
+   "pontos": 9.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Jonas Greif",
+   "numero": "24",
+   "equipe": "Team GP Elite",
+   "marca": "Porsche",
+   "pontos": 3.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "William Mezzetti",
+   "numero": "8",
+   "equipe": "Dinamic Motorsport",
+   "marca": "Porsche",
+   "pontos": 1.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Luciano Martinez",
+   "numero": "19",
+   "equipe": "Ombra Racing",
+   "marca": "Porsche",
+   "pontos": 0.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Samer Shahin",
+   "numero": "23",
+   "equipe": "Team GP Elite",
+   "marca": "Porsche",
+   "pontos": 0.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Juan Pablo Vega Dieppa",
+   "numero": "14",
+   "equipe": "RGB Racing",
+   "marca": "Porsche",
+   "pontos": 0.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Kai Pfister",
+   "numero": "5",
+   "equipe": "Proton Competition",
+   "marca": "Porsche",
+   "pontos": 0.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Jorge Ramírez",
+   "numero": "13",
+   "equipe": "RGB Racing",
+   "marca": "Porsche",
+   "pontos": 0.0,
+   "vitorias": 0
+  }
+ ],
+ "rookies": [
+  {
+   "pos": 1,
+   "nome": "Chester Kieffer",
+   "numero": "11",
+   "equipe": "Schumacher CLRT",
+   "marca": "Porsche",
+   "pontos": 82.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 2,
+   "nome": "Marcus Amand",
+   "numero": "2",
+   "equipe": "BWT Lechner Racing",
+   "marca": "Porsche",
+   "pontos": 74.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Paul Cauhaupé",
+   "numero": "16",
+   "equipe": "Martinet by Alméras",
+   "marca": "Porsche",
+   "pontos": 67.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Andrea Bristot",
+   "numero": "7",
+   "equipe": "Dinamic Motorsport",
+   "marca": "Porsche",
+   "pontos": 64.5,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Matheus Ferreira",
+   "numero": "27",
+   "equipe": "Team GP Elite",
+   "marca": "Porsche",
+   "pontos": 43.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Jack Young",
+   "numero": "29",
+   "equipe": "Target Competition",
+   "marca": "Porsche",
+   "pontos": 33.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Liam McNeilly",
+   "numero": "18",
+   "equipe": "Ombra Racing",
+   "marca": "Porsche",
+   "pontos": 32.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Caleb Sumich",
+   "numero": "3",
+   "equipe": "BWT Lechner Racing",
+   "marca": "Porsche",
+   "pontos": 22.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Filip Ugran",
+   "numero": "20",
+   "equipe": "Ombra Racing",
+   "marca": "Porsche",
+   "pontos": 9.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Jonas Greif",
+   "numero": "24",
+   "equipe": "Team GP Elite",
+   "marca": "Porsche",
+   "pontos": 3.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "William Mezzetti",
+   "numero": "8",
+   "equipe": "Dinamic Motorsport",
+   "marca": "Porsche",
+   "pontos": 1.5,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Luciano Martinez",
+   "numero": "19",
+   "equipe": "Ombra Racing",
+   "marca": "Porsche",
+   "pontos": 0.0,
+   "vitorias": 0
+  }
+ ],
+ "equipes": [
+  {
+   "pos": 1,
+   "nome": "Schumacher CLRT",
+   "pontos": 214.5
+  },
+  {
+   "pos": 2,
+   "nome": "Martinet by Alméras",
+   "pontos": 185.5
+  },
+  {
+   "pos": 3,
+   "nome": "BWT Lechner Racing",
+   "pontos": 181.0
+  },
+  {
+   "pos": 4,
+   "nome": "Team GP Elite",
+   "pontos": 98.5
+  },
+  {
+   "pos": 5,
+   "nome": "Looping by CarTech",
+   "pontos": 68.0
+  },
+  {
+   "pos": 6,
+   "nome": "Dinamic Motorsport",
+   "pontos": 60.5
+  },
+  {
+   "pos": 7,
+   "nome": "Proton Competition",
+   "pontos": 58.0
+  },
+  {
+   "pos": 8,
+   "nome": "Target Competition",
+   "pontos": 47.0
+  },
+  {
+   "pos": 9,
+   "nome": "Ombra Racing",
+   "pontos": 37.0
+  },
+  {
+   "pos": 10,
+   "nome": "GP Elite",
+   "pontos": 1.0
+  },
+  {
+   "pos": 11,
+   "nome": "RGB Racing",
+   "pontos": 0.0
+  }
+ ],
+ "rodada": 8,
+ "total": 8
+}

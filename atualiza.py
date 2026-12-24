@@ -685,6 +685,16 @@ def montar(est=None, forcar=False):
     if 'fe_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['FE-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['FE'] = 'Wikipédia (temporada 2025–26 da Fórmula E, CC BY-SA 4.0)'
+    # Porsche Supercup 2026 encerrada: classificação da Wikipédia (temporada 2026), em servidor/supercup_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'supercup_2026.json')
+    if 'supercup_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['SUPERCUP-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['SUPERCUP'] = 'Wikipédia (temporada 2026 da Porsche Supercup, CC BY-SA 4.0)'
+    # Porsche Cup Brasil 2026 encerrada: planilha oficial de pontuação final, em servidor/pcb_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'pcb_2026.json')
+    if 'pcb_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['PCB-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['PCB'] = 'Porsche Cup Brasil (planilha oficial de pontuação final 2026)'
     dados['fontes']['Stock'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['NASCAR'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'

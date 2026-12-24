@@ -1,0 +1,1612 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Marçal Muller",
+   "numero": "544",
+   "marca": "Porsche",
+   "pontos": 479,
+   "vitorias": 8
+  },
+  {
+   "pos": 2,
+   "nome": "Miguel Paludo",
+   "numero": "7",
+   "marca": "Porsche",
+   "pontos": 331,
+   "vitorias": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Lucas Salles",
+   "numero": "70",
+   "marca": "Porsche",
+   "pontos": 330,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Matheus Comparatto",
+   "numero": "118",
+   "marca": "Porsche",
+   "pontos": 314,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Thiago Vivacqua",
+   "numero": "10",
+   "marca": "Porsche",
+   "pontos": 257,
+   "vitorias": 1
+  },
+  {
+   "pos": 6,
+   "nome": "Miguel Mariotti",
+   "numero": "21",
+   "marca": "Porsche",
+   "pontos": 236,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Marcos Regadas",
+   "numero": "17",
+   "marca": "Porsche",
+   "pontos": 228,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Gaetano di Mauro",
+   "numero": "544",
+   "marca": "Porsche",
+   "pontos": 208,
+   "vitorias": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Antonella Bassani",
+   "numero": "72",
+   "marca": "Porsche",
+   "pontos": 202,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Felipe Baptista",
+   "numero": "118",
+   "marca": "Porsche",
+   "pontos": 188,
+   "vitorias": 1
+  },
+  {
+   "pos": 11,
+   "nome": "Jeff Giassi",
+   "numero": "97",
+   "marca": "Porsche",
+   "pontos": 174,
+   "vitorias": 2
+  },
+  {
+   "pos": 12,
+   "nome": "Sebá Malucelli",
+   "numero": "31",
+   "marca": "Porsche",
+   "pontos": 171,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Lineu Pires",
+   "numero": "888",
+   "marca": "Porsche",
+   "pontos": 163,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Alceu Feldmann Neto",
+   "numero": "8",
+   "marca": "Porsche",
+   "pontos": 161,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Alan Hellmeister",
+   "numero": "7",
+   "marca": "Porsche",
+   "pontos": 157,
+   "vitorias": 1
+  },
+  {
+   "pos": 16,
+   "nome": "Pipo Massa",
+   "numero": "19",
+   "marca": "Porsche",
+   "pontos": 155,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Carlos Campos",
+   "numero": "14",
+   "marca": "Porsche",
+   "pontos": 155,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "José Moura Neto",
+   "numero": "45",
+   "marca": "Porsche",
+   "pontos": 142,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Israel Salmen",
+   "numero": "51",
+   "marca": "Porsche",
+   "pontos": 139,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Rafael Suzuki",
+   "numero": "70",
+   "marca": "Porsche",
+   "pontos": 134,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Leonardo Herrmann",
+   "numero": "23",
+   "marca": "Porsche",
+   "pontos": 132,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Rafael Martins",
+   "numero": "21",
+   "marca": "Porsche",
+   "pontos": 125,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Bruno Campos",
+   "numero": "33",
+   "marca": "Porsche",
+   "pontos": 113,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Josimar Junior",
+   "numero": "27",
+   "marca": "Porsche",
+   "pontos": 102,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Cristian Mohr",
+   "numero": "3",
+   "marca": "Porsche",
+   "pontos": 95,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Gabriel Casagrande",
+   "numero": "8",
+   "marca": "Porsche",
+   "pontos": 94,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Alceu Feldmann",
+   "numero": "1",
+   "marca": "Porsche",
+   "pontos": 90,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Marco Pisani",
+   "numero": "12",
+   "marca": "Porsche",
+   "pontos": 89,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Francisco Horta",
+   "numero": "77",
+   "marca": "Porsche",
+   "pontos": 84,
+   "vitorias": 0
+  },
+  {
+   "pos": 30,
+   "nome": "Rodrigo Mello",
+   "numero": "29",
+   "marca": "Porsche",
+   "pontos": 83,
+   "vitorias": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Nicolas Costa",
+   "numero": "33",
+   "marca": "Porsche",
+   "pontos": 80,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Renan Guerra",
+   "numero": "12",
+   "marca": "Porsche",
+   "pontos": 78,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Paulo Sousa",
+   "numero": "25",
+   "marca": "Porsche",
+   "pontos": 78,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Rouman Ziemkiewicz",
+   "numero": "80",
+   "marca": "Porsche",
+   "pontos": 77,
+   "vitorias": 0
+  },
+  {
+   "pos": 34,
+   "nome": "Beto Gresse",
+   "numero": "888",
+   "marca": "Porsche",
+   "pontos": 76,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Matheus Iorio",
+   "numero": "45",
+   "marca": "Porsche",
+   "pontos": 72,
+   "vitorias": 0
+  },
+  {
+   "pos": 36,
+   "nome": "Marcos Gomes",
+   "numero": "31",
+   "marca": "Porsche",
+   "pontos": 69,
+   "vitorias": 0
+  },
+  {
+   "pos": 37,
+   "nome": "Sérgio Ramalho",
+   "numero": "27",
+   "marca": "Porsche",
+   "pontos": 67,
+   "vitorias": 0
+  },
+  {
+   "pos": 38,
+   "nome": "Cesar Ramos",
+   "numero": "23",
+   "marca": "Porsche",
+   "pontos": 64,
+   "vitorias": 0
+  },
+  {
+   "pos": 39,
+   "nome": "Felipe Massa",
+   "numero": "19",
+   "marca": "Porsche",
+   "pontos": 62,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Dylan Pereira",
+   "numero": "25",
+   "marca": "Porsche",
+   "pontos": 56,
+   "vitorias": 0
+  },
+  {
+   "pos": 41,
+   "nome": "Silvio Morestoni",
+   "numero": "2",
+   "marca": "Porsche",
+   "pontos": 55,
+   "vitorias": 0
+  },
+  {
+   "pos": 42,
+   "nome": "Pedro Boesel",
+   "numero": "11",
+   "marca": "Porsche",
+   "pontos": 48,
+   "vitorias": 0
+  },
+  {
+   "pos": 43,
+   "nome": "Eric Santos",
+   "numero": "38",
+   "marca": "Porsche",
+   "pontos": 46,
+   "vitorias": 0
+  },
+  {
+   "pos": 43,
+   "nome": "Gabriel Robe",
+   "numero": "38",
+   "marca": "Porsche",
+   "pontos": 46,
+   "vitorias": 0
+  },
+  {
+   "pos": 44,
+   "nome": "Wagner Pontes",
+   "numero": "99",
+   "marca": "Porsche",
+   "pontos": 44,
+   "vitorias": 0
+  },
+  {
+   "pos": 45,
+   "nome": "Leonardo Sanchez",
+   "numero": "15",
+   "marca": "Porsche",
+   "pontos": 40,
+   "vitorias": 0
+  },
+  {
+   "pos": 46,
+   "nome": "Luiz Souza",
+   "numero": "39",
+   "marca": "Porsche",
+   "pontos": 36,
+   "vitorias": 0
+  },
+  {
+   "pos": 47,
+   "nome": "Matheus Machado",
+   "numero": "2",
+   "marca": "Porsche",
+   "pontos": 30,
+   "vitorias": 0
+  },
+  {
+   "pos": 48,
+   "nome": "Felipe Drugovich",
+   "numero": "17",
+   "marca": "Porsche",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 49,
+   "nome": "Diego Nunes",
+   "numero": "15",
+   "marca": "Porsche",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 49,
+   "nome": "Nelson Piquet Jr.",
+   "numero": "80",
+   "marca": "Porsche",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 50,
+   "nome": "Gustavo Zanon",
+   "numero": "67",
+   "marca": "Porsche",
+   "pontos": 20,
+   "vitorias": 0
+  },
+  {
+   "pos": 51,
+   "nome": "Werner Neugebauer",
+   "numero": "37",
+   "marca": "Porsche",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 51,
+   "nome": "Lucas di Grassi",
+   "numero": "37",
+   "marca": "Porsche",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 52,
+   "nome": "Bruno Bonifacio",
+   "numero": "39",
+   "marca": "Porsche",
+   "pontos": 6,
+   "vitorias": 0
+  }
+ ],
+ "challenge": [
+  {
+   "pos": 1,
+   "nome": "Caio Castro",
+   "numero": "22",
+   "marca": "Porsche",
+   "pontos": 391,
+   "vitorias": 2
+  },
+  {
+   "pos": 2,
+   "nome": "Enrico Pedrosa",
+   "numero": "78",
+   "marca": "Porsche",
+   "pontos": 385,
+   "vitorias": 3
+  },
+  {
+   "pos": 3,
+   "nome": "Sadak Leite",
+   "numero": "66",
+   "marca": "Porsche",
+   "pontos": 309,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Raphael Bernardes",
+   "numero": "100",
+   "marca": "Porsche",
+   "pontos": 281,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Nicholas Garfinkel",
+   "numero": "10",
+   "marca": "Porsche",
+   "pontos": 225,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Eldo Umbelino",
+   "numero": "222",
+   "marca": "Porsche",
+   "pontos": 196,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Lucas Castellani",
+   "numero": "23",
+   "marca": "Porsche",
+   "pontos": 192,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Giuliano Raucci",
+   "numero": "100",
+   "marca": "Porsche",
+   "pontos": 179,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Charles Gruenberg",
+   "numero": "4",
+   "marca": "Porsche",
+   "pontos": 177,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Luiz Landi",
+   "numero": "78",
+   "marca": "Porsche",
+   "pontos": 174,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Fabio Carbone",
+   "numero": "66",
+   "marca": "Porsche",
+   "pontos": 161,
+   "vitorias": 1
+  },
+  {
+   "pos": 12,
+   "nome": "Victor Mahle",
+   "numero": "311",
+   "marca": "Porsche",
+   "pontos": 157,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Witold Ramasauskas",
+   "numero": "311",
+   "marca": "Porsche",
+   "pontos": 157,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Dilson Peres Jr.",
+   "numero": "91",
+   "marca": "Porsche",
+   "pontos": 151,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Paulo Reales",
+   "numero": "11",
+   "marca": "Porsche",
+   "pontos": 131,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Yuri Alves",
+   "numero": "11",
+   "marca": "Porsche",
+   "pontos": 131,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Marcelo Henriques",
+   "numero": "222",
+   "marca": "Porsche",
+   "pontos": 129,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Victor Tieri",
+   "numero": "10",
+   "marca": "Porsche",
+   "pontos": 112,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Danilo Dirani",
+   "numero": "22",
+   "marca": "Porsche",
+   "pontos": 104,
+   "vitorias": 1
+  },
+  {
+   "pos": 18,
+   "nome": "Raphael Abbate",
+   "numero": "26",
+   "marca": "Porsche",
+   "pontos": 97,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Marco Cozzi",
+   "numero": "91",
+   "marca": "Porsche",
+   "pontos": 56,
+   "vitorias": 0
+  }
+ ],
+ "sprint": [
+  {
+   "pos": 1,
+   "nome": "Marçal Muller",
+   "numero": "544",
+   "marca": "Porsche",
+   "pontos": 271,
+   "vitorias": 7
+  },
+  {
+   "pos": 2,
+   "nome": "Lucas Salles",
+   "numero": "70",
+   "marca": "Porsche",
+   "pontos": 196,
+   "vitorias": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Miguel Paludo",
+   "numero": "7",
+   "marca": "Porsche",
+   "pontos": 174,
+   "vitorias": 0
+  },
+  {
+   "pos": 4,
+   "nome": "Jeff Giassi",
+   "numero": "97",
+   "marca": "Porsche",
+   "pontos": 168,
+   "vitorias": 2
+  },
+  {
+   "pos": 5,
+   "nome": "Antonella Bassani",
+   "numero": "72",
+   "marca": "Porsche",
+   "pontos": 162,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Thiago Vivacqua",
+   "numero": "10",
+   "marca": "Porsche",
+   "pontos": 156,
+   "vitorias": 1
+  },
+  {
+   "pos": 7,
+   "nome": "Pietro Fantin",
+   "numero": "117",
+   "marca": "Porsche",
+   "pontos": 154,
+   "vitorias": 1
+  },
+  {
+   "pos": 8,
+   "nome": "Matheus Comparatto",
+   "numero": "118",
+   "marca": "Porsche",
+   "pontos": 126,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Marcos Regadas",
+   "numero": "17",
+   "marca": "Porsche",
+   "pontos": 123,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Miguel Mariotti",
+   "numero": "21",
+   "marca": "Porsche",
+   "pontos": 111,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Sebá Malucelli",
+   "numero": "31",
+   "marca": "Porsche",
+   "pontos": 102,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Israel Salmen",
+   "numero": "51",
+   "marca": "Porsche",
+   "pontos": 100,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Pipo Massa",
+   "numero": "19",
+   "marca": "Porsche",
+   "pontos": 93,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Cristian Mohr",
+   "numero": "3",
+   "marca": "Porsche",
+   "pontos": 90,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Lineu Pires",
+   "numero": "888",
+   "marca": "Porsche",
+   "pontos": 87,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Raijan Mascarello",
+   "numero": "22",
+   "marca": "Porsche",
+   "pontos": 70,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "José Moura Neto",
+   "numero": "45",
+   "marca": "Porsche",
+   "pontos": 70,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Leonardo Herrmann",
+   "numero": "23",
+   "marca": "Porsche",
+   "pontos": 68,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Alceu Feldmann Neto",
+   "numero": "8",
+   "marca": "Porsche",
+   "pontos": 67,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Francisco Horta",
+   "numero": "77",
+   "marca": "Porsche",
+   "pontos": 65,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Alceu Feldmann",
+   "numero": "1",
+   "marca": "Porsche",
+   "pontos": 62,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Rouman Ziemkiewicz",
+   "numero": "80",
+   "marca": "Porsche",
+   "pontos": 54,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Carlos Campos",
+   "numero": "14",
+   "marca": "Porsche",
+   "pontos": 54,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Rodrigo Mello",
+   "numero": "29",
+   "marca": "Porsche",
+   "pontos": 54,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Josimar Junior",
+   "numero": "27",
+   "marca": "Porsche",
+   "pontos": 35,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Bruno Campos",
+   "numero": "33",
+   "marca": "Porsche",
+   "pontos": 33,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Peter Ferter",
+   "numero": "56",
+   "marca": "Porsche",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Marco Billi",
+   "numero": "83",
+   "marca": "Porsche",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Silvio Morestoni",
+   "numero": "2",
+   "marca": "Porsche",
+   "pontos": 25,
+   "vitorias": 0
+  },
+  {
+   "pos": 30,
+   "nome": "Pedro Boesel",
+   "numero": "11",
+   "marca": "Porsche",
+   "pontos": 19,
+   "vitorias": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Flávio Sampaio",
+   "numero": "11",
+   "marca": "Porsche",
+   "pontos": 18,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Leonardo Sanchez",
+   "numero": "15",
+   "marca": "Porsche",
+   "pontos": 17,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Edu Guedes",
+   "numero": "9",
+   "marca": "Porsche",
+   "pontos": 15,
+   "vitorias": 0
+  },
+  {
+   "pos": 34,
+   "nome": "Roberto Dalla Costa",
+   "numero": "217",
+   "marca": "Porsche",
+   "pontos": 14,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Marco Pisani",
+   "numero": "12",
+   "marca": "Porsche",
+   "pontos": 11,
+   "vitorias": 0
+  },
+  {
+   "pos": 36,
+   "nome": "Gustavo Zanon",
+   "numero": "67",
+   "marca": "Porsche",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 37,
+   "nome": "Paulo Sousa",
+   "numero": "25",
+   "marca": "Porsche",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 38,
+   "nome": "Michael Fassbender",
+   "numero": "93",
+   "marca": "Porsche",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 39,
+   "nome": "Wagner Pontes",
+   "numero": "99",
+   "marca": "Porsche",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Luiz Souza",
+   "numero": "39",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Rafa Brocchi",
+   "numero": "37",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "André Gaidzinski",
+   "numero": "44",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "SangHo Kim",
+   "numero": "71",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Matheus Roque",
+   "numero": "32",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  }
+ ],
+ "endurance": [
+  {
+   "pos": 1,
+   "nome": "Marçal Muller",
+   "numero": "544",
+   "marca": "Porsche",
+   "pontos": 208,
+   "vitorias": 1
+  },
+  {
+   "pos": 1,
+   "nome": "Gaetano di Mauro",
+   "numero": "544",
+   "marca": "Porsche",
+   "pontos": 208,
+   "vitorias": 1
+  },
+  {
+   "pos": 2,
+   "nome": "Matheus Comparatto",
+   "numero": "118",
+   "marca": "Porsche",
+   "pontos": 188,
+   "vitorias": 1
+  },
+  {
+   "pos": 2,
+   "nome": "Felipe Baptista",
+   "numero": "118",
+   "marca": "Porsche",
+   "pontos": 188,
+   "vitorias": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Miguel Paludo",
+   "numero": "7",
+   "marca": "Porsche",
+   "pontos": 157,
+   "vitorias": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Alan Hellmeister",
+   "numero": "7",
+   "marca": "Porsche",
+   "pontos": 157,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Lucas Salles",
+   "numero": "70",
+   "marca": "Porsche",
+   "pontos": 134,
+   "vitorias": 0
+  },
+  {
+   "pos": 4,
+   "nome": "Rafael Suzuki",
+   "numero": "70",
+   "marca": "Porsche",
+   "pontos": 134,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Miguel Mariotti",
+   "numero": "21",
+   "marca": "Porsche",
+   "pontos": 125,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Rafael Martins",
+   "numero": "21",
+   "marca": "Porsche",
+   "pontos": 125,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Marcos Regadas",
+   "numero": "17",
+   "marca": "Porsche",
+   "pontos": 105,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Carlos Campos",
+   "numero": "14",
+   "marca": "Porsche",
+   "pontos": 101,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Thiago Vivacqua",
+   "numero": "14",
+   "marca": "Porsche",
+   "pontos": 101,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Alceu Feldmann Neto",
+   "numero": "8",
+   "marca": "Porsche",
+   "pontos": 94,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Gabriel Casagrande",
+   "numero": "8",
+   "marca": "Porsche",
+   "pontos": 94,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Bruno Campos",
+   "numero": "33",
+   "marca": "Porsche",
+   "pontos": 80,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Nicolas Costa",
+   "numero": "33",
+   "marca": "Porsche",
+   "pontos": 80,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Marco Pisani",
+   "numero": "12",
+   "marca": "Porsche",
+   "pontos": 78,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Renan Guerra",
+   "numero": "12",
+   "marca": "Porsche",
+   "pontos": 78,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Felipe Fraga",
+   "numero": "17",
+   "marca": "Porsche",
+   "pontos": 76,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Lineu Pires",
+   "numero": "888",
+   "marca": "Porsche",
+   "pontos": 76,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Beto Gresse",
+   "numero": "888",
+   "marca": "Porsche",
+   "pontos": 76,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "José Moura Neto",
+   "numero": "45",
+   "marca": "Porsche",
+   "pontos": 72,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Matheus Iorio",
+   "numero": "45",
+   "marca": "Porsche",
+   "pontos": 72,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Sebá Malucelli",
+   "numero": "31",
+   "marca": "Porsche",
+   "pontos": 69,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Marcos Gomes",
+   "numero": "31",
+   "marca": "Porsche",
+   "pontos": 69,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Paulo Sousa",
+   "numero": "25",
+   "marca": "Porsche",
+   "pontos": 68,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Josimar Junior",
+   "numero": "27",
+   "marca": "Porsche",
+   "pontos": 67,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Sérgio Ramalho",
+   "numero": "27",
+   "marca": "Porsche",
+   "pontos": 67,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Leonardo Herrmann",
+   "numero": "23",
+   "marca": "Porsche",
+   "pontos": 64,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Cesar Ramos",
+   "numero": "23",
+   "marca": "Porsche",
+   "pontos": 64,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Pipo Massa",
+   "numero": "19",
+   "marca": "Porsche",
+   "pontos": 62,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Felipe Massa",
+   "numero": "19",
+   "marca": "Porsche",
+   "pontos": 62,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Dylan Pereira",
+   "numero": "25",
+   "marca": "Porsche",
+   "pontos": 56,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Eric Santos",
+   "numero": "38",
+   "marca": "Porsche",
+   "pontos": 46,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Gabriel Robe",
+   "numero": "38",
+   "marca": "Porsche",
+   "pontos": 46,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Wagner Pontes",
+   "numero": "99",
+   "marca": "Porsche",
+   "pontos": 40,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Antonella Bassani",
+   "numero": "99",
+   "marca": "Porsche",
+   "pontos": 40,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Israel Salmen",
+   "numero": "51",
+   "marca": "Porsche",
+   "pontos": 39,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Luiz Souza",
+   "numero": "39",
+   "marca": "Porsche",
+   "pontos": 36,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Silvio Morestoni",
+   "numero": "2",
+   "marca": "Porsche",
+   "pontos": 30,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Matheus Machado",
+   "numero": "2",
+   "marca": "Porsche",
+   "pontos": 30,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Vitor Baptista",
+   "numero": "39",
+   "marca": "Porsche",
+   "pontos": 30,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Gianluca Petecof",
+   "numero": "51",
+   "marca": "Porsche",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Felipe Drugovich",
+   "numero": "17",
+   "marca": "Porsche",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Rodrigo Mello",
+   "numero": "29",
+   "marca": "Porsche",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Pedro Boesel",
+   "numero": "29",
+   "marca": "Porsche",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Alceu Feldmann",
+   "numero": "1",
+   "marca": "Porsche",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Guilherme Salas",
+   "numero": "1",
+   "marca": "Porsche",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Rouman Ziemkiewicz",
+   "numero": "80",
+   "marca": "Porsche",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Nelson Piquet Jr.",
+   "numero": "80",
+   "marca": "Porsche",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Leonardo Sanchez",
+   "numero": "15",
+   "marca": "Porsche",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Diego Nunes",
+   "numero": "15",
+   "marca": "Porsche",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Francisco Horta",
+   "numero": "77",
+   "marca": "Porsche",
+   "pontos": 19,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "William Freire",
+   "numero": "77",
+   "marca": "Porsche",
+   "pontos": 19,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Galid Osman",
+   "numero": "25",
+   "marca": "Porsche",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Werner Neugebauer",
+   "numero": "37",
+   "marca": "Porsche",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Lucas di Grassi",
+   "numero": "37",
+   "marca": "Porsche",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Gustavo Zanon",
+   "numero": "51",
+   "marca": "Porsche",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 30,
+   "nome": "Mario Delara",
+   "numero": "549",
+   "marca": "Porsche",
+   "pontos": 8,
+   "vitorias": 0
+  },
+  {
+   "pos": 30,
+   "nome": "Daniel Nino",
+   "numero": "549",
+   "marca": "Porsche",
+   "pontos": 8,
+   "vitorias": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Luiz Fernando Trevisan",
+   "numero": "15",
+   "marca": "Porsche",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Gianluca Pettiti",
+   "numero": "844",
+   "marca": "Porsche",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Sebastian Moreno",
+   "numero": "844",
+   "marca": "Porsche",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Jeff Giassi",
+   "numero": "844",
+   "marca": "Porsche",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Bruno Bonifacio",
+   "numero": "39",
+   "marca": "Porsche",
+   "pontos": 6,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Cristian Mohr",
+   "numero": "3",
+   "marca": "Porsche",
+   "pontos": 5,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Enzo Elias",
+   "numero": "3",
+   "marca": "Porsche",
+   "pontos": 5,
+   "vitorias": 0
+  },
+  {
+   "pos": 34,
+   "nome": "Dilson Peres Jr",
+   "numero": "91",
+   "marca": "Porsche",
+   "pontos": 2,
+   "vitorias": 0
+  },
+  {
+   "pos": 34,
+   "nome": "Marco Cozzi",
+   "numero": "91",
+   "marca": "Porsche",
+   "pontos": 2,
+   "vitorias": 0
+  },
+  {
+   "pos": 34,
+   "nome": "Eloi Khouri",
+   "numero": "91",
+   "marca": "Porsche",
+   "pontos": 2,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Daniel Neumann",
+   "numero": "27",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Lucas Castellani",
+   "numero": "26",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Gustavo Ariel",
+   "numero": "26",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Enzo Fittipaldi",
+   "numero": "29",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Carlos Ambrósio",
+   "numero": "18",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Marcos Baumgart",
+   "numero": "18",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Caio Collet",
+   "numero": "18",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Leonardo Reis",
+   "numero": "19",
+   "marca": "Porsche",
+   "pontos": 0,
+   "vitorias": 0
+  }
+ ],
+ "rodada": 10,
+ "total": 10
+}

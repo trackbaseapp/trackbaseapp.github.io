@@ -22,7 +22,10 @@
    "https://en.wikipedia.org/wiki/2026_IndyCar_Series",
    "https://en.wikipedia.org/wiki/2027_IndyCar_Series",
    "https://en.wikipedia.org/wiki/2026_GT_World_Challenge_Europe",
-   "https://en.wikipedia.org/wiki/2027_GT_World_Challenge_Europe"
+   "https://en.wikipedia.org/wiki/2027_GT_World_Challenge_Europe",
+   "https://en.wikipedia.org/wiki/2026_Porsche_Supercup",
+   "https://en.wikipedia.org/wiki/2027_Porsche_Supercup",
+   "Porsche Cup Brasil: planilha oficial de pontuação final 2026 e comunicados de imprensa da categoria"
   ],
   "observacao": "Datas = dia da corrida. F1 2027 conferido em 10/12/2026 com a Wikipédia e o anúncio oficial da F1 (16/09/2026): Itália R14 (5/set), Espanha R15 (12/set, Madring), 10 sprints. 24 Horas conferidas em 12/12/2026."
  },
@@ -2668,6 +2671,219 @@
     "circuito": "tokyo-street",
     "data": "2027-07-25",
     "nota": "Final da temporada"
+   }
+  ]
+ },
+ "supercup_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Supercup em Mônaco",
+    "circuito": "monaco",
+    "data": "2026-06-07",
+    "vencedor": "Theo Oeverhaus",
+    "carro": "#15 Martinet by Alméras"
+   },
+   {
+    "r": 2,
+    "evento": "Supercup em Barcelona",
+    "circuito": "barcelona",
+    "data": "2026-06-14",
+    "vencedor": "Flynt Schuring",
+    "carro": "#12 Schumacher CLRT"
+   },
+   {
+    "r": 3,
+    "evento": "Supercup na Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2026-06-28",
+    "vencedor": "Robert de Haan",
+    "carro": "#1 BWT Lechner Racing"
+   },
+   {
+    "r": 4,
+    "evento": "Supercup em Spa",
+    "circuito": "spa",
+    "data": "2026-07-19",
+    "vencedor": "Flynt Schuring",
+    "carro": "#12 Schumacher CLRT"
+   },
+   {
+    "r": 5,
+    "evento": "Supercup na Hungria",
+    "circuito": "hungaroring",
+    "data": "2026-07-26",
+    "vencedor": "Marcus Amand",
+    "carro": "#2 BWT Lechner Racing"
+   },
+   {
+    "r": 6,
+    "evento": "Supercup em Zandvoort (corrida 1)",
+    "circuito": "zandvoort",
+    "data": "2026-08-22",
+    "vencedor": "Paul Cauhaupé",
+    "carro": "#16 Martinet by Alméras"
+   },
+   {
+    "r": 7,
+    "evento": "Supercup em Zandvoort (corrida 2)",
+    "circuito": "zandvoort",
+    "data": "2026-08-23",
+    "vencedor": "Flynt Schuring",
+    "carro": "#12 Schumacher CLRT",
+    "nota": "Schuring garante o título"
+   },
+   {
+    "r": 8,
+    "evento": "Supercup em Monza",
+    "circuito": "monza",
+    "data": "2026-09-06",
+    "vencedor": "Andrea Bristot",
+    "carro": "#7 Dinamic Motorsport",
+    "nota": "Encerrada na bandeira vermelha da 3ª volta; metade dos pontos"
+   }
+  ]
+ },
+ "supercup_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Supercup em Mônaco",
+    "circuito": "monaco",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 2,
+    "evento": "Supercup em Portimão",
+    "circuito": "portimao",
+    "data": "2027-06-20"
+   },
+   {
+    "r": 3,
+    "evento": "Supercup na Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 4,
+    "evento": "Supercup em Spa",
+    "circuito": "spa",
+    "data": "2027-07-25"
+   },
+   {
+    "r": 5,
+    "evento": "Supercup na Hungria",
+    "circuito": "hungaroring",
+    "data": "2027-08-01"
+   },
+   {
+    "r": 6,
+    "evento": "Supercup em Monza",
+    "circuito": "monza",
+    "data": "2027-09-05"
+   },
+   {
+    "r": 7,
+    "evento": "Supercup em Madri",
+    "circuito": "madring",
+    "data": "2027-09-12",
+    "nota": "estreia no Madring"
+   },
+   {
+    "r": 8,
+    "evento": "Supercup em Istambul",
+    "circuito": "istanbul-park",
+    "data": "2027-10-03"
+   }
+  ]
+ },
+ "pcb_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-03-01",
+    "vencedor": "Marçal Muller / Jeff Giassi",
+    "nota": "Challenge: Gerson Campos venceu as duas"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa do Velocitta",
+    "circuito": "velocitta",
+    "data": "2026-03-29",
+    "vencedor": "Marçal Muller / Thiago Vivacqua",
+    "nota": "Challenge: Enrico Pedrosa venceu as duas"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Le Mans",
+    "circuito": "le-mans",
+    "data": "2026-06-13",
+    "vencedor": "Jeff Giassi / Pietro Fantin",
+    "nota": "Só a Carrera Cup, nas preliminares das 24 Horas de Le Mans"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa do Algarve",
+    "circuito": "portimao",
+    "data": "2026-07-05",
+    "vencedor": "Marçal Muller / Lucas Salles",
+    "nota": "Challenge: Gerson Campos venceu as duas"
+   },
+   {
+    "r": 5,
+    "evento": "300 km do Algarve",
+    "circuito": "portimao",
+    "data": "2026-07-12",
+    "vencedor": "Marçal Muller / Gaetano di Mauro",
+    "carro": "#544",
+    "nota": "Challenge: Sadak Leite / Fabio Carbone"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-09-06",
+    "vencedor": "Marçal Muller / Marçal Muller",
+    "nota": "Challenge: Gerson Campos e Enrico Pedrosa"
+   },
+   {
+    "r": 7,
+    "evento": "300 km de Brasília",
+    "circuito": "brasilia",
+    "data": "2026-10-03",
+    "vencedor": "Matheus Comparatto / Felipe Baptista",
+    "carro": "#118",
+    "nota": "Challenge: Caio Castro / Danilo Dirani"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Interlagos (GP de São Paulo de F1)",
+    "circuito": "interlagos",
+    "data": "2026-11-08",
+    "vencedor": "Marçal Muller / Marçal Muller",
+    "nota": "Nas preliminares da F1; Challenge: Gerson Campos venceu as duas"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Interlagos (Challenge)",
+    "circuito": "interlagos",
+    "data": "2026-11-22",
+    "vencedor": "Daniel Neumann / Gerson Campos",
+    "nota": "Só Challenge e Sprint Trophy; substituiu a etapa de Goiânia, cancelada"
+   },
+   {
+    "r": 10,
+    "evento": "500 km de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-11-28",
+    "vencedor": "Miguel Paludo / Alan Hellmeister",
+    "carro": "#7",
+    "nota": "Muller e Di Mauro campeões de endurance; Challenge: Caio Castro / Zezinho Muggiati"
    }
   ]
  }
