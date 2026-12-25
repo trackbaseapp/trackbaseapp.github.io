@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · Porsche Supercup
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#B9BEC7
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:SUPERCUP-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Mônaco (horário a confirmar)
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Barcelona (horário a confirmar)
+LOCATION:Circuit de Barcelona-Catalunya\, Montmeló
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup na Áustria (horário a confirmar)
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Spa (horário a confirmar)
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup na Hungria (horário a confirmar)
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Zandvoort (corrida 1) (horário a confirmar)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Zandvoort (corrida 2) (horário a confirmar)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Monza (horário a confirmar)
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Mônaco (horário a confirmar)
+LOCATION:Circuit de Monaco\, Monte Carlo
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Portimão (horário a confirmar)
+LOCATION:Autódromo Internacional do Algarve\, Portimão
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup na Áustria (horário a confirmar)
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Spa (horário a confirmar)
+LOCATION:Circuit de Spa-Francorchamps\, Stavelot
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup na Hungria (horário a confirmar)
+LOCATION:Hungaroring\, Mogyoród
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Monza (horário a confirmar)
+LOCATION:Autodromo Nazionale Monza\, Monza
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Madri (horário a confirmar)
+LOCATION:Madring\, Madri
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SUPERCUP-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Supercup em Istambul (horário a confirmar)
+LOCATION:Istanbul Park\, Istambul
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR
