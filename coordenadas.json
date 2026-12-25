@@ -1,0 +1,567 @@
+{
+"adelaide": {
+"lat": -34.9275,
+"lon": 138.617,
+"tz": "Australia/Adelaide"
+},
+"albert-park": {
+"lat": -37.8497,
+"lon": 144.9683,
+"tz": "Australia/Melbourne"
+},
+"aragon": {
+"lat": 41.0783,
+"lon": -0.2075,
+"tz": "Europe/Madrid"
+},
+"arlington": {
+"lat": 32.705,
+"lon": -97.1228,
+"tz": "America/Chicago"
+},
+"assen": {
+"lat": 52.9617,
+"lon": 6.5233,
+"tz": "Europe/Amsterdam"
+},
+"atlanta": {
+"lat": 33.3835,
+"lon": -84.3179,
+"tz": "America/New_York"
+},
+"bahrain": {
+"lat": 26.0325,
+"lon": 50.5106,
+"tz": "Asia/Bahrain"
+},
+"baku": {
+"lat": 40.3725,
+"lon": 49.8533,
+"tz": "Asia/Baku"
+},
+"balaton-park": {
+"lat": 47.0081,
+"lon": 18.1989,
+"tz": "Europe/Budapest"
+},
+"barber": {
+"lat": 33.5325,
+"lon": -86.6189,
+"tz": "America/Chicago"
+},
+"barcelona": {
+"lat": 41.57,
+"lon": 2.2611,
+"tz": "Europe/Madrid"
+},
+"bowman-gray": {
+"lat": 36.0828,
+"lon": -80.2222,
+"tz": "America/New_York"
+},
+"brands-hatch": {
+"lat": 51.3567,
+"lon": 0.2625,
+"tz": "Europe/London"
+},
+"brasilia": {
+"lat": -15.7728,
+"lon": -47.8994,
+"tz": "America/Sao_Paulo"
+},
+"bristol": {
+"lat": 36.5156,
+"lon": -82.2569,
+"tz": "America/New_York"
+},
+"brno": {
+"lat": 49.2047,
+"lon": 16.4506,
+"tz": "Europe/Prague"
+},
+"buenos-aires": {
+"lat": -34.6943,
+"lon": -58.4593,
+"tz": "America/Argentina/Buenos_Aires"
+},
+"buriram": {
+"lat": 14.9628,
+"lon": 103.085,
+"tz": "Asia/Bangkok"
+},
+"cascavel": {
+"lat": -24.9811,
+"lon": -53.3819,
+"tz": "America/Sao_Paulo"
+},
+"chapeco": {
+"lat": -27.0958,
+"lon": -52.6178,
+"tz": "America/Sao_Paulo"
+},
+"charlotte": {
+"lat": 35.3525,
+"lon": -80.6825,
+"tz": "America/New_York"
+},
+"chicagoland": {
+"lat": 41.4747,
+"lon": -88.0572,
+"tz": "America/Chicago"
+},
+"coronado": {
+"lat": 32.6992,
+"lon": -117.2153,
+"tz": "America/Los_Angeles"
+},
+"cota": {
+"lat": 30.1328,
+"lon": -97.6411,
+"tz": "America/Chicago"
+},
+"cuiaba": {
+"lat": -15.5958,
+"lon": -56.0969,
+"tz": "America/Cuiaba"
+},
+"curvelo": {
+"lat": -18.7558,
+"lon": -44.4308,
+"tz": "America/Sao_Paulo"
+},
+"darlington": {
+"lat": 34.2956,
+"lon": -79.906,
+"tz": "America/New_York"
+},
+"daytona": {
+"lat": 29.1856,
+"lon": -81.0694,
+"tz": "America/New_York"
+},
+"detroit": {
+"lat": 42.3297,
+"lon": -83.0401,
+"tz": "America/New_York"
+},
+"dover": {
+"lat": 39.19,
+"lon": -75.53,
+"tz": "America/New_York"
+},
+"excel-london": {
+"lat": 51.5085,
+"lon": 0.0295,
+"tz": "Europe/London"
+},
+"fuji": {
+"lat": 35.3717,
+"lon": 138.9267,
+"tz": "Asia/Tokyo"
+},
+"gateway": {
+"lat": 38.6508,
+"lon": -90.1354,
+"tz": "America/Chicago"
+},
+"gilles-villeneuve": {
+"lat": 45.5006,
+"lon": -73.5225,
+"tz": "America/Toronto"
+},
+"goiania": {
+"lat": -16.7181,
+"lon": -49.1922,
+"tz": "America/Sao_Paulo"
+},
+"hermanos-rodriguez": {
+"lat": 19.4061,
+"lon": -99.0925,
+"tz": "America/Mexico_City"
+},
+"homestead": {
+"lat": 25.4519,
+"lon": -80.4086,
+"tz": "America/New_York"
+},
+"hungaroring": {
+"lat": 47.5822,
+"lon": 19.2511,
+"tz": "Europe/Budapest"
+},
+"imola": {
+"lat": 44.3411,
+"lon": 11.7133,
+"tz": "Europe/Rome"
+},
+"indianapolis": {
+"lat": 39.795,
+"lon": -86.2347,
+"tz": "America/New_York"
+},
+"indianapolis-oval": {
+"lat": 39.7983,
+"lon": -86.2328,
+"tz": "America/New_York"
+},
+"interlagos": {
+"lat": -23.7011,
+"lon": -46.6972,
+"tz": "America/Sao_Paulo"
+},
+"iowa": {
+"lat": 41.6778,
+"lon": -93.0144,
+"tz": "America/Chicago"
+},
+"istanbul-park": {
+"lat": 40.9517,
+"lon": 29.405,
+"tz": "Europe/Istanbul"
+},
+"jarama": {
+"lat": 40.6172,
+"lon": -3.5856,
+"tz": "Europe/Madrid"
+},
+"jeddah": {
+"lat": 21.6319,
+"lon": 39.1044,
+"tz": "Asia/Riyadh"
+},
+"jerez": {
+"lat": 36.7083,
+"lon": -6.0342,
+"tz": "Europe/Madrid"
+},
+"kansas": {
+"lat": 39.1158,
+"lon": -94.8311,
+"tz": "America/Chicago"
+},
+"kyalami": {
+"lat": -25.9981,
+"lon": 28.0689,
+"tz": "Africa/Johannesburg"
+},
+"laguna-seca": {
+"lat": 36.5842,
+"lon": -121.7536,
+"tz": "America/Los_Angeles"
+},
+"las-vegas": {
+"lat": 36.1099,
+"lon": -115.1622,
+"tz": "America/Los_Angeles"
+},
+"las-vegas-ms": {
+"lat": 36.2713,
+"lon": -115.0111,
+"tz": "America/Los_Angeles"
+},
+"le-mans": {
+"lat": 47.9333,
+"lon": 0.2333,
+"tz": "Europe/Paris"
+},
+"le-mans-bugatti": {
+"lat": 47.956,
+"lon": 0.224,
+"tz": "Europe/Paris"
+},
+"londrina": {
+"lat": -23.31,
+"lon": -51.16,
+"tz": "America/Sao_Paulo"
+},
+"long-beach": {
+"lat": 33.7664,
+"lon": -118.1928,
+"tz": "America/Los_Angeles"
+},
+"lusail": {
+"lat": 25.49,
+"lon": 51.4542,
+"tz": "Asia/Qatar"
+},
+"madring": {
+"lat": 40.4653,
+"lon": -3.6153,
+"tz": "Europe/Madrid"
+},
+"magny-cours": {
+"lat": 46.8633,
+"lon": 3.1633,
+"tz": "Europe/Paris"
+},
+"mandalika": {
+"lat": -8.8953,
+"lon": 116.3058,
+"tz": "Asia/Makassar"
+},
+"marina-bay": {
+"lat": 1.2915,
+"lon": 103.8638,
+"tz": "Asia/Singapore"
+},
+"markham": {
+"lat": 43.8561,
+"lon": -79.337,
+"tz": "America/Toronto"
+},
+"martinsville": {
+"lat": 36.6339,
+"lon": -79.8511,
+"tz": "America/New_York"
+},
+"miami": {
+"lat": 25.9581,
+"lon": -80.2389,
+"tz": "America/New_York"
+},
+"michigan": {
+"lat": 42.0664,
+"lon": -84.2414,
+"tz": "America/New_York"
+},
+"mid-ohio": {
+"lat": 40.69,
+"lon": -82.636,
+"tz": "America/New_York"
+},
+"milwaukee": {
+"lat": 43.02,
+"lon": -88.01,
+"tz": "America/Chicago"
+},
+"misano": {
+"lat": 43.9614,
+"lon": 12.6833,
+"tz": "Europe/Rome"
+},
+"monaco": {
+"lat": 43.7347,
+"lon": 7.4206,
+"tz": "Europe/Monaco"
+},
+"monza": {
+"lat": 45.6206,
+"lon": 9.2894,
+"tz": "Europe/Rome"
+},
+"mosport": {
+"lat": 44.05,
+"lon": -78.6778,
+"tz": "America/Toronto"
+},
+"motegi": {
+"lat": 36.5333,
+"lon": 140.2283,
+"tz": "Asia/Tokyo"
+},
+"mugello": {
+"lat": 43.9975,
+"lon": 11.3719,
+"tz": "Europe/Rome"
+},
+"nashville": {
+"lat": 36.0444,
+"lon": -86.4126,
+"tz": "America/Chicago"
+},
+"new-hampshire": {
+"lat": 43.3623,
+"lon": -71.4613,
+"tz": "America/New_York"
+},
+"north-wilkesboro": {
+"lat": 36.1422,
+"lon": -81.0725,
+"tz": "America/New_York"
+},
+"nurburgring": {
+"lat": 50.3356,
+"lon": 6.9475,
+"tz": "Europe/Berlin"
+},
+"nurburgring-gp": {
+"lat": 50.3356,
+"lon": 6.9475,
+"tz": "Europe/Berlin"
+},
+"panamericano": {
+"lat": -23.04,
+"lon": -47.37,
+"tz": "America/Sao_Paulo"
+},
+"paul-ricard": {
+"lat": 43.2506,
+"lon": 5.7917,
+"tz": "Europe/Paris"
+},
+"phillip-island": {
+"lat": -38.5047,
+"lon": 145.2311,
+"tz": "Australia/Melbourne"
+},
+"phoenix": {
+"lat": 33.3747,
+"lon": -112.3111,
+"tz": "America/Phoenix"
+},
+"pocono": {
+"lat": 41.0611,
+"lon": -75.5084,
+"tz": "America/New_York"
+},
+"portimao": {
+"lat": 37.227,
+"lon": -8.6267,
+"tz": "Europe/Lisbon"
+},
+"portland": {
+"lat": 45.5969,
+"lon": -122.6958,
+"tz": "America/Los_Angeles"
+},
+"red-bull-ring": {
+"lat": 47.2197,
+"lon": 14.7647,
+"tz": "Europe/Vienna"
+},
+"richmond": {
+"lat": 37.5917,
+"lon": -77.4209,
+"tz": "America/New_York"
+},
+"road-america": {
+"lat": 43.7975,
+"lon": -87.9939,
+"tz": "America/Chicago"
+},
+"road-atlanta": {
+"lat": 34.1467,
+"lon": -83.8178,
+"tz": "America/New_York"
+},
+"sachsenring": {
+"lat": 50.7917,
+"lon": 12.6889,
+"tz": "Europe/Berlin"
+},
+"santa-cruz-do-sul": {
+"lat": -29.8,
+"lon": -52.4367,
+"tz": "America/Sao_Paulo"
+},
+"sanya": {
+"lat": 18.25,
+"lon": 109.51,
+"tz": "Asia/Shanghai"
+},
+"sao-paulo-street": {
+"lat": -23.515,
+"lon": -46.638,
+"tz": "America/Sao_Paulo"
+},
+"sebring": {
+"lat": 27.455,
+"lon": -81.35,
+"tz": "America/New_York"
+},
+"sepang": {
+"lat": 2.7606,
+"lon": 101.7375,
+"tz": "Asia/Kuala_Lumpur"
+},
+"shanghai": {
+"lat": 31.3389,
+"lon": 121.2197,
+"tz": "Asia/Shanghai"
+},
+"silverstone": {
+"lat": 52.071,
+"lon": -1.016,
+"tz": "Europe/London"
+},
+"sonoma": {
+"lat": 38.1608,
+"lon": -122.455,
+"tz": "America/Los_Angeles"
+},
+"spa": {
+"lat": 50.4372,
+"lon": 5.9714,
+"tz": "Europe/Brussels"
+},
+"st-petersburg": {
+"lat": 27.7664,
+"lon": -82.6292,
+"tz": "America/New_York"
+},
+"suzuka": {
+"lat": 34.8417,
+"lon": 136.5389,
+"tz": "Asia/Tokyo"
+},
+"talladega": {
+"lat": 33.5661,
+"lon": -86.07,
+"tz": "America/Chicago"
+},
+"tempelhof": {
+"lat": 52.4736,
+"lon": 13.4017,
+"tz": "Europe/Berlin"
+},
+"texas": {
+"lat": 33.0375,
+"lon": -97.2847,
+"tz": "America/Chicago"
+},
+"tokyo-street": {
+"lat": 35.619,
+"lon": 139.779,
+"tz": "Asia/Tokyo"
+},
+"valencia": {
+"lat": 39.4889,
+"lon": -0.6261,
+"tz": "Europe/Madrid"
+},
+"velocitta": {
+"lat": -22.3719,
+"lon": -46.9419,
+"tz": "America/Sao_Paulo"
+},
+"velopark": {
+"lat": -29.8466,
+"lon": -51.2857,
+"tz": "America/Sao_Paulo"
+},
+"vir": {
+"lat": 36.5617,
+"lon": -79.2047,
+"tz": "America/New_York"
+},
+"washington": {
+"lat": 38.9047,
+"lon": -77.0164,
+"tz": "America/New_York"
+},
+"watkins-glen": {
+"lat": 42.337,
+"lon": -76.927,
+"tz": "America/New_York"
+},
+"yas-marina": {
+"lat": 24.4672,
+"lon": 54.6031,
+"tz": "Asia/Dubai"
+},
+"zandvoort": {
+"lat": 52.3889,
+"lon": 4.5408,
+"tz": "Europe/Amsterdam"
+}
+}

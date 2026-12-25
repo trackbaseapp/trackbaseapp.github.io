@@ -737,6 +737,91 @@ def fim_de_semana(cal, hoje):
     return False
 
 
+# ---------------------------------------------------------------- Previsão do tempo (MET Norway, CC BY 4.0)
+# api.met.no: grátis, uso comercial permitido, exige identificação no User-Agent e crédito "MET Norway".
+# Cobre ~10 dias. Só consulta as pistas com corrida nos próximos 10 dias; no máximo a cada hora.
+COORD = os.path.join(RAIZ, 'coordenadas.json')
+MET = 'https://api.met.no/weatherapi/locationforecast/2.0/compact'
+UA_MET = {'User-Agent': 'TrackBase/1.0 https://trackbaseapp.com'}
+GRAVIDADE = ['clearsky', 'fair', 'partlycloudy', 'cloudy', 'fog', 'lightrain', 'lightrainshowers', 'rain', 'rainshowers',
+             'lightsleet', 'sleet', 'lightsnow', 'snow', 'heavyrain', 'heavyrainshowers', 'lightrainandthunder',
+             'rainandthunder', 'rainshowersandthunder', 'heavyrainandthunder']
+
+
+def _grav(sim):
+    b = (sim or '').split('_')[0]
+    return GRAVIDADE.index(b) if b in GRAVIDADE else 3
+
+
+def previsao_pista(lat, lon, tz, dias):
+    """Resumo por dia (data local da pista) e hora a hora (UTC) só nos dias pedidos."""
+    req = urllib.request.Request(f'{MET}?lat={lat:.4f}&lon={lon:.4f}', headers=UA_MET)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        serie = json.load(r)['properties']['timeseries']
+    z = ZoneInfo(tz)
+    porDia, horas = {}, []
+    for i, p in enumerate(serie):
+        t = datetime.fromisoformat(p['time'].replace('Z', '+00:00'))
+        loc = t.astimezone(z); d = loc.date().isoformat()
+        if d not in dias:
+            continue
+        det = p['data']['instant']['details']
+        bloco = p['data'].get('next_1_hours') or p['data'].get('next_6_hours') or {}
+        um = 'next_1_hours' in p['data']
+        sim = bloco.get('summary', {}).get('symbol_code')
+        chuva = bloco.get('details', {}).get('precipitation_amount')
+        dia = porDia.setdefault(d, {'max': -99, 'min': 99, 'chuva': 0.0, 'vento': 0, 'sim': None, 'g': -1, '_h': set()})
+        dia['max'] = max(dia['max'], det['air_temperature']); dia['min'] = min(dia['min'], det['air_temperature'])
+        dia['vento'] = max(dia['vento'], det.get('wind_speed', 0))
+        # chuva: soma blocos sem sobrepor (hora a hora quando há; senão de 6 em 6 h)
+        if chuva is not None:
+            cob = range(loc.hour, loc.hour + (1 if um else 6))
+            if not any(h in dia['_h'] for h in cob):
+                dia['chuva'] += chuva; dia['_h'].update(cob)
+        # símbolo do dia: o mais "grave" entre 9 h e 21 h (o que importa para a corrida)
+        if sim and 9 <= loc.hour <= 21 and _grav(sim) > dia['g']:
+            dia['sim'], dia['g'] = sim, _grav(sim)
+        if um and sim:
+            horas.append([t.strftime('%Y-%m-%dT%H:00Z'), round(det['air_temperature']), sim, round(chuva or 0, 1)])
+    out = {}
+    for d, v in porDia.items():
+        out[d] = {'max': round(v['max']), 'min': round(v['min']), 'chuva': round(v['chuva'], 1),
+                  'vento': round(v['vento'] * 3.6), 'sim': v['sim'] or 'cloudy'}
+    return {'dias': out, 'horas': horas}
+
+
+def tempo(cal, antigo, est, forcar=False):
+    """{circuito: {dias, horas, em}} para as pistas com corrida entre hoje e daqui a 10 dias."""
+    ant = (antigo or {}).get('tempo') or {}
+    if not forcar and time.time() - est.get('tempo_ts', 0) < 3600:
+        return ant
+    try:
+        coord = json.load(open(COORD))
+    except Exception as e:
+        log('tempo: sem coordenadas', e); return ant
+    hoje = date.today(); fim = hoje + timedelta(days=10)
+    alvo = {}
+    for bloco in cal.values():
+        for e in (bloco or {}).get('etapas', []) if isinstance(bloco, dict) else []:
+            try: d = date.fromisoformat(e['data'])
+            except Exception: continue
+            ini = d - timedelta(days=3)
+            if d >= hoje and ini <= fim and e.get('circuito') in coord:
+                s = alvo.setdefault(e['circuito'], set())
+                for k in range((d - ini).days + 1): s.add((ini + timedelta(days=k)).isoformat())
+    novo = {}
+    for c, dias in alvo.items():
+        try:
+            k = coord[c]; novo[c] = {**previsao_pista(k['lat'], k['lon'], k['tz'], dias), 'em': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')}
+            time.sleep(0.5)
+        except Exception as ex:
+            log('tempo: falhou', c, ex)
+            if c in ant: novo[c] = ant[c]
+    est['tempo_ts'] = time.time()
+    log('tempo: previsão de', len(novo), 'pistas')
+    return novo
+
+
 def main():
     forcar = '--forcar' in sys.argv
     est = json.load(open(ESTADO)) if os.path.exists(ESTADO) else {}
@@ -746,6 +831,8 @@ def main():
     if not forcar and time.time() - est.get('ultima', 0) < intervalo:
         return
     dados = montar(est, forcar)
+    _ant = json.load(open(SAIDA)) if os.path.exists(SAIDA) else None
+    dados['tempo'] = tempo(cal, _ant, est, forcar)
     # pendências para o aviso no GitHub (o workflow abre/fecha os avisos a partir deste arquivo)
     pend = os.environ.get('TRACKBASE_PENDENCIAS')
     if pend:
