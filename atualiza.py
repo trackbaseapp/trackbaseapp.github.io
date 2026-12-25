@@ -695,6 +695,12 @@ def montar(est=None, forcar=False):
     if 'pcb_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['PCB-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['PCB'] = 'Porsche Cup Brasil (planilha oficial de pontuação final 2026)'
+    # Fórmula 2 e Fórmula 3 2026 encerradas: classificação da Wikipédia (temporadas 2026), em servidor/f2_2026.json e f3_2026.json
+    for pre, serie, nome in (('f2', 'F2', 'FIA Fórmula 2'), ('f3', 'F3', 'FIA Fórmula 3')):
+        fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), f'{pre}_2026.json')
+        if f'{pre}_2026' in cal and os.path.exists(fixo):
+            dados['classificacao'][f'{serie}-2026'] = json.load(open(fixo, encoding='utf-8'))
+            dados['fontes'][serie] = f'Wikipédia (temporada 2026 da {nome}, CC BY-SA 4.0)'
     dados['fontes']['Stock'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['NASCAR'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'

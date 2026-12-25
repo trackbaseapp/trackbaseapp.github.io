@@ -22,6 +22,8 @@ SERIES = {
     'indy': ('indy_', 'INDY', {'pt': 'TrackBase · IndyCar', 'en': 'TrackBase · IndyCar'}, '#4361EE'),
     'gtwc': ('gtwc_', 'GTWC', {'pt': 'TrackBase · GT World Challenge', 'en': 'TrackBase · GT World Challenge'}, '#84CC16'),
     'supercup': ('supercup_', 'SUPERCUP', {'pt': 'TrackBase · Porsche Supercup', 'en': 'TrackBase · Porsche Supercup'}, '#B9BEC7'),
+    'f2': ('f2_', 'F2', {'pt': 'TrackBase · Fórmula 2', 'en': 'TrackBase · Formula 2'}, '#0284C7'),
+    'f3': ('f3_', 'F3', {'pt': 'TrackBase · Fórmula 3', 'en': 'TrackBase · Formula 3'}, '#D97706'),
     'pcb': ('pcb_', 'PCB', {'pt': 'TrackBase · Porsche Cup Brasil', 'en': 'TrackBase · Porsche Cup Brasil'}, '#C026D3'),
     'fe': ('fe_', 'FE', {'pt': 'TrackBase · Fórmula E', 'en': 'TrackBase · Formula E'}, '#00C2FF'),
 }

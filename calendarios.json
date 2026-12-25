@@ -25,7 +25,8 @@
    "https://en.wikipedia.org/wiki/2027_GT_World_Challenge_Europe",
    "https://en.wikipedia.org/wiki/2026_Porsche_Supercup",
    "https://en.wikipedia.org/wiki/2027_Porsche_Supercup",
-   "Porsche Cup Brasil: planilha oficial de pontuação final 2026 e comunicados de imprensa da categoria"
+   "Porsche Cup Brasil: planilha oficial de pontuação final 2026 e comunicados de imprensa da categoria",
+   "Fórmula 2 e Fórmula 3 (2026 e 2027): Wikipédia (temporadas 2026 e 2027 da FIA Fórmula 2 e da FIA Fórmula 3), CC BY-SA 4.0; vencedor = corrida principal (Abu Dhabi da F2 após a desclassificação de Ugo Ugochukwu)"
   ],
   "observacao": "Datas = dia da corrida. F1 2027 conferido em 10/12/2026 com a Wikipédia e o anúncio oficial da F1 (16/09/2026): Itália R14 (5/set), Espanha R15 (12/set, Madring), 10 sprints. 24 Horas conferidas em 12/12/2026."
  },
@@ -2391,6 +2392,354 @@
     "data": "2027-10-24",
     "campeonato": "Endurance Cup",
     "nota": "Final da temporada"
+   }
+  ]
+ },
+ "f2_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Melbourne",
+    "circuito": "albert-park",
+    "data": "2026-03-08",
+    "vencedor": "Nikola Tsolov",
+    "nota": "Sprint: Joshua Dürksen"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Miami",
+    "circuito": "miami",
+    "data": "2026-05-03",
+    "vencedor": "Gabriele Minì",
+    "nota": "Sprint: Nikola Tsolov"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Montreal",
+    "circuito": "gilles-villeneuve",
+    "data": "2026-05-24",
+    "vencedor": "Martinius Stenshorne",
+    "nota": "Sprint: Noel León"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Mônaco",
+    "circuito": "monaco",
+    "data": "2026-06-07",
+    "vencedor": "Nikola Tsolov",
+    "nota": "Sprint: Noel León"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Barcelona",
+    "circuito": "barcelona",
+    "data": "2026-06-14",
+    "vencedor": "Rafael Câmara",
+    "nota": "Sprint: Kush Maini"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Spielberg",
+    "circuito": "red-bull-ring",
+    "data": "2026-06-28",
+    "vencedor": "Nikola Tsolov",
+    "nota": "Sprint: John Bennett"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Silverstone",
+    "circuito": "silverstone",
+    "data": "2026-07-05",
+    "vencedor": "Nikola Tsolov",
+    "nota": "Sprint: Nikola Tsolov"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Spa-Francorchamps",
+    "circuito": "spa",
+    "data": "2026-07-19",
+    "vencedor": "Rafael Câmara",
+    "nota": "Sprint: Joshua Dürksen"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Budapeste",
+    "circuito": "hungaroring",
+    "data": "2026-07-26",
+    "vencedor": "Noel León",
+    "nota": "Sprint: Gabriele Minì"
+   },
+   {
+    "r": 10,
+    "evento": "Etapa de Monza",
+    "circuito": "monza",
+    "data": "2026-09-06",
+    "vencedor": "Joshua Dürksen",
+    "nota": "Sprint: Joshua Dürksen"
+   },
+   {
+    "r": 11,
+    "evento": "Etapa de Madri",
+    "circuito": "madring",
+    "data": "2026-09-13",
+    "vencedor": "Dino Beganovic",
+    "nota": "Sprint: Ritomo Miyata"
+   },
+   {
+    "r": 12,
+    "evento": "Etapa de Baku",
+    "circuito": "baku",
+    "data": "2026-09-26",
+    "vencedor": "Alex Dunne / Rafael Câmara",
+    "nota": "Sprint: Dino Beganovic"
+   },
+   {
+    "r": 13,
+    "evento": "Etapa de Lusail",
+    "circuito": "lusail",
+    "data": "2026-11-29",
+    "vencedor": "Alex Dunne",
+    "nota": "Sprint: Martinius Stenshorne"
+   },
+   {
+    "r": 14,
+    "evento": "Etapa de Abu Dhabi",
+    "circuito": "yas-marina",
+    "data": "2026-12-06",
+    "vencedor": "Alex Dunne",
+    "nota": "Sprint: Dino Beganovic"
+   }
+  ]
+ },
+ "f2_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Sakhir",
+    "circuito": "bahrain",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Jeddah",
+    "circuito": "jeddah",
+    "data": "2027-03-21"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Melbourne",
+    "circuito": "albert-park",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Montreal",
+    "circuito": "gilles-villeneuve",
+    "data": "2027-05-23"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Mônaco",
+    "circuito": "monaco",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Silverstone",
+    "circuito": "silverstone",
+    "data": "2027-07-04"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Spielberg",
+    "circuito": "red-bull-ring",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Monza",
+    "circuito": "monza",
+    "data": "2027-09-05"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Madri",
+    "circuito": "madring",
+    "data": "2027-09-12"
+   },
+   {
+    "r": 10,
+    "evento": "Etapa de Baku",
+    "circuito": "baku",
+    "data": "2027-09-26"
+   },
+   {
+    "r": 11,
+    "evento": "Etapa de Istambul",
+    "circuito": "istanbul-park",
+    "data": "2027-10-03"
+   },
+   {
+    "r": 12,
+    "evento": "Etapa da Cidade do México",
+    "circuito": "hermanos-rodriguez",
+    "data": "2027-10-31"
+   },
+   {
+    "r": 13,
+    "evento": "Etapa de Lusail",
+    "circuito": "lusail",
+    "data": "2027-12-05"
+   },
+   {
+    "r": 14,
+    "evento": "Etapa de Abu Dhabi",
+    "circuito": "yas-marina",
+    "data": "2027-12-12"
+   }
+  ]
+ },
+ "f3_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Melbourne",
+    "circuito": "albert-park",
+    "data": "2026-03-08",
+    "vencedor": "Ugo Ugochukwu",
+    "nota": "Sprint: Bruno del Pino"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Mônaco",
+    "circuito": "monaco",
+    "data": "2026-06-07",
+    "vencedor": "Brando Badoer",
+    "nota": "Sprint: Gerrard Xie"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Barcelona",
+    "circuito": "barcelona",
+    "data": "2026-06-14",
+    "vencedor": "Théophile Naël",
+    "nota": "Sprint: James Wharton"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Spielberg",
+    "circuito": "red-bull-ring",
+    "data": "2026-06-28",
+    "vencedor": "Noah Strømsted",
+    "nota": "Sprint: Ernesto Rivera"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Silverstone",
+    "circuito": "silverstone",
+    "data": "2026-07-05",
+    "vencedor": "Maciej Gładysz",
+    "nota": "Sprint: Ugo Ugochukwu"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Spa-Francorchamps",
+    "circuito": "spa",
+    "data": "2026-07-19",
+    "vencedor": "Ernesto Rivera",
+    "nota": "Sprint: Jin Nakamura"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Budapeste",
+    "circuito": "hungaroring",
+    "data": "2026-07-26",
+    "vencedor": "Freddie Slater",
+    "nota": "Sprint: Théophile Naël"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Monza",
+    "circuito": "monza",
+    "data": "2026-09-06",
+    "vencedor": "Nicola Lacorte",
+    "nota": "Sprint: Taito Kato"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Madri",
+    "circuito": "madring",
+    "data": "2026-09-13",
+    "vencedor": "Pedro Clerot / Tuukka Taponen",
+    "nota": "Sprint: Théophile Naël"
+   }
+  ]
+ },
+ "f3_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Sakhir",
+    "circuito": "bahrain",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Jeddah",
+    "circuito": "jeddah",
+    "data": "2027-03-21"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Melbourne",
+    "circuito": "albert-park",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Montreal",
+    "circuito": "gilles-villeneuve",
+    "data": "2027-05-23"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Mônaco",
+    "circuito": "monaco",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Silverstone",
+    "circuito": "silverstone",
+    "data": "2027-07-04"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Spielberg",
+    "circuito": "red-bull-ring",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Monza",
+    "circuito": "monza",
+    "data": "2027-09-05"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Madri",
+    "circuito": "madring",
+    "data": "2027-09-12"
+   },
+   {
+    "r": 10,
+    "evento": "Etapa de Istambul",
+    "circuito": "istanbul-park",
+    "data": "2027-10-03"
    }
   ]
  },

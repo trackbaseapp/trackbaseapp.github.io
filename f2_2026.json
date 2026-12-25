@@ -1,0 +1,315 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Alex Dunne",
+   "numero": "15",
+   "equipe": "Rodin Motorsport",
+   "marca": "Dallara",
+   "pontos": 242.0,
+   "vitorias": 3
+  },
+  {
+   "pos": 2,
+   "nome": "Nikola Tsolov",
+   "numero": "6",
+   "equipe": "Campos Racing",
+   "marca": "Dallara",
+   "pontos": 220.0,
+   "vitorias": 6
+  },
+  {
+   "pos": 3,
+   "nome": "Rafael Câmara",
+   "numero": "1",
+   "equipe": "Invicta Racing",
+   "marca": "Dallara",
+   "pontos": 207.0,
+   "vitorias": 3
+  },
+  {
+   "pos": 4,
+   "nome": "Gabriele Minì",
+   "numero": "9",
+   "equipe": "MP Motorsport",
+   "marca": "Dallara",
+   "pontos": 183.0,
+   "vitorias": 2
+  },
+  {
+   "pos": 5,
+   "nome": "Noel León",
+   "numero": "5",
+   "equipe": "Campos Racing",
+   "marca": "Dallara",
+   "pontos": 168.0,
+   "vitorias": 3
+  },
+  {
+   "pos": 6,
+   "nome": "Dino Beganovic",
+   "numero": "7",
+   "equipe": "DAMS Lucas Oil",
+   "marca": "Dallara",
+   "pontos": 161.0,
+   "vitorias": 3
+  },
+  {
+   "pos": 7,
+   "nome": "Martinius Stenshorne",
+   "numero": "14",
+   "equipe": "Rodin Motorsport",
+   "marca": "Dallara",
+   "pontos": 118.0,
+   "vitorias": 2
+  },
+  {
+   "pos": 8,
+   "nome": "Laurens van Hoepen",
+   "numero": "24",
+   "equipe": "Trident",
+   "marca": "Dallara",
+   "pontos": 106.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Joshua Dürksen",
+   "numero": "2",
+   "equipe": "Invicta Racing",
+   "marca": "Dallara",
+   "pontos": 105.0,
+   "vitorias": 4
+  },
+  {
+   "pos": 10,
+   "nome": "Kush Maini",
+   "numero": "16",
+   "equipe": "ART Grand Prix",
+   "marca": "Dallara",
+   "pontos": 94.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 11,
+   "nome": "Ritomo Miyata",
+   "numero": "3",
+   "equipe": "Hitech",
+   "marca": "Dallara",
+   "pontos": 86.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 12,
+   "nome": "Tasanapol Inthraphuvasak",
+   "numero": "17",
+   "equipe": "ART Grand Prix",
+   "marca": "Dallara",
+   "pontos": 77.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Oliver Goethe",
+   "numero": "10",
+   "equipe": "MP Motorsport",
+   "marca": "Dallara",
+   "pontos": 56.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "John Bennett",
+   "numero": "25",
+   "equipe": "Trident",
+   "marca": "Dallara",
+   "pontos": 50.0,
+   "vitorias": 1
+  },
+  {
+   "pos": 15,
+   "nome": "Rafael Villagómez",
+   "numero": "23",
+   "equipe": "Van Amersfoort Racing",
+   "marca": "Dallara",
+   "pontos": 44.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Roman Bilinski",
+   "numero": "8",
+   "equipe": "DAMS Lucas Oil",
+   "marca": "Dallara",
+   "pontos": 36.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Sebastián Montoya",
+   "numero": "11",
+   "equipe": "Prema Racing",
+   "marca": "Dallara",
+   "pontos": 34.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Emerson Fittipaldi Jr.",
+   "numero": "20",
+   "equipe": "AIX Racing",
+   "marca": "Dallara",
+   "pontos": 28.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Colton Herta",
+   "numero": "4",
+   "equipe": "Hitech",
+   "marca": "Dallara",
+   "pontos": 26.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Mari Boya",
+   "numero": "12",
+   "equipe": "Prema Racing",
+   "marca": "Dallara",
+   "pontos": 21.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Nico Varrone",
+   "numero": "22",
+   "equipe": "Van Amersfoort Racing",
+   "marca": "Dallara",
+   "pontos": 15.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Cian Shields",
+   "numero": "21",
+   "equipe": "AIX Racing",
+   "marca": "Dallara",
+   "pontos": 10.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Freddie Slater",
+   "numero": "1",
+   "equipe": "Invicta Racing",
+   "marca": "Dallara",
+   "pontos": 7.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Hiyu Yamakoshi",
+   "numero": "22",
+   "equipe": "Van Amersfoort Racing",
+   "marca": "Dallara",
+   "pontos": 2.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Ugo Ugochukwu",
+   "numero": "22",
+   "equipe": "Van Amersfoort Racing",
+   "marca": "Dallara",
+   "pontos": 2.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Nicola Lacorte",
+   "numero": "11",
+   "equipe": "Prema Racing",
+   "marca": "Dallara",
+   "pontos": 0.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Tuukka Taponen",
+   "numero": "16",
+   "equipe": "ART Grand Prix",
+   "marca": "Dallara",
+   "pontos": 0.0,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Nico Pino",
+   "numero": "21",
+   "equipe": "AIX Racing",
+   "marca": "Dallara",
+   "pontos": 0,
+   "vitorias": 0
+  }
+ ],
+ "equipes": [
+  {
+   "pos": 1,
+   "nome": "Campos Racing",
+   "pontos": 388.0
+  },
+  {
+   "pos": 2,
+   "nome": "Rodin Motorsport",
+   "pontos": 360.0
+  },
+  {
+   "pos": 3,
+   "nome": "Invicta Racing",
+   "pontos": 319.0
+  },
+  {
+   "pos": 4,
+   "nome": "MP Motorsport",
+   "pontos": 239.0
+  },
+  {
+   "pos": 5,
+   "nome": "DAMS Lucas Oil",
+   "pontos": 201.0
+  },
+  {
+   "pos": 6,
+   "nome": "ART Grand Prix",
+   "pontos": 171.0
+  },
+  {
+   "pos": 7,
+   "nome": "Trident",
+   "pontos": 156.0
+  },
+  {
+   "pos": 8,
+   "nome": "Hitech",
+   "pontos": 112.0
+  },
+  {
+   "pos": 9,
+   "nome": "Van Amersfoort Racing",
+   "pontos": 63.0
+  },
+  {
+   "pos": 10,
+   "nome": "Prema Racing",
+   "pontos": 51.0
+  },
+  {
+   "pos": 11,
+   "nome": "AIX Racing",
+   "pontos": 38.0
+  }
+ ],
+ "rodada": 14,
+ "total": 14
+}
