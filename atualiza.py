@@ -724,6 +724,12 @@ def montar(est=None, forcar=False):
             if e.get('tambem') == 'WEC' and not e.get('vencedor'):
                 w = next((x for x in cal[f'wec_{ano}']['etapas'] if x['circuito'] == e['circuito'] and x.get('vencedor')), None)
                 if w: e['vencedor'] = w['vencedor']
+    # horários das sessões (treinos, classificação, sprint, corrida) das fontes oficiais
+    try:
+        import sessoes
+        sessoes.aplicar(dados['calendarios'], est if est is not None else {}, log, forcar)
+    except Exception as e:
+        log('sessões: erro', e)
     return dados
 
 
