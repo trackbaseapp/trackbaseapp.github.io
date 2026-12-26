@@ -236,7 +236,7 @@ def wec_temporada(ano):
 def _tabela_pts(h, nome):
     """classificação da MotoGP: cabeçalho 'Pos.' ... 'Pts'; conta vitórias (1º nas colunas de corrida)."""
     for g in tabelas(h):
-        cab = next((l for l in g if l and l[0] == 'Pos.' and l[-1] == 'Pts'), None)
+        cab = next((l for l in g if l and l[0] in ('Pos.', 'Pos') and l[-1] == 'Pts'), None)
         if not cab: continue
         ini = next(i for i, x in enumerate(cab) if x.endswith('/'))
         res, vistos = [], set()
@@ -278,6 +278,38 @@ def motogp_temporada(ano):
             if l[cab.index('Rounds')] not in ('All', 'TBA', '') and not ano > 2026: continue  # só titulares
             if r and r not in ('TBA', 'TBC') and r not in [p['nome'] for p in out['inscritos']['pilotos']]:
                 out['inscritos']['pilotos'].append({'nome': r, 'equipe': t, 'carro': l[cab.index('Constructor')]})
+            if t and t not in [x['nome'] for x in out['inscritos']['equipes']]:
+                out['inscritos']['equipes'].append({'nome': t, 'carro': l[cab.index('Constructor')]})
+    return out
+
+
+def moto23_temporada(cat, ano):
+    """Moto2 / Moto3 (Wikipédia, mesmas tabelas da MotoGP; os títulos das seções levam 'Championship')."""
+    pag = f'{ano}_{cat}_World_Championship'
+    S = wiki_secao(pag, ['Grands Prix', "Riders' Championship standings", "Constructors' Championship standings",
+                         "Teams' Championship standings", 'Teams and riders'])
+    out = {'resultados': {}, 'pilotos': [], 'construtores': [], 'equipes': [], 'inscritos': {'pilotos': [], 'equipes': []}}
+    for g in tabelas(S.get('Grands Prix', '')):
+        cab = g[0] if g else []
+        if 'Winning rider' not in cab: continue
+        for l in g[1:]:
+            if len(l) < len(cab) or num(l[0]) is None: continue
+            w = l[cab.index('Winning rider')]
+            if not w or w.lower().startswith(('cancel', 'race cancel')): continue
+            out['resultados'][int(num(l[0]))] = {'vencedor': w, 'equipe': l[cab.index('Winning team')],
+                                                 'construtor': l[cab.index('Winning constructor')], 'pole': l[cab.index('Pole position')]}
+    out['pilotos'] = _tabela_pts(S.get("Riders' Championship standings", ''), 'Rider')
+    out['construtores'] = _tabela_pts(S.get("Constructors' Championship standings", ''), 'Constructor')
+    out['equipes'] = _tabela_pts(S.get("Teams' Championship standings", ''), 'Team')
+    for g in tabelas(S.get('Teams and riders', '')):
+        cab = g[0] if g else []
+        if 'Rider' not in cab or 'Team' not in cab: continue  # antes da temporada a tabela vem sem 'Rounds'
+        for l in g[1:]:
+            if len(l) < len(cab): continue
+            r, t = re.sub(r'\[.*?\]', '', l[cab.index('Rider')]).strip(), l[cab.index('Team')]
+            if 'Rounds' in cab and l[cab.index('Rounds')] not in ('All', 'TBA', '') and not ano > 2026: continue
+            if r and r not in ('TBA', 'TBC', 'TBD') and not r.lower().startswith('source') and r not in [p['nome'] for p in out['inscritos']['pilotos']]:
+                out['inscritos']['pilotos'].append({'nome': r, 'equipe': t, 'carro': l[cab.index('Constructor')], 'numero': (l[cab.index('No.')] if 'No.' in cab else '').replace('TBA', '')})
             if t and t not in [x['nome'] for x in out['inscritos']['equipes']]:
                 out['inscritos']['equipes'].append({'nome': t, 'carro': l[cab.index('Constructor')]})
     return out
@@ -632,6 +664,22 @@ def montar(est=None, forcar=False):
                 for e in cal[f'motogp_{ano}']['etapas']:
                     r = mg['resultados'].get(e['r'])
                     if r: e['vencedor'] = r['vencedor']
+        for pre, cat in (('moto2', 'Moto2'), ('moto3', 'Moto3')):
+            if f'{pre}_{ano}' not in cal: continue
+            try:
+                mm = moto23_temporada(cat, ano)
+            except Exception as e:
+                log(cat, ano, 'falhou:', e); continue
+            for rnd, r in mm['resultados'].items():
+                dados['resultados'][f'{cat.upper()}-{ano}-{rnd}'] = r
+            bloco = {'pilotos': mm['pilotos'], 'construtores': mm['construtores'], 'equipes': mm['equipes'],
+                     'rodada': len(mm['resultados']),
+                     'total': len([e for e in cal[f'{pre}_{ano}']['etapas'] if 'cancelad' not in e.get('nota', '')])}
+            if not mm['pilotos']: bloco['inscritos'] = mm['inscritos']
+            dados['classificacao'][f'{cat.upper()}-{ano}'] = bloco
+            for e in cal[f'{pre}_{ano}']['etapas']:
+                r = mm['resultados'].get(e['r'])
+                if r: e['vencedor'] = r['vencedor']
         if f'stock_{ano}' in cal:
             try:
                 sc = stock_temporada(ano)
@@ -705,6 +753,8 @@ def montar(est=None, forcar=False):
     dados['fontes']['NASCAR'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['IMSA'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['MotoGP'] = 'Wikipédia (CC BY-SA 4.0)'
+    dados['fontes']['MOTO2'] = 'Wikipédia (CC BY-SA 4.0)'
+    dados['fontes']['MOTO3'] = 'Wikipédia (CC BY-SA 4.0)'
     # vencedor no próprio calendário (o app já mostra "Vencedor:" a partir dele)
     for chave, serie in (('f1_2026', 'F1'), ('f1_2027', 'F1'), ('wec_2026', 'WEC'), ('wec_2027', 'WEC')):
         ano = chave[-4:]

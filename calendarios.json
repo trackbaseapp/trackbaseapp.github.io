@@ -3235,5 +3235,597 @@
     "nota": "Muller e Di Mauro campeões de endurance; Challenge: Caio Castro / Zezinho Muggiati"
    }
   ]
+ },
+ "moto2_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "gp": "Tailândia",
+    "circuito": "buriram",
+    "data": "2026-03-01",
+    "vencedor": "Manuel González"
+   },
+   {
+    "r": 2,
+    "gp": "Brasil",
+    "circuito": "goiania",
+    "data": "2026-03-22",
+    "vencedor": "Daniel Holgado"
+   },
+   {
+    "r": 3,
+    "gp": "Américas",
+    "circuito": "cota",
+    "data": "2026-03-29",
+    "vencedor": "Senna Agius"
+   },
+   {
+    "r": 4,
+    "gp": "Espanha",
+    "circuito": "jerez",
+    "data": "2026-04-26",
+    "vencedor": "Senna Agius"
+   },
+   {
+    "r": 5,
+    "gp": "França",
+    "circuito": "le-mans-bugatti",
+    "data": "2026-05-10",
+    "vencedor": "Izan Guevara"
+   },
+   {
+    "r": 6,
+    "gp": "Catalunha",
+    "circuito": "barcelona",
+    "data": "2026-05-17",
+    "vencedor": "Manuel González"
+   },
+   {
+    "r": 7,
+    "gp": "Itália",
+    "circuito": "mugello",
+    "data": "2026-05-31",
+    "vencedor": "Manuel González"
+   },
+   {
+    "r": 8,
+    "gp": "Hungria",
+    "circuito": "balaton-park",
+    "data": "2026-06-07",
+    "vencedor": "Manuel González"
+   },
+   {
+    "r": 9,
+    "gp": "República Tcheca",
+    "circuito": "brno",
+    "data": "2026-06-21",
+    "vencedor": "Iván Ortolá"
+   },
+   {
+    "r": 10,
+    "gp": "Holanda",
+    "circuito": "assen",
+    "data": "2026-06-28",
+    "vencedor": "David Alonso"
+   },
+   {
+    "r": 11,
+    "gp": "Alemanha",
+    "circuito": "sachsenring",
+    "data": "2026-07-12",
+    "vencedor": "Iván Ortolá"
+   },
+   {
+    "r": 12,
+    "gp": "Grã-Bretanha",
+    "circuito": "silverstone",
+    "data": "2026-08-09",
+    "vencedor": "Filip Salač"
+   },
+   {
+    "r": 13,
+    "gp": "Aragão",
+    "circuito": "aragon",
+    "data": "2026-08-30",
+    "vencedor": "Alonso López"
+   },
+   {
+    "r": 14,
+    "gp": "San Marino",
+    "circuito": "misano",
+    "data": "2026-09-13",
+    "vencedor": "Manuel González"
+   },
+   {
+    "r": 15,
+    "gp": "Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2026-09-20",
+    "vencedor": "Izan Guevara"
+   },
+   {
+    "r": 16,
+    "gp": "Japão",
+    "circuito": "motegi",
+    "data": "2026-10-04",
+    "vencedor": "Izan Guevara"
+   },
+   {
+    "r": 17,
+    "gp": "Indonésia",
+    "circuito": "mandalika",
+    "data": "2026-10-11",
+    "vencedor": "Izan Guevara"
+   },
+   {
+    "r": 18,
+    "gp": "Austrália",
+    "circuito": "phillip-island",
+    "data": "2026-10-25",
+    "nota": "Corrida cancelada"
+   },
+   {
+    "r": 19,
+    "gp": "Malásia",
+    "circuito": "sepang",
+    "data": "2026-11-01",
+    "vencedor": "David Alonso"
+   },
+   {
+    "r": 20,
+    "gp": "Catar",
+    "circuito": "lusail",
+    "data": "2026-11-08",
+    "vencedor": "Daniel Holgado"
+   },
+   {
+    "r": 21,
+    "gp": "Portugal",
+    "circuito": "portimao",
+    "data": "2026-11-22",
+    "vencedor": "Daniel Muñoz"
+   },
+   {
+    "r": 22,
+    "gp": "Valência",
+    "circuito": "valencia",
+    "data": "2026-11-29",
+    "vencedor": "Senna Agius"
+   }
+  ]
+ },
+ "moto2_2027": {
+  "status": "calendário provisório",
+  "etapas": [
+   {
+    "r": 1,
+    "gp": "Tailândia",
+    "circuito": "buriram",
+    "data": "2027-03-07"
+   },
+   {
+    "r": 2,
+    "gp": "Catar",
+    "circuito": "lusail",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 3,
+    "gp": "Brasil",
+    "circuito": "goiania",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 4,
+    "gp": "Argentina",
+    "circuito": "buenos-aires",
+    "data": "2027-04-11"
+   },
+   {
+    "r": 5,
+    "gp": "Américas",
+    "circuito": "cota",
+    "data": "2027-04-25"
+   },
+   {
+    "r": 6,
+    "gp": "Espanha",
+    "circuito": "jerez",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 7,
+    "gp": "França",
+    "circuito": "le-mans-bugatti",
+    "data": "2027-05-16"
+   },
+   {
+    "r": 8,
+    "gp": "Itália",
+    "circuito": "mugello",
+    "data": "2027-05-30"
+   },
+   {
+    "r": 9,
+    "gp": "Catalunha",
+    "circuito": "barcelona",
+    "data": "2027-06-13"
+   },
+   {
+    "r": 10,
+    "gp": "Holanda",
+    "circuito": "assen",
+    "data": "2027-06-27"
+   },
+   {
+    "r": 11,
+    "gp": "Alemanha",
+    "circuito": "sachsenring",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 12,
+    "gp": "República Tcheca",
+    "circuito": "brno",
+    "data": "2027-07-18"
+   },
+   {
+    "r": 13,
+    "gp": "Grã-Bretanha",
+    "circuito": "silverstone",
+    "data": "2027-08-15"
+   },
+   {
+    "r": 14,
+    "gp": "Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2027-08-29"
+   },
+   {
+    "r": 15,
+    "gp": "San Marino",
+    "circuito": "misano",
+    "data": "2027-09-12"
+   },
+   {
+    "r": 16,
+    "gp": "Aragão",
+    "circuito": "aragon",
+    "data": "2027-09-19"
+   },
+   {
+    "r": 17,
+    "gp": "Portugal",
+    "circuito": "portimao",
+    "data": "2027-10-03"
+   },
+   {
+    "r": 18,
+    "gp": "Japão",
+    "circuito": "motegi",
+    "data": "2027-10-17"
+   },
+   {
+    "r": 19,
+    "gp": "Malásia",
+    "circuito": "sepang",
+    "data": "2027-10-24"
+   },
+   {
+    "r": 20,
+    "gp": "Indonésia",
+    "circuito": "mandalika",
+    "data": "2027-10-31"
+   },
+   {
+    "r": 21,
+    "gp": "Austrália",
+    "circuito": "adelaide",
+    "data": "2027-11-14"
+   },
+   {
+    "r": 22,
+    "gp": "Valência",
+    "circuito": "valencia",
+    "data": "2027-11-28"
+   }
+  ]
+ },
+ "moto3_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "gp": "Tailândia",
+    "circuito": "buriram",
+    "data": "2026-03-01",
+    "vencedor": "David Almansa"
+   },
+   {
+    "r": 2,
+    "gp": "Brasil",
+    "circuito": "goiania",
+    "data": "2026-03-22",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 3,
+    "gp": "Américas",
+    "circuito": "cota",
+    "data": "2026-03-29",
+    "vencedor": "Guido Pini"
+   },
+   {
+    "r": 4,
+    "gp": "Espanha",
+    "circuito": "jerez",
+    "data": "2026-04-26",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 5,
+    "gp": "França",
+    "circuito": "le-mans-bugatti",
+    "data": "2026-05-10",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 6,
+    "gp": "Catalunha",
+    "circuito": "barcelona",
+    "data": "2026-05-17",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 7,
+    "gp": "Itália",
+    "circuito": "mugello",
+    "data": "2026-05-31",
+    "vencedor": "Brian Uriarte"
+   },
+   {
+    "r": 8,
+    "gp": "Hungria",
+    "circuito": "balaton-park",
+    "data": "2026-06-07",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 9,
+    "gp": "República Tcheca",
+    "circuito": "brno",
+    "data": "2026-06-21",
+    "vencedor": "Hakim Danish"
+   },
+   {
+    "r": 10,
+    "gp": "Holanda",
+    "circuito": "assen",
+    "data": "2026-06-28",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 11,
+    "gp": "Alemanha",
+    "circuito": "sachsenring",
+    "data": "2026-07-12",
+    "vencedor": "Brian Uriarte"
+   },
+   {
+    "r": 12,
+    "gp": "Grã-Bretanha",
+    "circuito": "silverstone",
+    "data": "2026-08-09",
+    "vencedor": "David Almansa"
+   },
+   {
+    "r": 13,
+    "gp": "Aragão",
+    "circuito": "aragon",
+    "data": "2026-08-30",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 14,
+    "gp": "San Marino",
+    "circuito": "misano",
+    "data": "2026-09-13",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 15,
+    "gp": "Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2026-09-20",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 16,
+    "gp": "Japão",
+    "circuito": "motegi",
+    "data": "2026-10-04",
+    "vencedor": "David Almansa"
+   },
+   {
+    "r": 17,
+    "gp": "Indonésia",
+    "circuito": "mandalika",
+    "data": "2026-10-11",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 18,
+    "gp": "Austrália",
+    "circuito": "phillip-island",
+    "data": "2026-10-25",
+    "nota": "Corrida cancelada"
+   },
+   {
+    "r": 19,
+    "gp": "Malásia",
+    "circuito": "sepang",
+    "data": "2026-11-01",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 20,
+    "gp": "Catar",
+    "circuito": "lusail",
+    "data": "2026-11-08",
+    "vencedor": "David Almansa"
+   },
+   {
+    "r": 21,
+    "gp": "Portugal",
+    "circuito": "portimao",
+    "data": "2026-11-22",
+    "vencedor": "Máximo Quiles"
+   },
+   {
+    "r": 22,
+    "gp": "Valência",
+    "circuito": "valencia",
+    "data": "2026-11-29",
+    "vencedor": "David Almansa"
+   }
+  ]
+ },
+ "moto3_2027": {
+  "status": "calendário provisório",
+  "etapas": [
+   {
+    "r": 1,
+    "gp": "Tailândia",
+    "circuito": "buriram",
+    "data": "2027-03-07"
+   },
+   {
+    "r": 2,
+    "gp": "Catar",
+    "circuito": "lusail",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 3,
+    "gp": "Brasil",
+    "circuito": "goiania",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 4,
+    "gp": "Argentina",
+    "circuito": "buenos-aires",
+    "data": "2027-04-11"
+   },
+   {
+    "r": 5,
+    "gp": "Américas",
+    "circuito": "cota",
+    "data": "2027-04-25"
+   },
+   {
+    "r": 6,
+    "gp": "Espanha",
+    "circuito": "jerez",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 7,
+    "gp": "França",
+    "circuito": "le-mans-bugatti",
+    "data": "2027-05-16"
+   },
+   {
+    "r": 8,
+    "gp": "Itália",
+    "circuito": "mugello",
+    "data": "2027-05-30"
+   },
+   {
+    "r": 9,
+    "gp": "Catalunha",
+    "circuito": "barcelona",
+    "data": "2027-06-13"
+   },
+   {
+    "r": 10,
+    "gp": "Holanda",
+    "circuito": "assen",
+    "data": "2027-06-27"
+   },
+   {
+    "r": 11,
+    "gp": "Alemanha",
+    "circuito": "sachsenring",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 12,
+    "gp": "República Tcheca",
+    "circuito": "brno",
+    "data": "2027-07-18"
+   },
+   {
+    "r": 13,
+    "gp": "Grã-Bretanha",
+    "circuito": "silverstone",
+    "data": "2027-08-15"
+   },
+   {
+    "r": 14,
+    "gp": "Áustria",
+    "circuito": "red-bull-ring",
+    "data": "2027-08-29"
+   },
+   {
+    "r": 15,
+    "gp": "San Marino",
+    "circuito": "misano",
+    "data": "2027-09-12"
+   },
+   {
+    "r": 16,
+    "gp": "Aragão",
+    "circuito": "aragon",
+    "data": "2027-09-19"
+   },
+   {
+    "r": 17,
+    "gp": "Portugal",
+    "circuito": "portimao",
+    "data": "2027-10-03"
+   },
+   {
+    "r": 18,
+    "gp": "Japão",
+    "circuito": "motegi",
+    "data": "2027-10-17"
+   },
+   {
+    "r": 19,
+    "gp": "Malásia",
+    "circuito": "sepang",
+    "data": "2027-10-24"
+   },
+   {
+    "r": 20,
+    "gp": "Indonésia",
+    "circuito": "mandalika",
+    "data": "2027-10-31"
+   },
+   {
+    "r": 21,
+    "gp": "Austrália",
+    "circuito": "adelaide",
+    "data": "2027-11-14"
+   },
+   {
+    "r": 22,
+    "gp": "Valência",
+    "circuito": "valencia",
+    "data": "2027-11-28"
+   }
+  ]
  }
 }

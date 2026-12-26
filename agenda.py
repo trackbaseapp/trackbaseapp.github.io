@@ -16,6 +16,8 @@ SERIES = {
     'imsa': ('imsa_', 'IMSA', {'pt': 'TrackBase · IMSA', 'en': 'TrackBase · IMSA'}, '#17A34A'),
     '24h': ('h24_', '24H', {'pt': 'TrackBase · 24 Horas', 'en': 'TrackBase · 24 Hours'}, '#F5B700'),
     'motogp': ('motogp_', 'MotoGP', {'pt': 'TrackBase · MotoGP', 'en': 'TrackBase · MotoGP'}, '#FF5A1F'),
+    'moto2': ('moto2_', 'MOTO2', {'pt': 'TrackBase · Moto2', 'en': 'TrackBase · Moto2'}, '#8B5CF6'),
+    'moto3': ('moto3_', 'MOTO3', {'pt': 'TrackBase · Moto3', 'en': 'TrackBase · Moto3'}, '#EC4899'),
     'stock': ('stock_', 'Stock', {'pt': 'TrackBase · Stock Car', 'en': 'TrackBase · Stock Car'}, '#8B5CF6'),
     'nascar': ('nascar_', 'NASCAR', {'pt': 'TrackBase · NASCAR', 'en': 'TrackBase · NASCAR'}, '#E11D74'),
     'nascarbr': ('nascarbr_', 'NASCARBR', {'pt': 'TrackBase · NASCAR Brasil', 'en': 'TrackBase · NASCAR Brasil'}, '#14B8A6'),
@@ -73,7 +75,7 @@ def horas_do_evento(nome):
 
 
 def nome_en(serie, e, en):
-    if serie in ('F1', 'MotoGP'):
+    if serie in ('F1', 'MotoGP', 'MOTO2', 'MOTO3'):
         gp = e.get('gp', '')
         return en.get('GP:' + gp) or f"{en.get(gp, gp)} GP"
     ev = e.get('evento', '')
@@ -91,7 +93,7 @@ def eventos(cal, chave, serie, lang, circ, en):
     for k in sorted(x for x in cal if x.startswith(chave)):
         ano = k.split('_')[1]
         for e in cal[k].get('etapas', []):
-            nome = (f"GP {'das Américas' if e.get('gp') == 'Américas' else e.get('gp')}" if serie in ('F1', 'MotoGP') else e.get('evento', '')) if lang == 'pt' else nome_en(serie, e, en)
+            nome = (f"GP {'das Américas' if e.get('gp') == 'Américas' else e.get('gp')}" if serie in ('F1', 'MotoGP', 'MOTO2', 'MOTO3') else e.get('evento', '')) if lang == 'pt' else nome_en(serie, e, en)
             lugar = circ.get(e.get('circuito'), '')
             uid0 = f"{serie}-{ano}-{e.get('r')}"
             nota = 'Abra o TrackBase para a ficha do circuito.' if lang == 'pt' else 'Open TrackBase for the circuit guide.'

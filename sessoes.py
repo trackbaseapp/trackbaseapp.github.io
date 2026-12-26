@@ -6,7 +6,7 @@ Cada fonte devolve {data_da_corrida 'AAAA-MM-DD': [sessão, ...]} com a sessão 
 
 Fontes (só leitura de páginas/feeds públicos, com intervalo de 6 h):
   F1 = Jolpica (api.jolpi.ca) · F2/F3 = fiaformula2.com / fiaformula3.com · WEC = fiawec.com
-  MotoGP = api.motogp.pulselive.com · NASCAR Cup = cf.nascar.com
+  MotoGP, Moto2 e Moto3 = api.motogp.pulselive.com · NASCAR Cup = cf.nascar.com
 As categorias sem fonte automática ficam com o horário da corrida quando houver (ou nenhum).
 """
 import json, re, time, urllib.request
@@ -164,7 +164,7 @@ def wec(ano):
 
 
 # ------------------------------------------------------------------ MotoGP (API pública do site oficial)
-def motogp(ano):
+def motogp(ano, sigla='MGP'):
     d = json.loads(_get(f'https://api.motogp.pulselive.com/motogp/v1/events?seasonYear={ano}'))
     out = {}
     for ev in d:
@@ -173,7 +173,7 @@ def motogp(ano):
         ss = []
         for b in ev.get('broadcasts') or []:
             cat = (b.get('category') or {}).get('acronym') if isinstance(b.get('category'), dict) else b.get('category')
-            if cat != 'MGP' or b.get('type') != 'SESSION' or not b.get('date_start'):
+            if cat != sigla or b.get('type') != 'SESSION' or not b.get('date_start'):
                 continue
             # pela sigla oficial: FP1/FP2/FP3, PR (treino que vale vaga no Q2), SPQ, Q1/Q2, SPR, WUP, RAC
             sg = (b.get('shortname') or '').upper()
@@ -223,7 +223,8 @@ def nascar(ano):
     return _ordena(out)
 
 
-FONTES = {'f1': f1, 'f2': f2, 'f3': f3, 'wec': wec, 'motogp': motogp, 'nascar': nascar}
+FONTES = {'f1': f1, 'f2': f2, 'f3': f3, 'wec': wec, 'motogp': motogp, 'nascar': nascar,
+          'moto2': lambda ano: motogp(ano, 'MT2'), 'moto3': lambda ano: motogp(ano, 'MT3')}
 
 
 def aplicar(cal, est, log=print, forcar=False):
