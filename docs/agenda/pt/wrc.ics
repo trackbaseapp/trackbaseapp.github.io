@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · WRC
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#C026D3
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:WRC-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260122
+DTEND;VALUE=DATE:20260126
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali de Monte Carlo
+LOCATION:Rali de Monte Carlo\, Gap
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260216
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Suécia
+LOCATION:Rali da Suécia\, Umeå
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260316
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Safari Rally Quênia
+LOCATION:Safari Rally Quênia\, Nairóbi e Naivasha
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260413
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Croácia
+LOCATION:Rali da Croácia\, Rijeka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali das Ilhas Canárias
+LOCATION:Rali das Ilhas Canárias\, Las Palmas\, Gran Canaria
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260511
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali de Portugal
+LOCATION:Rali de Portugal\, Matosinhos
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260601
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali do Japão
+LOCATION:Rali do Japão\, Toyota\, Aichi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260629
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali Acrópole
+LOCATION:Rali Acrópole\, Loutraki
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260720
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Estônia
+LOCATION:Rali da Estônia\, Tartu
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260803
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Finlândia
+LOCATION:Rali da Finlândia\, Jyväskylä
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-11@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260831
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali do Paraguai
+LOCATION:Rali do Paraguai\, Encarnación
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-12@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260914
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali do Chile
+LOCATION:Rali do Chile\, Concepción e Talcahuano
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2026-13@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261005
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Sardenha
+LOCATION:Rali da Sardenha\, Alghero
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali de Monte Carlo
+LOCATION:Rali de Monte Carlo\, Gap
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Suécia
+LOCATION:Rali da Suécia\, Umeå
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Safari Rally Quênia
+LOCATION:Safari Rally Quênia\, Nairóbi e Naivasha
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Croácia
+LOCATION:Rali da Croácia\, Rijeka
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali das Ilhas Canárias
+LOCATION:Rali das Ilhas Canárias\, Las Palmas\, Gran Canaria
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali do Japão
+LOCATION:Rali do Japão\, Toyota\, Aichi
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali Acrópole
+LOCATION:Rali Acrópole\, Loutraki
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270712
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali d'Italia
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-9@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Estônia
+LOCATION:Rali da Estônia\, Tartu
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-10@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270802
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Finlândia
+LOCATION:Rali da Finlândia\, Jyväskylä
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-11@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270830
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali dos Estados Unidos
+LOCATION:Rali dos Estados Unidos\, Knoxville\, Tennessee
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-12@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271004
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Escócia
+LOCATION:Rali da Escócia\, Aberdeen
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-13@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali do Paraguai
+LOCATION:Rali do Paraguai\, Encarnación
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-14@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271108
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali do Chile
+LOCATION:Rali do Chile\, Concepción e Talcahuano
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:WRC-2027-15@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271129
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Rali da Arábia Saudita
+LOCATION:Rali da Arábia Saudita\, Jeddah
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR
