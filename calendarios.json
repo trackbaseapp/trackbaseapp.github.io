@@ -3827,5 +3827,197 @@
     "data": "2027-11-28"
    }
   ]
+ },
+ "wrc_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Rali de Monte Carlo",
+    "circuito": "rali-monte-carlo",
+    "data": "2026-01-25",
+    "vencedor": "Oliver Solberg"
+   },
+   {
+    "r": 2,
+    "evento": "Rali da Suécia",
+    "circuito": "rali-suecia",
+    "data": "2026-02-15",
+    "vencedor": "Elfyn Evans"
+   },
+   {
+    "r": 3,
+    "evento": "Safari Rally Quênia",
+    "circuito": "rali-quenia",
+    "data": "2026-03-15",
+    "vencedor": "Takamoto Katsuta"
+   },
+   {
+    "r": 4,
+    "evento": "Rali da Croácia",
+    "circuito": "rali-croacia",
+    "data": "2026-04-12",
+    "vencedor": "Takamoto Katsuta"
+   },
+   {
+    "r": 5,
+    "evento": "Rali das Ilhas Canárias",
+    "circuito": "rali-canarias",
+    "data": "2026-04-26",
+    "vencedor": "Sébastien Ogier"
+   },
+   {
+    "r": 6,
+    "evento": "Rali de Portugal",
+    "circuito": "rali-portugal",
+    "data": "2026-05-10",
+    "vencedor": "Thierry Neuville"
+   },
+   {
+    "r": 7,
+    "evento": "Rali do Japão",
+    "circuito": "rali-japao",
+    "data": "2026-05-31",
+    "vencedor": "Elfyn Evans"
+   },
+   {
+    "r": 8,
+    "evento": "Rali Acrópole",
+    "circuito": "rali-acropole",
+    "data": "2026-06-28",
+    "vencedor": "Sébastien Ogier"
+   },
+   {
+    "r": 9,
+    "evento": "Rali da Estônia",
+    "circuito": "rali-estonia",
+    "data": "2026-07-19",
+    "vencedor": "Sami Pajari"
+   },
+   {
+    "r": 10,
+    "evento": "Rali da Finlândia",
+    "circuito": "rali-finlandia",
+    "data": "2026-08-02",
+    "vencedor": "Sami Pajari"
+   },
+   {
+    "r": 11,
+    "evento": "Rali do Paraguai",
+    "circuito": "rali-paraguai",
+    "data": "2026-08-30",
+    "vencedor": "Sami Pajari"
+   },
+   {
+    "r": 12,
+    "evento": "Rali do Chile",
+    "circuito": "rali-chile",
+    "data": "2026-09-13",
+    "vencedor": "Oliver Solberg"
+   },
+   {
+    "r": 13,
+    "evento": "Rali da Sardenha",
+    "circuito": "rali-sardenha",
+    "data": "2026-10-04",
+    "vencedor": "Oliver Solberg",
+    "nota": "Final da temporada: o Rali da Arábia Saudita foi cancelado pela guerra no Oriente Médio"
+   }
+  ]
+ },
+ "wrc_2027": {
+  "status": "calendário oficial",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Rali de Monte Carlo",
+    "circuito": "rali-monte-carlo",
+    "data": "2027-01-24"
+   },
+   {
+    "r": 2,
+    "evento": "Rali da Suécia",
+    "circuito": "rali-suecia",
+    "data": "2027-02-21"
+   },
+   {
+    "r": 3,
+    "evento": "Safari Rally Quênia",
+    "circuito": "rali-quenia",
+    "data": "2027-03-21"
+   },
+   {
+    "r": 4,
+    "evento": "Rali da Croácia",
+    "circuito": "rali-croacia",
+    "data": "2027-04-11"
+   },
+   {
+    "r": 5,
+    "evento": "Rali das Ilhas Canárias",
+    "circuito": "rali-canarias",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 6,
+    "evento": "Rali do Japão",
+    "circuito": "rali-japao",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 7,
+    "evento": "Rali Acrópole",
+    "circuito": "rali-acropole",
+    "data": "2027-06-27"
+   },
+   {
+    "r": 8,
+    "evento": "Rali d'Italia",
+    "circuito": "rali-italia",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 9,
+    "evento": "Rali da Estônia",
+    "circuito": "rali-estonia",
+    "data": "2027-07-25"
+   },
+   {
+    "r": 10,
+    "evento": "Rali da Finlândia",
+    "circuito": "rali-finlandia",
+    "data": "2027-08-01"
+   },
+   {
+    "r": 11,
+    "evento": "Rali dos Estados Unidos",
+    "circuito": "rali-eua",
+    "data": "2027-08-29"
+   },
+   {
+    "r": 12,
+    "evento": "Rali da Escócia",
+    "circuito": "rali-escocia",
+    "data": "2027-10-03"
+   },
+   {
+    "r": 13,
+    "evento": "Rali do Paraguai",
+    "circuito": "rali-paraguai",
+    "data": "2027-10-24"
+   },
+   {
+    "r": 14,
+    "evento": "Rali do Chile",
+    "circuito": "rali-chile",
+    "data": "2027-11-07"
+   },
+   {
+    "r": 15,
+    "evento": "Rali da Arábia Saudita",
+    "circuito": "rali-arabia",
+    "data": "2027-11-28"
+   }
+  ]
  }
 }

@@ -424,6 +424,91 @@
 "lon": -122.6958,
 "tz": "America/Los_Angeles"
 },
+"rali-acropole": {
+"lat": 37.975,
+"lon": 22.977,
+"tz": "Europe/Athens"
+},
+"rali-arabia": {
+"lat": 21.543,
+"lon": 39.173,
+"tz": "Asia/Riyadh"
+},
+"rali-canarias": {
+"lat": 28.124,
+"lon": -15.43,
+"tz": "Atlantic/Canary"
+},
+"rali-chile": {
+"lat": -36.827,
+"lon": -73.05,
+"tz": "America/Santiago"
+},
+"rali-croacia": {
+"lat": 45.327,
+"lon": 14.442,
+"tz": "Europe/Zagreb"
+},
+"rali-escocia": {
+"lat": 57.15,
+"lon": -2.094,
+"tz": "Europe/London"
+},
+"rali-estonia": {
+"lat": 58.378,
+"lon": 26.729,
+"tz": "Europe/Tallinn"
+},
+"rali-eua": {
+"lat": 35.961,
+"lon": -83.921,
+"tz": "America/New_York"
+},
+"rali-finlandia": {
+"lat": 62.242,
+"lon": 25.747,
+"tz": "Europe/Helsinki"
+},
+"rali-italia": {
+"lat": 41.903,
+"lon": 12.496,
+"tz": "Europe/Rome"
+},
+"rali-japao": {
+"lat": 35.083,
+"lon": 137.156,
+"tz": "Asia/Tokyo"
+},
+"rali-monte-carlo": {
+"lat": 44.559,
+"lon": 6.079,
+"tz": "Europe/Paris"
+},
+"rali-paraguai": {
+"lat": -27.33,
+"lon": -55.866,
+"tz": "America/Asuncion"
+},
+"rali-portugal": {
+"lat": 41.182,
+"lon": -8.689,
+"tz": "Europe/Lisbon"
+},
+"rali-quenia": {
+"lat": -0.717,
+"lon": 36.433,
+"tz": "Africa/Nairobi"
+},
+"rali-sardenha": {
+"lat": 40.558,
+"lon": 8.319,
+"tz": "Europe/Rome"
+},
+"rali-suecia": {
+"lat": 63.826,
+"lon": 20.263,
+"tz": "Europe/Stockholm"
+},
 "red-bull-ring": {
 "lat": 47.2197,
 "lon": 14.7647,

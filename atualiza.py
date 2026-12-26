@@ -315,6 +315,64 @@ def moto23_temporada(cat, ano):
     return out
 
 
+# ---------------------------------------------------------------- WRC (Wikipédia)
+def wrc_temporada(ano):
+    """Mundial de Rali: vencedores (piloto + navegador), classificação de pilotos, navegadores e fabricantes; inscritos antes da temporada."""
+    pag = f'{ano}_World_Rally_Championship'
+    S = wiki_secao(pag, ['Season summary', 'FIA World Rally Championship for Drivers', 'FIA World Rally Championship for Co-Drivers',
+                         'FIA World Rally Championship for Manufacturers', 'Entrants'])
+    out = {'resultados': {}, 'pilotos': [], 'navegadores': [], 'construtores': [], 'inscritos': {'pilotos': [], 'equipes': []}}
+    for g in tabelas(S.get('Season summary', '')):
+        cab = g[0] if g else []
+        if 'Winning driver' not in cab: continue
+        for l in g[1:]:
+            if len(l) < len(cab) or num(l[0]) is None: continue
+            w = l[cab.index('Winning driver')]
+            if not w or w.lower().startswith(('rally removed', 'cancel')): continue
+            out['resultados'][int(num(l[0]))] = {'vencedor': w, 'navegador': l[cab.index('Winning co-driver')],
+                                                 'equipe': l[cab.index('Winning entrant')]}
+    vit = {}
+    for r in out['resultados'].values(): vit[r['vencedor']] = vit.get(r['vencedor'], 0) + 1
+    vitn = {}
+    for r in out['resultados'].values(): vitn[r['navegador']] = vitn.get(r['navegador'], 0) + 1
+    def pts(h, col, v=None):
+        for g in tabelas(h):
+            cab = next((l for l in g if l and l[0] in ('Pos.', 'Pos') and l[-1] in ('Points', 'Pts')), None)
+            if not cab: continue
+            res, vistos = [], set()
+            for l in g[g.index(cab) + 1:]:
+                if len(l) != len(cab) or num(l[0]) is None or num(l[-1]) is None: continue
+                n = l[cab.index(col)]
+                if n in vistos: continue
+                vistos.add(n); item = {'pos': int(num(l[0])), 'nome': n, 'pontos': num(l[-1])}
+                if v and v.get(n): item['vitorias'] = v[n]
+                res.append(item)
+            return res
+        return []
+    out['pilotos'] = pts(S.get('FIA World Rally Championship for Drivers', ''), 'Driver', vit)
+    out['navegadores'] = pts(S.get('FIA World Rally Championship for Co-Drivers', ''), 'Co-driver', vitn)
+    out['construtores'] = pts(S.get('FIA World Rally Championship for Manufacturers', ''), 'Manufacturer')
+    # equipe e carro de cada piloto (inscritos da 1ª tabela, a das equipes de fábrica)
+    ent = {}
+    for g in tabelas(S.get('Entrants', '')):
+        cab = g[0] if g else []
+        if 'Driver name' not in cab: continue
+        for l in g[1:]:
+            if len(l) < len(cab) or not l[cab.index('Driver name')] or l[0] == 'Sources:': continue
+            d = l[cab.index('Driver name')]
+            if d in ('TBA', 'TBC', 'TBD') or d in ent: continue
+            ent[d] = {'nome': d, 'navegador': l[cab.index('Co-driver name')], 'equipe': l[cab.index('Entrant')], 'carro': l[cab.index('Car')],
+                      'numero': (l[cab.index('No.')] if 'No.' in cab else '').replace('TBA', '')}
+    for p_ in out['pilotos']:
+        e = ent.get(p_['nome'])
+        if e: p_['equipe'] = e['equipe']; p_['carro'] = e['carro']; p_['navegador'] = e['navegador']
+    out['inscritos']['pilotos'] = list(ent.values())
+    vist = set()
+    for e in ent.values():
+        if e['equipe'] not in vist: vist.add(e['equipe']); out['inscritos']['equipes'].append({'nome': e['equipe'], 'carro': e['carro']})
+    return out
+
+
 # ---------------------------------------------------------------- Stock Car Pro Series (Wikipédia)
 def stock_temporada(ano):
     pag = f'{ano}_Stock_Car_Pro_Series'
@@ -680,6 +738,22 @@ def montar(est=None, forcar=False):
             for e in cal[f'{pre}_{ano}']['etapas']:
                 r = mm['resultados'].get(e['r'])
                 if r: e['vencedor'] = r['vencedor']
+        if f'wrc_{ano}' in cal:
+            try:
+                wr = wrc_temporada(ano)
+            except Exception as e:
+                log('WRC', ano, 'falhou:', e); wr = None
+            if wr is not None:
+                for rnd, r in wr['resultados'].items():
+                    dados['resultados'][f'WRC-{ano}-{rnd}'] = r
+                bloco = {'pilotos': wr['pilotos'], 'navegadores': wr['navegadores'], 'construtores': wr['construtores'],
+                         'rodada': len(wr['resultados']),
+                         'total': len([e for e in cal[f'wrc_{ano}']['etapas'] if 'cancelad' not in e.get('nota', '')])}
+                if not wr['pilotos']: bloco['inscritos'] = wr['inscritos']
+                dados['classificacao'][f'WRC-{ano}'] = bloco
+                for e in cal[f'wrc_{ano}']['etapas']:
+                    r = wr['resultados'].get(str(e['r'])) or wr['resultados'].get(e['r'])
+                    if r: e['vencedor'] = r['vencedor']
         if f'stock_{ano}' in cal:
             try:
                 sc = stock_temporada(ano)
@@ -755,6 +829,7 @@ def montar(est=None, forcar=False):
     dados['fontes']['MotoGP'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['MOTO2'] = 'Wikipédia (CC BY-SA 4.0)'
     dados['fontes']['MOTO3'] = 'Wikipédia (CC BY-SA 4.0)'
+    dados['fontes']['WRC'] = 'Wikipédia (CC BY-SA 4.0)'
     # vencedor no próprio calendário (o app já mostra "Vencedor:" a partir dele)
     for chave, serie in (('f1_2026', 'F1'), ('f1_2027', 'F1'), ('wec_2026', 'WEC'), ('wec_2027', 'WEC')):
         ano = chave[-4:]

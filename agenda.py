@@ -27,6 +27,7 @@ SERIES = {
     'f2': ('f2_', 'F2', {'pt': 'TrackBase · Fórmula 2', 'en': 'TrackBase · Formula 2'}, '#0284C7'),
     'f3': ('f3_', 'F3', {'pt': 'TrackBase · Fórmula 3', 'en': 'TrackBase · Formula 3'}, '#D97706'),
     'pcb': ('pcb_', 'PCB', {'pt': 'TrackBase · Porsche Cup Brasil', 'en': 'TrackBase · Porsche Cup Brasil'}, '#C026D3'),
+    'wrc': ('wrc_', 'WRC', {'pt': 'TrackBase · WRC', 'en': 'TrackBase · WRC'}, '#C026D3'),
     'fe': ('fe_', 'FE', {'pt': 'TrackBase · Fórmula E', 'en': 'TrackBase · Formula E'}, '#00C2FF'),
 }
 SESSOES_EN = {'TL1': 'FP1', 'TL2': 'FP2', 'TL3': 'FP3', 'Classificação': 'Qualifying', 'Classificação Sprint': 'Sprint Qualifying',
@@ -74,7 +75,16 @@ def horas_do_evento(nome):
     return 6
 
 
+RALI_EN = {'Rali de Monte Carlo': 'Rallye Monte-Carlo', 'Rali da Suécia': 'Rally Sweden', 'Safari Rally Quênia': 'Safari Rally Kenya', 'Rali da Croácia': 'Croatia Rally',
+           'Rali das Ilhas Canárias': 'Rally Islas Canarias', 'Rali de Portugal': 'Rally de Portugal', 'Rali do Japão': 'Rally Japan', 'Rali Acrópole': 'Acropolis Rally',
+           'Rali da Estônia': 'Rally Estonia', 'Rali da Finlândia': 'Rally Finland', 'Rali do Paraguai': 'Rally del Paraguay', 'Rali do Chile': 'Rally Chile',
+           'Rali da Sardenha': 'Rally Italia Sardegna', "Rali d'Italia": "Rally d'Italia", 'Rali dos Estados Unidos': 'Rally USA', 'Rali da Escócia': 'Rally Scotland',
+           'Rali da Arábia Saudita': 'Rally Saudi Arabia'}
+
+
 def nome_en(serie, e, en):
+    if serie == 'WRC':
+        return RALI_EN.get(e.get('evento', ''), e.get('evento', ''))
     if serie in ('F1', 'MotoGP', 'MOTO2', 'MOTO3'):
         gp = e.get('gp', '')
         return en.get('GP:' + gp) or f"{en.get(gp, gp)} GP"
@@ -117,8 +127,13 @@ def eventos(cal, chave, serie, lang, circ, en):
                 fim = (datetime.fromisoformat(ini.replace('Z', '+00:00')) + timedelta(minutes=duracao_min(e))).isoformat()
                 out.append(dict(uid=uid0, titulo=f"🏁 {nome}", ini=utc(ini), fim=utc(fim), lugar=lugar, nota=nota, alarme=True))
                 continue
-            # sem horário divulgado: evento de dia inteiro (24 h ocupam a véspera e o dia)
             d = date.fromisoformat(e['data'])
+            if serie == 'WRC':
+                # rali: quinta a domingo, dia inteiro (a data guardada é o domingo)
+                out.append(dict(uid=uid0, titulo=f"🏁 {nome}", dia0=(d - timedelta(days=3)).strftime('%Y%m%d'), dia1=(d + timedelta(days=1)).strftime('%Y%m%d'),
+                                lugar=lugar, nota=nota, alarme=False))
+                continue
+            # sem horário divulgado: evento de dia inteiro (24 h ocupam a véspera e o dia)
             d0 = d - timedelta(days=1) if (serie == '24H' or duracao_min(e) >= 24 * 60) else d
             falta = ' (horário a confirmar)' if lang == 'pt' else ' (start time TBC)'
             out.append(dict(uid=uid0, titulo=f"🏁 {nome}{falta}", dia0=d0.strftime('%Y%m%d'), dia1=(d + timedelta(days=1)).strftime('%Y%m%d'),
