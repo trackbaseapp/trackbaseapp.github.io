@@ -748,7 +748,7 @@ def montar(est=None, forcar=False):
                     dados['resultados'][f'WRC-{ano}-{rnd}'] = r
                 bloco = {'pilotos': wr['pilotos'], 'navegadores': wr['navegadores'], 'construtores': wr['construtores'],
                          'rodada': len(wr['resultados']),
-                         'total': len([e for e in cal[f'wrc_{ano}']['etapas'] if 'cancelad' not in e.get('nota', '')])}
+                         'total': len(cal[f'wrc_{ano}']['etapas'])}  # o rali cancelado (Arábia 2026) nem entra no calendário
                 if not wr['pilotos']: bloco['inscritos'] = wr['inscritos']
                 dados['classificacao'][f'WRC-{ano}'] = bloco
                 for e in cal[f'wrc_{ano}']['etapas']:
