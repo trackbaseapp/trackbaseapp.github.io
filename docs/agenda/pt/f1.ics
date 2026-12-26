@@ -77,8 +77,8 @@ BEGIN:VEVENT
 UID:F1-2026-2-classificaosprint@trackbaseapp.com
 DTSTAMP:20261220T000000Z
 DTSTART:20260313T073000Z
-DTEND:20260313T083000Z
-SUMMARY:GP China · Classificação sprint
+DTEND:20260313T081500Z
+SUMMARY:GP China · Classificação Sprint
 LOCATION:Shanghai International Circuit\, Xangai
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
@@ -187,8 +187,8 @@ BEGIN:VEVENT
 UID:F1-2026-4-classificaosprint@trackbaseapp.com
 DTSTAMP:20261220T000000Z
 DTSTART:20260501T203000Z
-DTEND:20260501T213000Z
-SUMMARY:GP Miami · Classificação sprint
+DTEND:20260501T211500Z
+SUMMARY:GP Miami · Classificação Sprint
 LOCATION:Miami International Autodrome\, Miami
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
@@ -242,8 +242,8 @@ BEGIN:VEVENT
 UID:F1-2026-5-classificaosprint@trackbaseapp.com
 DTSTAMP:20261220T000000Z
 DTSTART:20260522T203000Z
-DTEND:20260522T213000Z
-SUMMARY:GP Canadá · Classificação sprint
+DTEND:20260522T211500Z
+SUMMARY:GP Canadá · Classificação Sprint
 LOCATION:Circuit Gilles Villeneuve\, Montreal
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
@@ -462,8 +462,8 @@ BEGIN:VEVENT
 UID:F1-2026-9-classificaosprint@trackbaseapp.com
 DTSTAMP:20261220T000000Z
 DTSTART:20260703T153000Z
-DTEND:20260703T163000Z
-SUMMARY:GP Grã-Bretanha · Classificação sprint
+DTEND:20260703T161500Z
+SUMMARY:GP Grã-Bretanha · Classificação Sprint
 LOCATION:Silverstone Circuit\, Silverstone
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
@@ -627,8 +627,8 @@ BEGIN:VEVENT
 UID:F1-2026-12-classificaosprint@trackbaseapp.com
 DTSTAMP:20261220T000000Z
 DTSTART:20260821T143000Z
-DTEND:20260821T153000Z
-SUMMARY:GP Holanda · Classificação sprint
+DTEND:20260821T151500Z
+SUMMARY:GP Holanda · Classificação Sprint
 LOCATION:Circuit Zandvoort\, Zandvoort
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
@@ -902,8 +902,8 @@ BEGIN:VEVENT
 UID:F1-2026-17-classificaosprint@trackbaseapp.com
 DTSTAMP:20261220T000000Z
 DTSTART:20261009T123000Z
-DTEND:20261009T133000Z
-SUMMARY:GP Singapura · Classificação sprint
+DTEND:20261009T131500Z
+SUMMARY:GP Singapura · Classificação Sprint
 LOCATION:Marina Bay Street Circuit\, Singapura
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
@@ -1109,15 +1109,59 @@ TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:F1-2026-21@trackbaseapp.com
+UID:F1-2026-21-tl1@trackbaseapp.com
 DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-TRANSP:TRANSPARENT
-SUMMARY:🏁 GP Las Vegas (horário a confirmar)
+DTSTART:20261120T003000Z
+DTEND:20261120T013000Z
+SUMMARY:GP Las Vegas · TL1
 LOCATION:Las Vegas Strip Circuit\, Las Vegas
 DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-21-tl2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261120T040000Z
+DTEND:20261120T050000Z
+SUMMARY:GP Las Vegas · TL2
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-21-tl3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261121T003000Z
+DTEND:20261121T013000Z
+SUMMARY:GP Las Vegas · TL3
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-21-classificao@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261121T040000Z
+DTEND:20261121T050000Z
+SUMMARY:GP Las Vegas · Classificação
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:F1-2026-21-corrida@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART:20261122T040000Z
+DTEND:20261122T060000Z
+SUMMARY:🏁 GP Las Vegas
+LOCATION:Las Vegas Strip Circuit\, Las Vegas
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏁 GP Las Vegas
+TRIGGER:-PT1H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:F1-2026-22-tl1@trackbaseapp.com

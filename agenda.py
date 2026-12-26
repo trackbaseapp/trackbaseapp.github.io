@@ -98,8 +98,11 @@ def eventos(cal, chave, serie, lang, circ, en):
             uid0 = f"{serie}-{ano}-{e.get('r')}"
             nota = 'Abra o TrackBase para a ficha do circuito.' if lang == 'pt' else 'Open TrackBase for the circuit guide.'
             if serie == 'F1':
-                sess = [dict(s) for s in e.get('sessoes', []) if s.get('hora')]
-                if e.get('hora'):
+                # sessões vêm com 'tipo' (coletor de horários); 'nome' é o rótulo da agenda
+                NOME = {'quali': 'Classificação', 'sprintquali': 'Classificação Sprint', 'sprint': 'Sprint', 'corrida': 'Corrida'}
+                sess = [dict(s, nome=s.get('nome') or (f"TL{s.get('n', 1)}" if s.get('tipo') == 'tl' else NOME.get(s.get('tipo'), s.get('tipo', '').capitalize())))
+                        for s in e.get('sessoes', []) if s.get('hora')]
+                if e.get('hora') and not any(s['nome'] == 'Corrida' for s in sess):
                     sess.append({'nome': 'Corrida', 'hora': e['hora']})
                 if sess:
                     for s in sess:
