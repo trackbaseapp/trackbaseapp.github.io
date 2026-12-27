@@ -1,0 +1,440 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Broc Feeney",
+   "numero": "88",
+   "equipe": "Triple Eight Race Engineering",
+   "marca": "Ford",
+   "pontos": 5388,
+   "vitorias": 9,
+   "poles": 8
+  },
+  {
+   "pos": 2,
+   "nome": "Matt Payne",
+   "numero": "19",
+   "equipe": "Grove Racing",
+   "marca": "Ford",
+   "pontos": 5345,
+   "vitorias": 6,
+   "poles": 9
+  },
+  {
+   "pos": 3,
+   "nome": "Brodie Kostecki",
+   "numero": "17",
+   "equipe": "Dick Johnson Racing",
+   "marca": "Ford",
+   "pontos": 5285,
+   "vitorias": 10,
+   "poles": 7
+  },
+  {
+   "pos": 4,
+   "nome": "Chaz Mostert",
+   "numero": "1",
+   "equipe": "Walkinshaw TWG Racing",
+   "marca": "Toyota",
+   "pontos": 5128,
+   "vitorias": 3,
+   "poles": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Cameron Waters",
+   "numero": "6",
+   "equipe": "Tickford Racing",
+   "marca": "Ford",
+   "pontos": 2624,
+   "vitorias": 2,
+   "poles": 3
+  },
+  {
+   "pos": 6,
+   "nome": "Kai Allen",
+   "numero": "26",
+   "equipe": "Grove Racing",
+   "marca": "Ford",
+   "pontos": 2508,
+   "vitorias": 2,
+   "poles": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Will Brown",
+   "numero": "888",
+   "equipe": "Triple Eight Race Engineering",
+   "marca": "Ford",
+   "pontos": 2454,
+   "vitorias": 1,
+   "poles": 2
+  },
+  {
+   "pos": 8,
+   "nome": "Anton De Pasquale",
+   "numero": "18",
+   "equipe": "Team 18",
+   "marca": "Chevrolet",
+   "pontos": 2372,
+   "vitorias": 2,
+   "poles": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Ryan Wood",
+   "numero": "2",
+   "equipe": "Walkinshaw TWG Racing",
+   "marca": "Toyota",
+   "pontos": 2087,
+   "vitorias": 1,
+   "poles": 3
+  },
+  {
+   "pos": 10,
+   "nome": "Andre Heimgartner",
+   "numero": "8",
+   "equipe": "Brad Jones Racing",
+   "marca": "Toyota",
+   "pontos": 1964,
+   "vitorias": 1,
+   "poles": 1
+  },
+  {
+   "pos": 11,
+   "nome": "Jack Le Brocq",
+   "numero": "4",
+   "equipe": "Matt Stone Racing",
+   "marca": "Chevrolet",
+   "pontos": 1769,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Jayden Ojeda",
+   "numero": "31",
+   "equipe": "PremiAir Racing",
+   "marca": "Chevrolet",
+   "pontos": 1759,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Thomas Randle",
+   "numero": "55",
+   "equipe": "Tickford Racing",
+   "marca": "Ford",
+   "pontos": 1751,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 14,
+   "nome": "James Golding",
+   "numero": "7",
+   "equipe": "Blanchard Racing Team",
+   "marca": "Ford",
+   "pontos": 1679,
+   "vitorias": 0,
+   "poles": 1
+  },
+  {
+   "pos": 15,
+   "nome": "Cooper Murray",
+   "numero": "36",
+   "equipe": "PremiAir Racing",
+   "marca": "Chevrolet",
+   "pontos": 1455,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 16,
+   "nome": "David Reynolds",
+   "numero": "20",
+   "equipe": "Team 18",
+   "marca": "Chevrolet",
+   "pontos": 1446,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Zach Bates",
+   "numero": "10",
+   "equipe": "Matt Stone Racing",
+   "marca": "Chevrolet",
+   "pontos": 1400,
+   "vitorias": 0,
+   "poles": 1
+  },
+  {
+   "pos": 18,
+   "nome": "Cameron Hill",
+   "numero": "14",
+   "equipe": "Brad Jones Racing",
+   "marca": "Toyota",
+   "pontos": 1349,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Rylan Gray",
+   "numero": "38",
+   "equipe": "Dick Johnson Racing",
+   "marca": "Ford",
+   "pontos": 1168,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Macauley Jones",
+   "numero": "96",
+   "equipe": "Brad Jones Racing",
+   "marca": "Toyota",
+   "pontos": 1021,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Aaron Cameron",
+   "numero": "3",
+   "equipe": "Blanchard Racing Team",
+   "marca": "Ford",
+   "pontos": 1008,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Jobe Stewart",
+   "numero": "9",
+   "equipe": "Erebus Motorsport",
+   "marca": "Chevrolet",
+   "pontos": 904,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Jackson Walls",
+   "numero": "11",
+   "equipe": "SCT Motorsport",
+   "marca": "Ford",
+   "pontos": 877,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Declan Fraser",
+   "numero": "777",
+   "equipe": "PremiAir Racing",
+   "marca": "Chevrolet",
+   "pontos": 788,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Jarrod Hughes",
+   "numero": "99",
+   "equipe": "Erebus Motorsport",
+   "marca": "Chevrolet",
+   "pontos": 466,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Todd Hazelwood",
+   "numero": "17",
+   "equipe": "Dick Johnson Racing",
+   "marca": "Ford",
+   "pontos": 441,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Aaron Seton",
+   "numero": "10",
+   "equipe": "Matt Stone Racing",
+   "marca": "Chevrolet",
+   "pontos": 438,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Reuben Goodall",
+   "numero": "55",
+   "equipe": "Tickford Racing",
+   "marca": "Ford",
+   "pontos": 328,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Bayley Hall",
+   "numero": "15",
+   "equipe": "WFL Racing",
+   "marca": "Chevrolet",
+   "pontos": 309,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 30,
+   "nome": "Craig Lowndes",
+   "numero": "15",
+   "equipe": "WFL Racing",
+   "marca": "Chevrolet",
+   "pontos": 262,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Mark Winterbottom",
+   "numero": "6",
+   "equipe": "Tickford Racing",
+   "marca": "Ford",
+   "pontos": 224,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Ben Gomersall",
+   "numero": "5",
+   "equipe": "Tickford Autosport",
+   "marca": "Ford",
+   "pontos": 105,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 33,
+   "nome": "James Moffat",
+   "numero": "34",
+   "equipe": "Garry Rogers Motorsport",
+   "marca": "Chevrolet",
+   "pontos": 67,
+   "vitorias": 0,
+   "poles": 0
+  }
+ ],
+ "equipes": [
+  {
+   "pos": 1,
+   "nome": "Grove Racing",
+   "marca": "Ford",
+   "pontos": 5632
+  },
+  {
+   "pos": 2,
+   "nome": "Triple Eight Race Engineering",
+   "marca": "Ford",
+   "pontos": 5380
+  },
+  {
+   "pos": 3,
+   "nome": "Tickford Racing",
+   "marca": "Ford",
+   "pontos": 4396
+  },
+  {
+   "pos": 4,
+   "nome": "Walkinshaw TWG Racing",
+   "marca": "Toyota",
+   "pontos": 4271
+  },
+  {
+   "pos": 5,
+   "nome": "Dick Johnson Racing",
+   "marca": "Ford",
+   "pontos": 4097
+  },
+  {
+   "pos": 6,
+   "nome": "Team 18",
+   "marca": "Chevrolet",
+   "pontos": 3818
+  },
+  {
+   "pos": 7,
+   "nome": "Brad Jones Racing",
+   "marca": "Toyota",
+   "pontos": 3313
+  },
+  {
+   "pos": 8,
+   "nome": "Matt Stone Racing",
+   "marca": "Chevrolet",
+   "pontos": 3079
+  },
+  {
+   "pos": 9,
+   "nome": "PremiAir Racing",
+   "marca": "Chevrolet",
+   "pontos": 2970
+  },
+  {
+   "pos": 10,
+   "nome": "Blanchard Racing Team",
+   "marca": "Ford",
+   "pontos": 2627
+  },
+  {
+   "pos": 11,
+   "nome": "Erebus Motorsport",
+   "marca": "Chevrolet",
+   "pontos": 2125
+  },
+  {
+   "pos": 12,
+   "nome": "Brad Jones Racing (nº 96)",
+   "marca": "Toyota",
+   "pontos": 1021
+  },
+  {
+   "pos": 13,
+   "nome": "SCT Motorsport",
+   "marca": "Ford",
+   "pontos": 877
+  },
+  {
+   "pos": 14,
+   "nome": "WFL Racing",
+   "marca": "Chevrolet",
+   "pontos": 309
+  },
+  {
+   "pos": 15,
+   "nome": "Tickford Autosport",
+   "marca": "Ford",
+   "pontos": 149
+  },
+  {
+   "pos": 16,
+   "nome": "Matt Stone Racing (nº 30)",
+   "marca": "Chevrolet",
+   "pontos": 98
+  },
+  {
+   "pos": 17,
+   "nome": "Garry Rogers Motorsport",
+   "marca": "Chevrolet",
+   "pontos": 67
+  }
+ ],
+ "rodada": 14,
+ "total": 14
+}

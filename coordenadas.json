@@ -59,6 +59,11 @@
 "lon": 2.2611,
 "tz": "Europe/Madrid"
 },
+"bathurst": {
+"lat": -33.4475,
+"lon": 149.5564,
+"tz": "Australia/Sydney"
+},
 "bowman-gray": {
 "lat": 36.0828,
 "lon": -80.2222,
@@ -183,6 +188,11 @@
 "lat": 19.4061,
 "lon": -99.0925,
 "tz": "America/Mexico_City"
+},
+"hidden-valley": {
+"lat": -12.4492,
+"lon": 130.9069,
+"tz": "Australia/Darwin"
 },
 "hockenheim": {
 "lat": 49.3278,
@@ -454,6 +464,11 @@
 "lon": -122.6958,
 "tz": "America/Los_Angeles"
 },
+"queensland-raceway": {
+"lat": -27.6903,
+"lon": 152.6525,
+"tz": "Australia/Brisbane"
+},
 "rali-acropole": {
 "lat": 37.975,
 "lon": 22.977,
@@ -559,10 +574,20 @@
 "lon": -83.8178,
 "tz": "America/New_York"
 },
+"ruapuna": {
+"lat": -43.5306,
+"lon": 172.4797,
+"tz": "Pacific/Auckland"
+},
 "sachsenring": {
 "lat": 50.7917,
 "lon": 12.6889,
 "tz": "Europe/Berlin"
+},
+"sandown": {
+"lat": -37.9508,
+"lon": 145.1672,
+"tz": "Australia/Melbourne"
 },
 "santa-cruz-do-sul": {
 "lat": -29.8,
@@ -619,15 +644,35 @@
 "lon": 140.7782,
 "tz": "Asia/Tokyo"
 },
+"surfers-paradise": {
+"lat": -27.9897,
+"lon": 153.4278,
+"tz": "Australia/Brisbane"
+},
 "suzuka": {
 "lat": 34.8417,
 "lon": 136.5389,
 "tz": "Asia/Tokyo"
 },
+"sydney-motorsport-park": {
+"lat": -33.8042,
+"lon": 150.8706,
+"tz": "Australia/Sydney"
+},
+"symmons-plains": {
+"lat": -41.6594,
+"lon": 147.2528,
+"tz": "Australia/Hobart"
+},
 "talladega": {
 "lat": 33.5661,
 "lon": -86.07,
 "tz": "America/Chicago"
+},
+"taupo": {
+"lat": -38.6656,
+"lon": 176.1442,
+"tz": "Pacific/Auckland"
 },
 "tempelhof": {
 "lat": 52.4736,
@@ -639,10 +684,20 @@
 "lon": -97.2847,
 "tz": "America/Chicago"
 },
+"the-bend": {
+"lat": -35.3083,
+"lon": 139.5167,
+"tz": "Australia/Adelaide"
+},
 "tokyo-street": {
 "lat": 35.619,
 "lon": 139.779,
 "tz": "Asia/Tokyo"
+},
+"townsville": {
+"lat": -19.2719,
+"lon": 146.8092,
+"tz": "Australia/Brisbane"
 },
 "valencia": {
 "lat": 39.4889,
@@ -663,6 +718,11 @@
 "lat": 36.5617,
 "lon": -79.2047,
 "tz": "America/New_York"
+},
+"wanneroo": {
+"lat": -31.6653,
+"lon": 115.7913,
+"tz": "Australia/Perth"
 },
 "washington": {
 "lat": 38.9047,

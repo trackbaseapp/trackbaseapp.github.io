@@ -4360,5 +4360,198 @@
     "nota": "Final da temporada"
    }
   ]
+ },
+ "supercars_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Sydney 500",
+    "circuito": "sydney-motorsport-park",
+    "data": "2026-02-22",
+    "vencedor": "Broc Feeney (1, 3) · Anton De Pasquale (2)"
+   },
+   {
+    "r": 2,
+    "evento": "Melbourne SuperSprint",
+    "circuito": "albert-park",
+    "data": "2026-03-08",
+    "vencedor": "Brodie Kostecki (4, 5, 7) · Broc Feeney (6)"
+   },
+   {
+    "r": 3,
+    "evento": "Taupō Super 440",
+    "circuito": "taupo",
+    "data": "2026-04-12",
+    "vencedor": "Brodie Kostecki (8) · Ryan Wood (9)",
+    "nota": "A terceira corrida foi cancelada por causa de um ciclone e disputada em Christchurch"
+   },
+   {
+    "r": 4,
+    "evento": "Christchurch Super 440",
+    "circuito": "ruapuna",
+    "data": "2026-04-19",
+    "vencedor": "Kai Allen (10) · Brodie Kostecki (11) · Matt Payne (12, 13)"
+   },
+   {
+    "r": 5,
+    "evento": "Tasmania Super 440",
+    "circuito": "symmons-plains",
+    "data": "2026-05-24",
+    "vencedor": "Chaz Mostert (14) · Andre Heimgartner (15) · Broc Feeney (16)"
+   },
+   {
+    "r": 6,
+    "evento": "Darwin Triple Crown",
+    "circuito": "hidden-valley",
+    "data": "2026-06-21",
+    "vencedor": "Cameron Waters (17) · Kai Allen (18) · Anton De Pasquale (19)"
+   },
+   {
+    "r": 7,
+    "evento": "Townsville 500",
+    "circuito": "townsville",
+    "data": "2026-07-12",
+    "vencedor": "Cameron Waters (20) · Matt Payne (21) · Brodie Kostecki (22)"
+   },
+   {
+    "r": 8,
+    "evento": "Perth Super 440",
+    "circuito": "wanneroo",
+    "data": "2026-08-02",
+    "vencedor": "Matt Payne (23, 25) · Broc Feeney (24)"
+   },
+   {
+    "r": 9,
+    "evento": "Ipswich Super 440",
+    "circuito": "queensland-raceway",
+    "data": "2026-08-23",
+    "vencedor": "Brodie Kostecki (26) · Will Brown (27) · Broc Feeney (28)"
+   },
+   {
+    "r": 10,
+    "evento": "The Bend 500",
+    "circuito": "the-bend",
+    "data": "2026-09-13",
+    "vencedor": "Chaz Mostert / Fabian Coulthard"
+   },
+   {
+    "r": 11,
+    "evento": "Bathurst 1000",
+    "circuito": "bathurst",
+    "data": "2026-10-11",
+    "vencedor": "Brodie Kostecki / Todd Hazelwood"
+   },
+   {
+    "r": 12,
+    "evento": "Gold Coast 500",
+    "circuito": "surfers-paradise",
+    "data": "2026-10-25",
+    "vencedor": "Chaz Mostert (31) · Broc Feeney (32)"
+   },
+   {
+    "r": 13,
+    "evento": "Sandown 500",
+    "circuito": "sandown",
+    "data": "2026-11-08",
+    "vencedor": "Brodie Kostecki (33) · Matt Payne (34)"
+   },
+   {
+    "r": 14,
+    "evento": "Adelaide Grand Final",
+    "circuito": "adelaide",
+    "data": "2026-11-29",
+    "vencedor": "Brodie Kostecki (35) · Broc Feeney (36, 37)"
+   }
+  ]
+ },
+ "supercars_2027": {
+  "status": "calendário oficial",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Sydney Super 440",
+    "circuito": "sydney-motorsport-park",
+    "data": "2027-02-28"
+   },
+   {
+    "r": 2,
+    "evento": "Tasmania Super 440",
+    "circuito": "symmons-plains",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 3,
+    "evento": "Melbourne SuperSprint",
+    "circuito": "albert-park",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 4,
+    "evento": "Christchurch Super 440",
+    "circuito": "ruapuna",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 5,
+    "evento": "Taupō Super 440",
+    "circuito": "taupo",
+    "data": "2027-05-16"
+   },
+   {
+    "r": 6,
+    "evento": "Darwin Triple Crown",
+    "circuito": "hidden-valley",
+    "data": "2027-06-20"
+   },
+   {
+    "r": 7,
+    "evento": "Townsville 500",
+    "circuito": "townsville",
+    "data": "2027-07-11"
+   },
+   {
+    "r": 8,
+    "evento": "Perth Super 440",
+    "circuito": "wanneroo",
+    "data": "2027-08-08"
+   },
+   {
+    "r": 9,
+    "evento": "Sandown 500",
+    "circuito": "sandown",
+    "data": "2027-08-29"
+   },
+   {
+    "r": 10,
+    "evento": "The Bend 500",
+    "circuito": "the-bend",
+    "data": "2027-09-19"
+   },
+   {
+    "r": 11,
+    "evento": "Bathurst 1000",
+    "circuito": "bathurst",
+    "data": "2027-10-10"
+   },
+   {
+    "r": 12,
+    "evento": "Gold Coast 500",
+    "circuito": "surfers-paradise",
+    "data": "2027-10-24"
+   },
+   {
+    "r": 13,
+    "evento": "Phillip Island 500",
+    "circuito": "phillip-island",
+    "data": "2027-11-07"
+   },
+   {
+    "r": 14,
+    "evento": "Adelaide Grand Final",
+    "circuito": "adelaide",
+    "data": "2027-11-28"
+   }
+  ]
  }
 }
