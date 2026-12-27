@@ -58,7 +58,7 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 TRANSP:TRANSPARENT
-SUMMARY:🏁 300 km do Algarve (start time TBC)
+SUMMARY:🏁 Algarve 300 km (start time TBC)
 LOCATION:Autódromo Internacional do Algarve\, Portimão
 DESCRIPTION:Open TrackBase for the circuit guide.
 URL:https://trackbaseapp.com
@@ -80,7 +80,7 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 TRANSP:TRANSPARENT
-SUMMARY:🏁 300 km de Brasília (start time TBC)
+SUMMARY:🏁 Brasília 300 km (start time TBC)
 LOCATION:Autódromo Internacional Nelson Piquet\, Brasília (DF)
 DESCRIPTION:Open TrackBase for the circuit guide.
 URL:https://trackbaseapp.com
@@ -113,7 +113,7 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 TRANSP:TRANSPARENT
-SUMMARY:🏁 500 km de Interlagos (start time TBC)
+SUMMARY:🏁 Interlagos 500 km (start time TBC)
 LOCATION:Autódromo José Carlos Pace\, São Paulo
 DESCRIPTION:Open TrackBase for the circuit guide.
 URL:https://trackbaseapp.com
