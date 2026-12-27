@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · DTM
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#FACC15
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:DTM-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Red Bull Ring (horário a confirmar)
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Zandvoort (horário a confirmar)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Lausitzring (horário a confirmar)
+LOCATION:Lausitzring\, Klettwitz
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Norisring (horário a confirmar)
+LOCATION:Norisring\, Nuremberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Oschersleben (horário a confirmar)
+LOCATION:Motorsport Arena Oschersleben\, Oschersleben
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Nürburgring (horário a confirmar)
+LOCATION:Nürburgring (circuito GP)\, Nürburg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Sachsenring (horário a confirmar)
+LOCATION:Sachsenring\, Hohenstein-Ernstthal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Hockenheim (horário a confirmar)
+LOCATION:Hockenheimring\, Hockenheim
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Red Bull Ring (horário a confirmar)
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Oschersleben (horário a confirmar)
+LOCATION:Motorsport Arena Oschersleben\, Oschersleben
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Lausitzring (horário a confirmar)
+LOCATION:Lausitzring\, Klettwitz
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Norisring (horário a confirmar)
+LOCATION:Norisring\, Nuremberg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Zandvoort (horário a confirmar)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Nürburgring (horário a confirmar)
+LOCATION:Nürburgring (circuito GP)\, Nürburg
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Sachsenring (horário a confirmar)
+LOCATION:Sachsenring\, Hohenstein-Ernstthal
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Hockenheim (horário a confirmar)
+LOCATION:Hockenheimring\, Hockenheim
+DESCRIPTION:Abra o TrackBase para a ficha do circuito.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR

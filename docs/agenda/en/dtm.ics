@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TrackBase//Agenda//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TrackBase · DTM
+X-WR-TIMEZONE:UTC
+X-APPLE-CALENDAR-COLOR:#FACC15
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:DTM-2026-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Red Bull Ring (start time TBC)
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Zandvoort (start time TBC)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Lausitzring (start time TBC)
+LOCATION:Lausitzring\, Klettwitz
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Norisring (start time TBC)
+LOCATION:Norisring\, Nuremberg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Oschersleben (start time TBC)
+LOCATION:Motorsport Arena Oschersleben\, Oschersleben
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Nürburgring (start time TBC)
+LOCATION:Nürburgring (circuito GP)\, Nürburg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Sachsenring (start time TBC)
+LOCATION:Sachsenring\, Hohenstein-Ernstthal
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2026-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Hockenheim (start time TBC)
+LOCATION:Hockenheimring\, Hockenheim
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-1@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Red Bull Ring (start time TBC)
+LOCATION:Red Bull Ring\, Spielberg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-2@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Oschersleben (start time TBC)
+LOCATION:Motorsport Arena Oschersleben\, Oschersleben
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-3@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Lausitzring (start time TBC)
+LOCATION:Lausitzring\, Klettwitz
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-4@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Norisring (start time TBC)
+LOCATION:Norisring\, Nuremberg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-5@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Zandvoort (start time TBC)
+LOCATION:Circuit Zandvoort\, Zandvoort
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-6@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Nürburgring (start time TBC)
+LOCATION:Nürburgring (circuito GP)\, Nürburg
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-7@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa do Sachsenring (start time TBC)
+LOCATION:Sachsenring\, Hohenstein-Ernstthal
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DTM-2027-8@trackbaseapp.com
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+TRANSP:TRANSPARENT
+SUMMARY:🏁 Etapa de Hockenheim (start time TBC)
+LOCATION:Hockenheimring\, Hockenheim
+DESCRIPTION:Open TrackBase for the circuit guide.
+URL:https://trackbaseapp.com
+END:VEVENT
+END:VCALENDAR
