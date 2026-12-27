@@ -29,6 +29,11 @@
 "lon": -84.3179,
 "tz": "America/New_York"
 },
+"autopolis": {
+"lat": 33.037,
+"lon": 130.973,
+"tz": "Asia/Tokyo"
+},
 "bahrain": {
 "lat": 26.0325,
 "lon": 50.5106,
@@ -404,6 +409,11 @@
 "lon": 6.9475,
 "tz": "Europe/Berlin"
 },
+"okayama": {
+"lat": 34.915,
+"lon": 134.2211,
+"tz": "Asia/Tokyo"
+},
 "oschersleben": {
 "lat": 52.027,
 "lon": 11.28,
@@ -603,6 +613,11 @@
 "lat": 27.7664,
 "lon": -82.6292,
 "tz": "America/New_York"
+},
+"sugo": {
+"lat": 38.1385,
+"lon": 140.7782,
+"tz": "Asia/Tokyo"
 },
 "suzuka": {
 "lat": 34.8417,

@@ -1,0 +1,1108 @@
+{
+ "rodada": 8,
+ "total": 8,
+ "gt500_pilotos": [
+  {
+   "pos": 1,
+   "nome": "Naoki Yamamoto",
+   "equipe": "Stanley Team Kunimitsu",
+   "carro": "100",
+   "pontos": 85,
+   "vitorias": 3
+  },
+  {
+   "pos": 1,
+   "nome": "Tadasuke Makino",
+   "equipe": "Stanley Team Kunimitsu",
+   "carro": "100",
+   "pontos": 85,
+   "vitorias": 3
+  },
+  {
+   "pos": 2,
+   "nome": "Koudai Tsukakoshi",
+   "equipe": "Astemo Real Racing",
+   "carro": "17",
+   "pontos": 65,
+   "vitorias": 1
+  },
+  {
+   "pos": 2,
+   "nome": "Yuto Nomura",
+   "equipe": "Astemo Real Racing",
+   "carro": "17",
+   "pontos": 65,
+   "vitorias": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Sho Tsuboi",
+   "equipe": "TGR Team au TOM'S",
+   "carro": "36",
+   "pontos": 62,
+   "vitorias": 2
+  },
+  {
+   "pos": 3,
+   "nome": "Kenta Yamashita",
+   "equipe": "TGR Team au TOM'S",
+   "carro": "36",
+   "pontos": 62,
+   "vitorias": 2
+  },
+  {
+   "pos": 4,
+   "nome": "Kazuki Hiramine",
+   "equipe": "Team Impul",
+   "carro": "12",
+   "pontos": 57,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Bertrand Baguette",
+   "equipe": "Team Impul",
+   "carro": "12",
+   "pontos": 57,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Toshiki Oyu",
+   "equipe": "TGR Team KeePer Cerumo",
+   "carro": "38",
+   "pontos": 51,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Rikuto Kobayashi",
+   "equipe": "TGR Team KeePer Cerumo",
+   "carro": "38",
+   "pontos": 51,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Kakunoshin Ohta",
+   "equipe": "Team HRC ARTA Mugen",
+   "carro": "8",
+   "pontos": 49,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Hiroki Otsu",
+   "equipe": "Team HRC ARTA Mugen",
+   "carro": "8",
+   "pontos": 49,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Yuhi Sekiguchi",
+   "equipe": "TGR Team SARD",
+   "carro": "39",
+   "pontos": 44,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Sacha Fenestraz",
+   "equipe": "TGR Team SARD",
+   "carro": "39",
+   "pontos": 44,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Tomoki Nojiri",
+   "equipe": "ARTA Mugen",
+   "carro": "16",
+   "pontos": 43,
+   "vitorias": 1
+  },
+  {
+   "pos": 8,
+   "nome": "Ren Sato",
+   "equipe": "ARTA Mugen",
+   "carro": "16",
+   "pontos": 43,
+   "vitorias": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Mitsunori Takaboshi",
+   "equipe": "NISMO",
+   "carro": "23",
+   "pontos": 40,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Nirei Fukuzumi",
+   "equipe": "TGR Team ENEOS ROOKIE",
+   "carro": "14",
+   "pontos": 37,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Kazuya Oshima",
+   "equipe": "TGR Team ENEOS ROOKIE",
+   "carro": "14",
+   "pontos": 37,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Katsumasa Chiyo",
+   "equipe": "NISMO",
+   "carro": "23",
+   "pontos": 37,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Ukyo Sasahara",
+   "equipe": "TGR Team Deloitte TOM'S",
+   "carro": "37",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Giuliano Alesi",
+   "equipe": "TGR Team Deloitte TOM'S",
+   "carro": "37",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Teppei Natori",
+   "equipe": "Kondo Racing",
+   "carro": "24",
+   "pontos": 20,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Atsushi Miyake",
+   "equipe": "Kondo Racing",
+   "carro": "24",
+   "pontos": 20,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Riki Okusa",
+   "equipe": "Modulo Nakajima Racing",
+   "carro": "64",
+   "pontos": 18,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Igor Omura Fraga",
+   "equipe": "Modulo Nakajima Racing",
+   "carro": "64",
+   "pontos": 18,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Yuji Kunimoto",
+   "equipe": "TGR Team WedsSport Bandoh",
+   "carro": "19",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Sena Sakaguchi",
+   "equipe": "TGR Team WedsSport Bandoh",
+   "carro": "19",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Daiki Sasaki",
+   "equipe": "NISMO",
+   "carro": "23",
+   "pontos": 3,
+   "vitorias": 0
+  }
+ ],
+ "gt500_equipes": [
+  {
+   "pos": 1,
+   "nome": "Stanley Team Kunimitsu",
+   "equipe": "Honda HRC Prelude-GT",
+   "carro": "100",
+   "pontos": 108,
+   "vitorias": 3
+  },
+  {
+   "pos": 2,
+   "nome": "TGR Team au TOM'S",
+   "equipe": "Toyota GR Supra GT500",
+   "carro": "36",
+   "pontos": 84,
+   "vitorias": 2
+  },
+  {
+   "pos": 3,
+   "nome": "Astemo Real Racing",
+   "equipe": "Honda HRC Prelude-GT",
+   "carro": "17",
+   "pontos": 84,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Team Impul",
+   "equipe": "Nissan Z NISMO GT500",
+   "carro": "12",
+   "pontos": 78,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "TGR Team KeePer Cerumo",
+   "equipe": "Toyota GR Supra GT500",
+   "carro": "38",
+   "pontos": 72,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Team HRC ARTA Mugen",
+   "equipe": "Honda HRC Prelude-GT",
+   "carro": "8",
+   "pontos": 70,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "ARTA Mugen",
+   "equipe": "Honda HRC Prelude-GT",
+   "carro": "16",
+   "pontos": 64,
+   "vitorias": 1
+  },
+  {
+   "pos": 8,
+   "nome": "TGR Team SARD",
+   "equipe": "Toyota GR Supra GT500",
+   "carro": "39",
+   "pontos": 62,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "NISMO",
+   "equipe": "Nissan Z NISMO GT500",
+   "carro": "23",
+   "pontos": 61,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "TGR Team ENEOS ROOKIE",
+   "equipe": "Toyota GR Supra GT500",
+   "carro": "14",
+   "pontos": 57,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "TGR Team Deloitte TOM'S",
+   "equipe": "Toyota GR Supra GT500",
+   "carro": "37",
+   "pontos": 44,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Kondo Racing",
+   "equipe": "Nissan Z NISMO GT500",
+   "carro": "24",
+   "pontos": 44,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Modulo Nakajima Racing",
+   "equipe": "Honda HRC Prelude-GT",
+   "carro": "64",
+   "pontos": 32,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "TGR Team WedsSport Bandoh",
+   "equipe": "Toyota GR Supra GT500",
+   "carro": "19",
+   "pontos": 29,
+   "vitorias": 0
+  }
+ ],
+ "gt300_pilotos": [
+  {
+   "pos": 1,
+   "nome": "João Paulo de Oliveira",
+   "equipe": "Kondo Racing",
+   "carro": "56",
+   "pontos": 88,
+   "vitorias": 1
+  },
+  {
+   "pos": 1,
+   "nome": "Iori Kimura",
+   "equipe": "Kondo Racing",
+   "carro": "56",
+   "pontos": 88,
+   "vitorias": 1
+  },
+  {
+   "pos": 2,
+   "nome": "Sven Müller",
+   "equipe": "Seven x Seven Racing",
+   "carro": "666",
+   "pontos": 82,
+   "vitorias": 0
+  },
+  {
+   "pos": 3,
+   "nome": "Morio Nitta",
+   "equipe": "K-tunes Racing",
+   "carro": "96",
+   "pontos": 73,
+   "vitorias": 2
+  },
+  {
+   "pos": 3,
+   "nome": "Shinichi Takagi",
+   "equipe": "K-tunes Racing",
+   "carro": "96",
+   "pontos": 73,
+   "vitorias": 2
+  },
+  {
+   "pos": 4,
+   "nome": "Takashi Kogure",
+   "equipe": "JLOC",
+   "carro": "88",
+   "pontos": 70,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Daniil Kvyat",
+   "equipe": "JLOC",
+   "carro": "88",
+   "pontos": 70,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Naoya Gamou",
+   "equipe": "K2 R&D LEON Racing",
+   "carro": "65",
+   "pontos": 65,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Togo Suganami",
+   "equipe": "K2 R&D LEON Racing",
+   "carro": "65",
+   "pontos": 65,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Yuui Tsutsumi",
+   "equipe": "Hyper Water Racing Inging",
+   "carro": "2",
+   "pontos": 65,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Kazuhisa Urabe",
+   "equipe": "Hyper Water Racing Inging",
+   "carro": "2",
+   "pontos": 65,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Kiyoshi Umegaki",
+   "equipe": "CarGuy MKS Racing",
+   "carro": "7",
+   "pontos": 63,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Charlie Fagg",
+   "equipe": "D'station Racing",
+   "carro": "777",
+   "pontos": 59,
+   "vitorias": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Zak O'Sullivan",
+   "equipe": "CarGuy MKS Racing",
+   "carro": "7",
+   "pontos": 56,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Taichi Watarai",
+   "equipe": "Seven x Seven Racing",
+   "carro": "666",
+   "pontos": 55,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Takuro Shinohara",
+   "equipe": "Ponos Racing",
+   "carro": "45",
+   "pontos": 49,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Shintaro Kawabata",
+   "equipe": "Ponos Racing",
+   "carro": "45",
+   "pontos": 49,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Tomonobu Fujii",
+   "equipe": "D'station Racing",
+   "carro": "777",
+   "pontos": 48,
+   "vitorias": 1
+  },
+  {
+   "pos": 13,
+   "nome": "Takashi Kobayashi",
+   "equipe": "Team UpGarage",
+   "carro": "18",
+   "pontos": 47,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Kotaro Shimbara",
+   "equipe": "Team UpGarage",
+   "carro": "18",
+   "pontos": 47,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Ryuichiro Tomita",
+   "equipe": "GAINER",
+   "carro": "11",
+   "pontos": 46,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Kazuki Oki",
+   "equipe": "GAINER",
+   "carro": "11",
+   "pontos": 46,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Hiroaki Ishiura",
+   "equipe": "Team ENEOS Rookie",
+   "carro": "32",
+   "pontos": 42,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Hiroki Yoshimoto",
+   "equipe": "LM corsa",
+   "carro": "60",
+   "pontos": 41,
+   "vitorias": 1
+  },
+  {
+   "pos": 16,
+   "nome": "Shunsuke Kohno",
+   "equipe": "LM corsa",
+   "carro": "60",
+   "pontos": 41,
+   "vitorias": 1
+  },
+  {
+   "pos": 17,
+   "nome": "Kazuto Kotaka",
+   "equipe": "apr",
+   "carro": "31",
+   "pontos": 41,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Miki Koyama",
+   "equipe": "apr",
+   "carro": "31",
+   "pontos": 41,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Hiroki Yoshida",
+   "equipe": "Saitama Green Brave",
+   "carro": "52",
+   "pontos": 40,
+   "vitorias": 1
+  },
+  {
+   "pos": 18,
+   "nome": "Seita Nonaka",
+   "equipe": "Saitama Green Brave",
+   "carro": "52",
+   "pontos": 40,
+   "vitorias": 1
+  },
+  {
+   "pos": 19,
+   "nome": "Nobuteru Taniguchi",
+   "equipe": "Goodsmile Racing & TeamUKYO",
+   "carro": "4",
+   "pontos": 38,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Tatsuya Kataoka",
+   "equipe": "Goodsmile Racing & TeamUKYO",
+   "carro": "4",
+   "pontos": 38,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Yusuke Tomibayashi",
+   "equipe": "Pacific Racing Team",
+   "carro": "9",
+   "pontos": 35,
+   "vitorias": 1
+  },
+  {
+   "pos": 21,
+   "nome": "Tokiya Suzuki",
+   "equipe": "Team ENEOS Rookie",
+   "carro": "32",
+   "pontos": 32,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Yoshiaki Katayama",
+   "equipe": "Velorex",
+   "carro": "6",
+   "pontos": 32,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Niklas Krütten",
+   "equipe": "Velorex",
+   "carro": "6",
+   "pontos": 32,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "Yuta Fujiwara",
+   "equipe": "Pacific Racing Team",
+   "carro": "9",
+   "pontos": 30,
+   "vitorias": 1
+  },
+  {
+   "pos": 24,
+   "nome": "Rin Arakawa",
+   "equipe": "Tomei Sports",
+   "carro": "360",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "Yu Kanamaru",
+   "equipe": "Tomei Sports",
+   "carro": "360",
+   "pontos": 29,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Kiyoto Fujinami",
+   "equipe": "Seven x Seven Racing",
+   "carro": "666",
+   "pontos": 27,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Yuya Motojima",
+   "equipe": "JLOC",
+   "carro": "87",
+   "pontos": 25,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Kosuke Matsuura",
+   "equipe": "JLOC",
+   "carro": "87",
+   "pontos": 25,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Takuto Iguchi",
+   "equipe": "R&D Sport",
+   "carro": "61",
+   "pontos": 24,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Hideki Yamauchi",
+   "equipe": "R&D Sport",
+   "carro": "61",
+   "pontos": 24,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Yusuke Shiotsu",
+   "equipe": "Team Mach",
+   "carro": "5",
+   "pontos": 22,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "Souta Arao",
+   "equipe": "Team Mach",
+   "carro": "5",
+   "pontos": 22,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Yuya Hiraki",
+   "equipe": "HELM Motorsports",
+   "carro": "62",
+   "pontos": 19,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "Reiji Hiraki",
+   "equipe": "HELM Motorsports",
+   "carro": "62",
+   "pontos": 19,
+   "vitorias": 0
+  },
+  {
+   "pos": 30,
+   "nome": "Reimei Ito",
+   "equipe": "CarGuy MKS Racing",
+   "carro": "7",
+   "pontos": 17,
+   "vitorias": 0
+  },
+  {
+   "pos": 31,
+   "nome": "Charlie Wurz",
+   "equipe": "apr",
+   "carro": "31",
+   "pontos": 16,
+   "vitorias": 0
+  },
+  {
+   "pos": 32,
+   "nome": "Tsubasa Kondo",
+   "equipe": "D'station Racing",
+   "carro": "777",
+   "pontos": 11,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Katsuyuki Hiranaka",
+   "equipe": "SHADE Racing",
+   "carro": "20",
+   "pontos": 11,
+   "vitorias": 0
+  },
+  {
+   "pos": 33,
+   "nome": "Eijiro Shimizu",
+   "equipe": "SHADE Racing",
+   "carro": "20",
+   "pontos": 11,
+   "vitorias": 0
+  },
+  {
+   "pos": 34,
+   "nome": "Hironobu Yasuda",
+   "equipe": "Anest Iwata Racing",
+   "carro": "26",
+   "pontos": 11,
+   "vitorias": 0
+  },
+  {
+   "pos": 35,
+   "nome": "Ritomo Miyata",
+   "equipe": "CarGuy MKS Racing",
+   "carro": "7",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 36,
+   "nome": "Kamui Kobayashi",
+   "equipe": "Team ENEOS Rookie",
+   "carro": "32",
+   "pontos": 10,
+   "vitorias": 0
+  },
+  {
+   "pos": 37,
+   "nome": "Lee Jungwoo",
+   "equipe": "Anest Iwata Racing",
+   "carro": "26",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 38,
+   "nome": "Rintaro Kubo",
+   "equipe": "Pacific Racing Team",
+   "carro": "9",
+   "pontos": 5,
+   "vitorias": 0
+  },
+  {
+   "pos": 39,
+   "nome": "Hiroaki Nagai",
+   "equipe": "apr",
+   "carro": "30",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 39,
+   "nome": "Hibiki Taira",
+   "equipe": "apr",
+   "carro": "30",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 40,
+   "nome": "Kohta Kawaai",
+   "equipe": "JLOC",
+   "carro": "87",
+   "pontos": 4,
+   "vitorias": 0
+  },
+  {
+   "pos": 41,
+   "nome": "Takamitsu Matsui",
+   "equipe": "Hoppy Team Tsuchiya",
+   "carro": "25",
+   "pontos": 3,
+   "vitorias": 0
+  },
+  {
+   "pos": 41,
+   "nome": "Ryota Horachi",
+   "equipe": "Hoppy Team Tsuchiya",
+   "carro": "25",
+   "pontos": 3,
+   "vitorias": 0
+  },
+  {
+   "pos": 42,
+   "nome": "Taiyo Ida",
+   "equipe": "Nilzz Racing",
+   "carro": "48",
+   "pontos": 1,
+   "vitorias": 0
+  },
+  {
+   "pos": 42,
+   "nome": "James Pull",
+   "equipe": "Nilzz Racing",
+   "carro": "48",
+   "pontos": 1,
+   "vitorias": 0
+  },
+  {
+   "pos": 42,
+   "nome": "Daiki Fujiwara",
+   "equipe": "Nilzz Racing",
+   "carro": "48",
+   "pontos": 1,
+   "vitorias": 0
+  }
+ ],
+ "gt300_equipes": [
+  {
+   "pos": 1,
+   "nome": "Kondo Racing",
+   "equipe": "Nissan GT-R Nismo GT3",
+   "carro": "56",
+   "pontos": 112,
+   "vitorias": 1
+  },
+  {
+   "pos": 2,
+   "nome": "Seven x Seven Racing",
+   "equipe": "Porsche 911 GT3 R (992.2)",
+   "carro": "666",
+   "pontos": 103,
+   "vitorias": 0
+  },
+  {
+   "pos": 3,
+   "nome": "K-tunes Racing",
+   "equipe": "Lexus RC F GT3",
+   "carro": "96",
+   "pontos": 96,
+   "vitorias": 2
+  },
+  {
+   "pos": 4,
+   "nome": "K2 R&D LEON Racing",
+   "equipe": "Mercedes-AMG GT3 Evo",
+   "carro": "65",
+   "pontos": 89,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Hyper Water Racing Inging",
+   "equipe": "Toyota GR86 GT300",
+   "carro": "2",
+   "pontos": 89,
+   "vitorias": 0
+  },
+  {
+   "pos": 6,
+   "nome": "JLOC",
+   "equipe": "Lamborghini Huracán GT3 Evo 2",
+   "carro": "88",
+   "pontos": 88,
+   "vitorias": 1
+  },
+  {
+   "pos": 7,
+   "nome": "CarGuy MKS Racing",
+   "equipe": "Ferrari 296 GT3 Evo",
+   "carro": "7",
+   "pontos": 86,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "D'station Racing",
+   "equipe": "Aston Martin Vantage AMR GT3 Evo",
+   "carro": "777",
+   "pontos": 78,
+   "vitorias": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Ponos Racing",
+   "equipe": "Ferrari 296 GT3 Evo",
+   "carro": "45",
+   "pontos": 68,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Team UpGarage",
+   "equipe": "Mercedes-AMG GT3 Evo",
+   "carro": "18",
+   "pontos": 67,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "GAINER",
+   "equipe": "Nissan Fairlady Z GT300 (RZ34)",
+   "carro": "11",
+   "pontos": 66,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Team ENEOS Rookie",
+   "equipe": "Toyota GR GT3",
+   "carro": "32",
+   "pontos": 63,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "LM corsa",
+   "equipe": "Lexus LC 500 GT300",
+   "carro": "60",
+   "pontos": 61,
+   "vitorias": 1
+  },
+  {
+   "pos": 14,
+   "nome": "apr",
+   "equipe": "Lexus LC 500h GT300",
+   "carro": "31",
+   "pontos": 59,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Goodsmile Racing & TeamUKYO",
+   "equipe": "Mercedes-AMG GT3 Evo",
+   "carro": "4",
+   "pontos": 59,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Velorex",
+   "equipe": "Ferrari 296 GT3 Evo",
+   "carro": "6",
+   "pontos": 54,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Saitama Green Brave",
+   "equipe": "Toyota GR Supra GT300",
+   "carro": "52",
+   "pontos": 53,
+   "vitorias": 1
+  },
+  {
+   "pos": 18,
+   "nome": "Pacific Racing Team",
+   "equipe": "BMW M4 GT3 Evo",
+   "carro": "9",
+   "pontos": 51,
+   "vitorias": 1
+  },
+  {
+   "pos": 19,
+   "nome": "Tomei Sports",
+   "equipe": "Nissan GT-R Nismo GT3",
+   "carro": "360",
+   "pontos": 49,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "JLOC",
+   "equipe": "Lamborghini Huracán GT3 Evo 2",
+   "carro": "87",
+   "pontos": 45,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Team Mach",
+   "equipe": "Toyota 86 MC GT300",
+   "carro": "5",
+   "pontos": 42,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "HELM Motorsports",
+   "equipe": "Nissan GT-R Nismo GT3",
+   "carro": "62",
+   "pontos": 41,
+   "vitorias": 0
+  },
+  {
+   "pos": 23,
+   "nome": "R&D Sport",
+   "equipe": "Subaru BRZ GT300 (ZD8)",
+   "carro": "61",
+   "pontos": 39,
+   "vitorias": 0
+  },
+  {
+   "pos": 24,
+   "nome": "SHADE Racing",
+   "equipe": "Lexus RC F GT3",
+   "carro": "20",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 25,
+   "nome": "Anest Iwata Racing",
+   "equipe": "Nissan Fairlady Z GT300 (RZ34)",
+   "carro": "26",
+   "pontos": 27,
+   "vitorias": 0
+  },
+  {
+   "pos": 26,
+   "nome": "Hoppy Team Tsuchiya",
+   "equipe": "Toyota GR Supra GT300",
+   "carro": "25",
+   "pontos": 24,
+   "vitorias": 0
+  },
+  {
+   "pos": 27,
+   "nome": "Nilzz Racing",
+   "equipe": "Nissan GT-R Nismo GT3",
+   "carro": "48",
+   "pontos": 20,
+   "vitorias": 0
+  },
+  {
+   "pos": 28,
+   "nome": "apr",
+   "equipe": "Toyota GR86 GT300",
+   "carro": "30",
+   "pontos": 18,
+   "vitorias": 0
+  },
+  {
+   "pos": 29,
+   "nome": "R'Qs Motor Sports",
+   "equipe": "Mercedes-AMG GT3 Evo",
+   "carro": "22",
+   "pontos": 16,
+   "vitorias": 0
+  }
+ ]
+}

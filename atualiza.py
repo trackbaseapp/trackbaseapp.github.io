@@ -812,6 +812,11 @@ def montar(est=None, forcar=False):
     if 'elms_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['ELMS-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['ELMS'] = 'European Le Mans Series (site oficial) e Wikipédia (CC BY-SA 4.0)'
+    # Super GT 2026 encerrado: classificação final de GT500 e GT300 (site oficial supergt.net, conferido com a Wikipédia), em servidor/supergt_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'supergt_2026.json')
+    if 'supergt_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['SGT-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['SGT'] = 'Super GT (site oficial) e Wikipédia (CC BY-SA 4.0)'
     # Fórmula E 2025–26 (12ª temporada, chamada de 2026 no app) encerrada: classificação da Wikipédia, em servidor/fe_2026.json
     fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fe_2026.json')
     if 'fe_2026' in cal and os.path.exists(fixo):

@@ -4228,5 +4228,137 @@
     "nota": "Adiada duas semanas em setembro de 2026"
    }
   ]
+ },
+ "supergt_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "300 km de Okayama",
+    "circuito": "okayama",
+    "data": "2026-04-12",
+    "vencedor": "Sho Tsuboi / Kenta Yamashita",
+    "nota": "GT300: Tomonobu Fujii / Charlie Fagg"
+   },
+   {
+    "r": 2,
+    "evento": "3 Horas de Fuji",
+    "circuito": "fuji",
+    "data": "2026-05-04",
+    "vencedor": "Sho Tsuboi / Kenta Yamashita",
+    "nota": "GT300: João Paulo de Oliveira / Iori Kimura"
+   },
+   {
+    "r": 4,
+    "evento": "300 km de Fuji",
+    "circuito": "fuji",
+    "data": "2026-08-02",
+    "vencedor": "Naoki Yamamoto / Tadasuke Makino",
+    "nota": "GT300: Hiroki Yoshida / Seita Nonaka"
+   },
+   {
+    "r": 5,
+    "evento": "300 km de Suzuka",
+    "circuito": "suzuka",
+    "data": "2026-08-23",
+    "vencedor": "Tomoki Nojiri / Ren Sato",
+    "nota": "GT300: Yusuke Tomibayashi / Yuta Fujiwara"
+   },
+   {
+    "r": 6,
+    "evento": "300 km de Sugo",
+    "circuito": "sugo",
+    "data": "2026-09-20",
+    "vencedor": "Koudai Tsukakoshi / Yuto Nomura",
+    "nota": "GT300: Hiroki Yoshimoto / Shunsuke Kohno"
+   },
+   {
+    "r": 7,
+    "evento": "3 Horas de Autopolis",
+    "circuito": "autopolis",
+    "data": "2026-10-18",
+    "vencedor": "Naoki Yamamoto / Tadasuke Makino",
+    "nota": "GT300: Morio Nitta / Shinichi Takagi"
+   },
+   {
+    "r": 3,
+    "evento": "250 km de Motegi",
+    "circuito": "motegi",
+    "data": "2026-11-07",
+    "vencedor": "Kazuki Hiramine / Bertrand Baguette",
+    "nota": "Etapa 3 remarcada: era em Sepang (Malásia), cancelada; correu em Motegi no sábado da final. GT300: Morio Nitta / Shinichi Takagi"
+   },
+   {
+    "r": 8,
+    "evento": "250 km de Motegi (final)",
+    "circuito": "motegi",
+    "data": "2026-11-08",
+    "vencedor": "Naoki Yamamoto / Tadasuke Makino",
+    "nota": "GT300: Takashi Kogure / Daniil Kvyat"
+   }
+  ]
+ },
+ "supergt_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "300 km de Okayama",
+    "circuito": "okayama",
+    "data": "2027-04-04"
+   },
+   {
+    "r": 2,
+    "evento": "3 Horas de Fuji",
+    "circuito": "fuji",
+    "data": "2027-05-04"
+   },
+   {
+    "r": 3,
+    "evento": "300 km de Sepang",
+    "circuito": "sepang",
+    "data": "2027-06-19",
+    "nota": "Volta de Sepang, cancelada em 2026"
+   },
+   {
+    "r": 4,
+    "evento": "300 km de Suzuka",
+    "circuito": "suzuka",
+    "data": "2027-08-01"
+   },
+   {
+    "r": 5,
+    "evento": "1000 km de Suzuka",
+    "circuito": "suzuka",
+    "data": "2027-09-05",
+    "classes": "GT300",
+    "nota": "Só para a GT300, como etapa extra da classe; também fecha o Intercontinental GT Challenge"
+   },
+   {
+    "r": 5,
+    "evento": "300 km de Sugo",
+    "circuito": "sugo",
+    "data": "2027-09-19"
+   },
+   {
+    "r": 6,
+    "evento": "3 Horas de Autopolis",
+    "circuito": "autopolis",
+    "data": "2027-10-17"
+   },
+   {
+    "r": 7,
+    "evento": "300 km de Fuji",
+    "circuito": "fuji",
+    "data": "2027-11-07"
+   },
+   {
+    "r": 8,
+    "evento": "300 km de Motegi",
+    "circuito": "motegi",
+    "data": "2027-11-21",
+    "nota": "Final da temporada"
+   }
+  ]
  }
 }
