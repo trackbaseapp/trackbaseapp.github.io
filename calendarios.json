@@ -4135,5 +4135,98 @@
     "data": "2027-10-10"
    }
   ]
+ },
+ "elms_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "4 Horas de Barcelona",
+    "circuito": "barcelona",
+    "data": "2026-04-12",
+    "vencedor": "Oliver Gray / Esteban Masson / Louis Rousset"
+   },
+   {
+    "r": 2,
+    "evento": "4 Horas de Le Castellet",
+    "circuito": "paul-ricard",
+    "data": "2026-05-03",
+    "vencedor": "Ben Hanley / Griffin Peebles / Grégoire Saucy"
+   },
+   {
+    "r": 3,
+    "evento": "4 Horas de Ímola",
+    "circuito": "imola",
+    "data": "2026-07-05",
+    "vencedor": "Oliver Gray / Esteban Masson / Louis Rousset"
+   },
+   {
+    "r": 4,
+    "evento": "4 Horas de Spa-Francorchamps",
+    "circuito": "spa",
+    "data": "2026-08-23",
+    "vencedor": "Tom Dillmann / Jakub Śmiechowski / Nick Yelloly",
+    "nota": "LMP3: o Rinaldi #5 cruzou em 1º, mas foi desclassificado por irregularidade no tanque; a vitória ficou com o CLX #17"
+   },
+   {
+    "r": 5,
+    "evento": "4 Horas de Silverstone",
+    "circuito": "silverstone",
+    "data": "2026-09-13",
+    "vencedor": "Jake Hughes / Matthias Kaiser / Ben Barnicoat"
+   },
+   {
+    "r": 6,
+    "evento": "4 Horas de Portimão",
+    "circuito": "portimao",
+    "data": "2026-10-10",
+    "vencedor": "Ben Hanley / Griffin Peebles / Grégoire Saucy",
+    "nota": "LMP2 Pro-Am: o TDS #14 cruzou em 1º, mas foi punido por exceder os limites de pista; a vitória ficou com o Algarve Pro #20"
+   }
+  ]
+ },
+ "elms_2027": {
+  "status": "calendário divulgado",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "4 Horas de Barcelona",
+    "circuito": "barcelona",
+    "data": "2027-03-14",
+    "nota": "Abertura um mês antes que em 2026"
+   },
+   {
+    "r": 2,
+    "evento": "4 Horas de Le Castellet",
+    "circuito": "paul-ricard",
+    "data": "2027-05-01",
+    "nota": "Sem a chicane da reta Mistral e com chegada à noite"
+   },
+   {
+    "r": 3,
+    "evento": "4 Horas de Ímola",
+    "circuito": "imola",
+    "data": "2027-07-04"
+   },
+   {
+    "r": 4,
+    "evento": "4 Horas de Spa-Francorchamps",
+    "circuito": "spa",
+    "data": "2027-08-22"
+   },
+   {
+    "r": 5,
+    "evento": "4 Horas de Silverstone",
+    "circuito": "silverstone",
+    "data": "2027-09-05"
+   },
+   {
+    "r": 6,
+    "evento": "4 Horas de Portimão",
+    "circuito": "portimao",
+    "data": "2027-10-16",
+    "nota": "Adiada duas semanas em setembro de 2026"
+   }
+  ]
  }
 }
