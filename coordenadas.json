@@ -179,6 +179,11 @@
 "lon": -99.0925,
 "tz": "America/Mexico_City"
 },
+"hockenheim": {
+"lat": 49.3278,
+"lon": 8.5656,
+"tz": "Europe/Berlin"
+},
 "homestead": {
 "lat": 25.4519,
 "lon": -80.4086,
@@ -258,6 +263,11 @@
 "lat": 36.2713,
 "lon": -115.0111,
 "tz": "America/Los_Angeles"
+},
+"lausitzring": {
+"lat": 51.5336,
+"lon": 13.9264,
+"tz": "Europe/Berlin"
 },
 "le-mans": {
 "lat": 47.9333,
@@ -374,6 +384,11 @@
 "lon": -71.4613,
 "tz": "America/New_York"
 },
+"norisring": {
+"lat": 49.431,
+"lon": 11.124,
+"tz": "Europe/Berlin"
+},
 "north-wilkesboro": {
 "lat": 36.1422,
 "lon": -81.0725,
@@ -387,6 +402,11 @@
 "nurburgring-gp": {
 "lat": 50.3356,
 "lon": 6.9475,
+"tz": "Europe/Berlin"
+},
+"oschersleben": {
+"lat": 52.027,
+"lon": 11.28,
 "tz": "Europe/Berlin"
 },
 "panamericano": {

@@ -1,0 +1,303 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Thomas Preining",
+   "numero": "91",
+   "equipe": "Manthey Racing",
+   "marca": "Porsche",
+   "pontos": 225,
+   "vitorias": 2
+  },
+  {
+   "pos": 2,
+   "nome": "Maro Engel",
+   "numero": "80",
+   "equipe": "Mercedes-AMG Team Mann-Filter",
+   "marca": "Mercedes-AMG",
+   "pontos": 213,
+   "vitorias": 3
+  },
+  {
+   "pos": 3,
+   "nome": "Marco Wittmann",
+   "numero": "11",
+   "equipe": "Schubert Motorsport",
+   "marca": "BMW",
+   "pontos": 198,
+   "vitorias": 2
+  },
+  {
+   "pos": 4,
+   "nome": "Lucas Auer",
+   "numero": "22",
+   "equipe": "Mercedes-AMG Team Landgraf",
+   "marca": "Mercedes-AMG",
+   "pontos": 182,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Matteo Cairoli",
+   "numero": "14",
+   "equipe": "Emil Frey Racing",
+   "marca": "Ferrari",
+   "pontos": 160,
+   "vitorias": 3
+  },
+  {
+   "pos": 6,
+   "nome": "Nicki Thiim",
+   "numero": "7",
+   "equipe": "Comtoyou Racing",
+   "marca": "Aston Martin",
+   "pontos": 149,
+   "vitorias": 2
+  },
+  {
+   "pos": 7,
+   "nome": "Ben Dörr",
+   "numero": "25",
+   "equipe": "Dörr Motorsport",
+   "marca": "McLaren",
+   "pontos": 139,
+   "vitorias": 2
+  },
+  {
+   "pos": 8,
+   "nome": "Arjun Maini",
+   "numero": "36",
+   "equipe": "HRT Ford Racing",
+   "marca": "Ford",
+   "pontos": 133,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Ricardo Feller",
+   "numero": "90",
+   "equipe": "Manthey Racing",
+   "marca": "Porsche",
+   "pontos": 121,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Jules Gounon",
+   "numero": "48",
+   "equipe": "Mercedes-AMG Team Mann-Filter",
+   "marca": "Mercedes-AMG",
+   "pontos": 111,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Thierry Vermeulen",
+   "numero": "69",
+   "equipe": "Emil Frey Racing",
+   "marca": "Ferrari",
+   "pontos": 107,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Luca Engstler",
+   "numero": "130",
+   "equipe": "Red Bull Team Abt",
+   "marca": "Lamborghini",
+   "pontos": 99,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Mirko Bortolotti",
+   "numero": "63",
+   "equipe": "TGI Team by GRT",
+   "marca": "Lamborghini",
+   "pontos": 97,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Kelvin van der Linde",
+   "numero": "3",
+   "equipe": "Schubert Motorsport",
+   "marca": "BMW",
+   "pontos": 96,
+   "vitorias": 1
+  },
+  {
+   "pos": 15,
+   "nome": "Finn Wiebelhaus",
+   "numero": "64",
+   "equipe": "HRT Ford Racing",
+   "marca": "Ford",
+   "pontos": 78,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Bastian Buus",
+   "numero": "29",
+   "equipe": "Land-Motorsport",
+   "marca": "Porsche",
+   "pontos": 66,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Marco Mapelli",
+   "numero": "10",
+   "equipe": "Red Bull Team Abt",
+   "marca": "Lamborghini",
+   "pontos": 57,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Tom Kalender",
+   "numero": "84",
+   "equipe": "Mercedes-AMG Team Landgraf",
+   "marca": "Mercedes-AMG",
+   "pontos": 49,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Timo Glock",
+   "numero": "16",
+   "equipe": "Dörr Motorsport",
+   "marca": "McLaren",
+   "pontos": 30,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Maximilian Paul",
+   "numero": "19",
+   "equipe": "TGI Team by GRT",
+   "marca": "Lamborghini",
+   "pontos": 14,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Nicolas Baert",
+   "numero": "8",
+   "equipe": "Comtoyou Racing",
+   "marca": "Aston Martin",
+   "pontos": 8,
+   "vitorias": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Christian Engelhart",
+   "numero": "19",
+   "equipe": "TGI Team by GRT",
+   "marca": "Lamborghini",
+   "pontos": 2,
+   "vitorias": 0
+  }
+ ],
+ "equipes": [
+  {
+   "pos": 1,
+   "nome": "Manthey Racing",
+   "pontos": 330
+  },
+  {
+   "pos": 2,
+   "nome": "Winward Racing",
+   "pontos": 309
+  },
+  {
+   "pos": 3,
+   "nome": "Schubert Motorsport",
+   "pontos": 284
+  },
+  {
+   "pos": 4,
+   "nome": "Emil Frey Racing",
+   "pontos": 254
+  },
+  {
+   "pos": 5,
+   "nome": "Landgraf Motorsport",
+   "pontos": 225
+  },
+  {
+   "pos": 6,
+   "nome": "HRT Ford Racing",
+   "pontos": 200
+  },
+  {
+   "pos": 7,
+   "nome": "Dörr Motorsport",
+   "pontos": 165
+  },
+  {
+   "pos": 8,
+   "nome": "Red Bull Team Abt",
+   "pontos": 148
+  },
+  {
+   "pos": 9,
+   "nome": "Comtoyou Racing",
+   "pontos": 147
+  },
+  {
+   "pos": 10,
+   "nome": "TGI Team by GRT",
+   "pontos": 113
+  },
+  {
+   "pos": 11,
+   "nome": "Land-Motorsport",
+   "pontos": 63
+  }
+ ],
+ "construtores": [
+  {
+   "pos": 1,
+   "nome": "Mercedes-AMG",
+   "pontos": 440
+  },
+  {
+   "pos": 2,
+   "nome": "Porsche",
+   "pontos": 356
+  },
+  {
+   "pos": 3,
+   "nome": "BMW",
+   "pontos": 293
+  },
+  {
+   "pos": 4,
+   "nome": "Ferrari",
+   "pontos": 275
+  },
+  {
+   "pos": 5,
+   "nome": "Lamborghini",
+   "pontos": 258
+  },
+  {
+   "pos": 6,
+   "nome": "Ford",
+   "pontos": 222
+  },
+  {
+   "pos": 7,
+   "nome": "McLaren",
+   "pontos": 188
+  },
+  {
+   "pos": 8,
+   "nome": "Aston Martin",
+   "pontos": 181
+  }
+ ],
+ "rodada": 8,
+ "total": 8
+}

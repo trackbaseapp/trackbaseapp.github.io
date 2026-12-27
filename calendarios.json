@@ -4019,5 +4019,121 @@
     "data": "2027-11-28"
    }
   ]
+ },
+ "dtm_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa do Red Bull Ring",
+    "circuito": "red-bull-ring",
+    "data": "2026-04-26",
+    "vencedor": "Thomas Preining / Maro Engel"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Zandvoort",
+    "circuito": "zandvoort",
+    "data": "2026-05-24",
+    "vencedor": "Matteo Cairoli / Kelvin van der Linde"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa do Lausitzring",
+    "circuito": "lausitzring",
+    "data": "2026-06-21",
+    "vencedor": "Ben Dörr / Matteo Cairoli",
+    "nota": "Corrida 1: Marco Mapelli cruzou em 1º, mas levou 15 s de punição; a vitória ficou com Ben Dörr"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa do Norisring",
+    "circuito": "norisring",
+    "data": "2026-07-05",
+    "vencedor": "Nicki Thiim / Nicki Thiim"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Oschersleben",
+    "circuito": "oschersleben",
+    "data": "2026-07-26",
+    "vencedor": "Thomas Preining / Maro Engel",
+    "nota": "Corrida 2: Mirko Bortolotti cruzou em 1º, mas foi desclassificado; a vitória ficou com Maro Engel"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa do Nürburgring",
+    "circuito": "nurburgring-gp",
+    "data": "2026-08-16",
+    "vencedor": "Matteo Cairoli / Marco Wittmann"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa do Sachsenring",
+    "circuito": "sachsenring",
+    "data": "2026-09-13",
+    "vencedor": "Marco Wittmann / Ben Dörr"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Hockenheim",
+    "circuito": "hockenheim",
+    "data": "2026-10-11",
+    "vencedor": "Lucas Auer / Maro Engel"
+   }
+  ]
+ },
+ "dtm_2027": {
+  "status": "calendário oficial",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa do Red Bull Ring",
+    "circuito": "red-bull-ring",
+    "data": "2027-04-25"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Oschersleben",
+    "circuito": "oschersleben",
+    "data": "2027-05-09"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa do Lausitzring",
+    "circuito": "lausitzring",
+    "data": "2027-06-20"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa do Norisring",
+    "circuito": "norisring",
+    "data": "2027-07-04"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Zandvoort",
+    "circuito": "zandvoort",
+    "data": "2027-08-08"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa do Nürburgring",
+    "circuito": "nurburgring-gp",
+    "data": "2027-08-22"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa do Sachsenring",
+    "circuito": "sachsenring",
+    "data": "2027-09-26"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Hockenheim",
+    "circuito": "hockenheim",
+    "data": "2027-10-10"
+   }
+  ]
  }
 }

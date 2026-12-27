@@ -802,6 +802,11 @@ def montar(est=None, forcar=False):
     if 'gtwc_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['GTWC-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['GTWC'] = 'Wikipédia (temporada 2026 do GT World Challenge Europe, CC BY-SA 4.0)'
+    # DTM 2026 encerrado: classificação final da Wikipédia (temporada 2026), em servidor/dtm_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dtm_2026.json')
+    if 'dtm_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['DTM-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['DTM'] = 'Wikipédia (temporada 2026 do DTM, CC BY-SA 4.0)'
     # Fórmula E 2025–26 (12ª temporada, chamada de 2026 no app) encerrada: classificação da Wikipédia, em servidor/fe_2026.json
     fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fe_2026.json')
     if 'fe_2026' in cal and os.path.exists(fixo):

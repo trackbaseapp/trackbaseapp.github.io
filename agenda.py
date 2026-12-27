@@ -23,6 +23,7 @@ SERIES = {
     'nascarbr': ('nascarbr_', 'NASCARBR', {'pt': 'TrackBase · NASCAR Brasil', 'en': 'TrackBase · NASCAR Brasil'}, '#14B8A6'),
     'indy': ('indy_', 'INDY', {'pt': 'TrackBase · IndyCar', 'en': 'TrackBase · IndyCar'}, '#4361EE'),
     'gtwc': ('gtwc_', 'GTWC', {'pt': 'TrackBase · GT World Challenge', 'en': 'TrackBase · GT World Challenge'}, '#84CC16'),
+    'dtm': ('dtm_', 'DTM', {'pt': 'TrackBase · DTM', 'en': 'TrackBase · DTM'}, '#FACC15'),
     'supercup': ('supercup_', 'SUPERCUP', {'pt': 'TrackBase · Porsche Supercup', 'en': 'TrackBase · Porsche Supercup'}, '#B9BEC7'),
     'f2': ('f2_', 'F2', {'pt': 'TrackBase · Fórmula 2', 'en': 'TrackBase · Formula 2'}, '#0284C7'),
     'f3': ('f3_', 'F3', {'pt': 'TrackBase · Fórmula 3', 'en': 'TrackBase · Formula 3'}, '#D97706'),
