@@ -189,6 +189,11 @@
 "lon": -49.1922,
 "tz": "America/Sao_Paulo"
 },
+"guapore": {
+"lat": -28.8447,
+"lon": -51.8539,
+"tz": "America/Sao_Paulo"
+},
 "hermanos-rodriguez": {
 "lat": 19.4061,
 "lon": -99.0925,
@@ -568,6 +573,11 @@
 "lat": 37.5917,
 "lon": -77.4209,
 "tz": "America/New_York"
+},
+"rivera": {
+"lat": -30.8629,
+"lon": -55.6066,
+"tz": "America/Montevideo"
 },
 "road-america": {
 "lat": 43.7975,

@@ -827,6 +827,11 @@ def montar(est=None, forcar=False):
     if 'copatruck_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['TRUCK-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['TRUCK'] = 'Copa Truck (pontuação oficial), Mecânica Online e Wikipédia (CC BY-SA 4.0)'
+    # Fórmula Truck 2026 encerrada: Campeonato Interestadual, classes F-Truck e GT Truck (ranking oficial do site formulatruck.com.br, conferido com O Paraná), em servidor/formulatruck_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'formulatruck_2026.json')
+    if 'formulatruck_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['FTRUCK-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['FTRUCK'] = 'Fórmula Truck (ranking oficial) e O Paraná'
     # Fórmula E 2025–26 (12ª temporada, chamada de 2026 no app) encerrada: classificação da Wikipédia, em servidor/fe_2026.json
     fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fe_2026.json')
     if 'fe_2026' in cal and os.path.exists(fixo):

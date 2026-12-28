@@ -4691,5 +4691,129 @@
     "nota": "Grande final"
    }
   ]
+ },
+ "formulatruck_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-02-01",
+    "vencedor": "Márcio Rampon",
+    "nota": "GT Truck: Joãozinho Santa Helena"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2026-03-15",
+    "vencedor": "Douglas Torres",
+    "nota": "GT Truck: Douglas Collet"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Rivera",
+    "circuito": "rivera",
+    "data": "2026-04-12",
+    "vencedor": "Paulo César Seco",
+    "nota": "No Uruguai. GT Truck: Robson Portaluppi"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Guaporé",
+    "circuito": "guapore",
+    "data": "2026-05-10",
+    "vencedor": "Duda Conci",
+    "nota": "GT Truck: Diego Colett"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Cuiabá",
+    "circuito": "cuiaba",
+    "data": "2026-06-14",
+    "vencedor": "Murilo Manica",
+    "nota": "GT Truck: Gustavo Magnabosco"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Londrina",
+    "circuito": "londrina",
+    "data": "2026-08-02",
+    "vencedor": "Douglas Torres",
+    "nota": "GT Truck: Douglas Collet"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2026-09-13",
+    "vencedor": "Murilo Manica",
+    "nota": "GT Truck: Joãozinho Santa Helena"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Tarumã",
+    "circuito": "taruma",
+    "data": "2026-10-11",
+    "vencedor": "Douglas Torres",
+    "nota": "GT Truck: Gustavo Magnabosco"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2026-12-06",
+    "vencedor": "Douglas Torres",
+    "nota": "Douglas Torres campeão da F-Truck e Túlio Bendo campeão da GT Truck. A corrida da GT Truck foi cancelada por causa de um temporal"
+   }
+  ]
+ },
+ "formulatruck_2027": {
+  "status": "calendário divulgado (2ª etapa, 21/03, e 4ª etapa, 16/05, ainda sem local confirmado)",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2027-02-21"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2027-04-18"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Cuiabá",
+    "circuito": "cuiaba",
+    "data": "2027-06-12"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Londrina",
+    "circuito": "londrina",
+    "data": "2027-08-15"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2027-09-12"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa do Velopark",
+    "circuito": "velopark",
+    "data": "2027-10-17"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Guaporé",
+    "circuito": "guapore",
+    "data": "2027-12-05"
+   }
+  ]
  }
 }
