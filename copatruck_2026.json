@@ -1,0 +1,475 @@
+{
+ "rodada": 9,
+ "total": 9,
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Leandro Totti",
+   "numero": "73",
+   "equipe": "Vannucci Racing",
+   "marca": "Iveco",
+   "pontos": 270,
+   "vitorias": 9,
+   "poles": 4
+  },
+  {
+   "pos": 2,
+   "nome": "Raphael Abbate",
+   "numero": "26",
+   "equipe": "Usual Racing",
+   "marca": "Iveco",
+   "pontos": 224,
+   "vitorias": 1,
+   "poles": 1
+  },
+  {
+   "pos": 3,
+   "nome": "Danilo Dirani",
+   "numero": "28",
+   "equipe": "Usual Racing",
+   "marca": "Iveco",
+   "pontos": 214,
+   "vitorias": 2,
+   "poles": 2
+  },
+  {
+   "pos": 4,
+   "nome": "Pedro Perdoncini",
+   "numero": "117",
+   "equipe": "Full Time Sports",
+   "marca": "Mercedes-Benz",
+   "pontos": 202,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Felipe Tozzo",
+   "numero": "57",
+   "equipe": "Full Time Sports",
+   "marca": "Mercedes-Benz",
+   "pontos": 187,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Paulo Salustiano",
+   "numero": "55",
+   "equipe": "Full Time Sports",
+   "marca": "Mercedes-Benz",
+   "pontos": 183,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Bia Figueiredo",
+   "numero": "111",
+   "equipe": "Dakar Motorsport",
+   "marca": "Iveco",
+   "pontos": 164,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Felipe Giaffone",
+   "numero": "4",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 148,
+   "vitorias": 1,
+   "poles": 1
+  },
+  {
+   "pos": 9,
+   "nome": "Beto Monteiro",
+   "numero": "88",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 144,
+   "vitorias": 1,
+   "poles": 1
+  },
+  {
+   "pos": 10,
+   "nome": "Arthur Scherer",
+   "numero": "116",
+   "equipe": "D+ Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 121,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Wellington Cirino",
+   "numero": "6",
+   "equipe": "D+ Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 117,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 12,
+   "nome": "André Marques",
+   "numero": "77",
+   "equipe": "Full Time Sports",
+   "marca": "Mercedes-Benz",
+   "pontos": 111,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Evandro Camargo",
+   "numero": "69",
+   "equipe": "Tiger Team",
+   "marca": "Mercedes-Benz",
+   "pontos": 106,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Danilo Alamini",
+   "numero": "00",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 99,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Fábio Fogaça",
+   "numero": "27",
+   "equipe": "D+ Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 96,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Jaidson Zini",
+   "numero": "25",
+   "equipe": "D+ Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 79,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Adalberto Jardim",
+   "numero": "5",
+   "equipe": "PP Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 78,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Luiz Lopes",
+   "numero": "99",
+   "equipe": "PP Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 75,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Alberto Cattucci",
+   "numero": "808",
+   "equipe": "Tiger Team",
+   "marca": "Mercedes-Benz",
+   "pontos": 56,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Pedro Paulo Fernandes",
+   "numero": "29",
+   "equipe": "PP Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 47,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Thiago Rizzo",
+   "numero": "17",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 44,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Débora Rodrigues",
+   "numero": "7",
+   "equipe": "",
+   "marca": "Mercedes-Benz",
+   "pontos": 31,
+   "vitorias": 0,
+   "poles": 0
+  }
+ ],
+ "elite": [
+  {
+   "pos": 1,
+   "nome": "Nicolas Giaffone",
+   "numero": "31",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 266,
+   "vitorias": 8,
+   "poles": 9
+  },
+  {
+   "pos": 2,
+   "nome": "Ricardo Alvarez",
+   "numero": "3",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 210,
+   "vitorias": 2,
+   "poles": 0
+  },
+  {
+   "pos": 3,
+   "nome": "Mauricio Arias",
+   "numero": "811",
+   "equipe": "Tiger Team",
+   "marca": "Mercedes-Benz",
+   "pontos": 195,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 4,
+   "nome": "Djalma Pivetta",
+   "numero": "21",
+   "equipe": "Usual Racing",
+   "marca": "Iveco",
+   "pontos": 180,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Maicon Roncen",
+   "numero": "97",
+   "equipe": "Tiger Team",
+   "marca": "Mercedes-Benz",
+   "pontos": 173,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 6,
+   "nome": "Jô Dias",
+   "numero": "81",
+   "equipe": "Full Time Sports",
+   "marca": "Mercedes-Benz",
+   "pontos": 170,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 7,
+   "nome": "Diogo Moscato",
+   "numero": "54",
+   "equipe": "Scuderia Chiarelli",
+   "marca": "Iveco",
+   "pontos": 163,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Vinicius Palma",
+   "numero": "44",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 147,
+   "vitorias": 2,
+   "poles": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Daniel Kelemen",
+   "numero": "45",
+   "equipe": "D+ Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 147,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Hugo Cibien",
+   "numero": "92",
+   "equipe": "Vannucci Racing",
+   "marca": "Volvo",
+   "pontos": 145,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Marcio Giordano",
+   "numero": "126",
+   "equipe": "Anchieta FF Motorsport",
+   "marca": "Mercedes-Benz",
+   "pontos": 142,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Thaline Chicoski",
+   "numero": "22",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Iveco",
+   "pontos": 120,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Kleber Eletric",
+   "numero": "70",
+   "equipe": "Eletric Truck",
+   "marca": "Scania",
+   "pontos": 107,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Juca Bala",
+   "numero": "12",
+   "equipe": "Eletric Truck",
+   "marca": "Scania",
+   "pontos": 99,
+   "vitorias": 1,
+   "poles": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Fabio Luiz",
+   "numero": "8",
+   "equipe": "Tiger Team",
+   "marca": "Mercedes-Benz",
+   "pontos": 70,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Rodrigo Taborda",
+   "numero": "33",
+   "equipe": "Vannucci Racing",
+   "marca": "Iveco",
+   "pontos": 68,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Beto Cavaleiro",
+   "numero": "777",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Iveco",
+   "pontos": 66,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Regis Boessio",
+   "numero": "83",
+   "equipe": "Boessio Competições",
+   "marca": "Volvo",
+   "pontos": 65,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Rafa Lopes",
+   "numero": "9",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 47,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Felipe Gama",
+   "numero": "65",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 28,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Bruno Massa",
+   "numero": "20",
+   "equipe": "Full Time Sports",
+   "marca": "Mercedes-Benz",
+   "pontos": 28,
+   "vitorias": 0,
+   "poles": 0
+  },
+  {
+   "pos": 22,
+   "nome": "Marcus Índio",
+   "numero": "210",
+   "equipe": "R9 Competições",
+   "marca": "Volkswagen",
+   "pontos": 10,
+   "vitorias": 0,
+   "poles": 0
+  }
+ ],
+ "construtores": [
+  {
+   "pos": 1,
+   "nome": "Iveco",
+   "pontos": 639
+  },
+  {
+   "pos": 2,
+   "nome": "Mercedes-Benz",
+   "pontos": 560
+  },
+  {
+   "pos": 3,
+   "nome": "Volkswagen",
+   "pontos": 393
+  },
+  {
+   "pos": 4,
+   "nome": "Scania",
+   "pontos": 17
+  },
+  {
+   "pos": 5,
+   "nome": "Volvo",
+   "pontos": 14
+  }
+ ]
+}

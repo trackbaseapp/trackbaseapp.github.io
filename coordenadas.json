@@ -99,6 +99,11 @@
 "lon": 103.085,
 "tz": "Asia/Bangkok"
 },
+"campo-grande": {
+"lat": -20.4761,
+"lon": -54.4655,
+"tz": "America/Campo_Grande"
+},
 "cascavel": {
 "lat": -24.9811,
 "lon": -53.3819,
@@ -668,6 +673,11 @@
 "lat": 33.5661,
 "lon": -86.07,
 "tz": "America/Chicago"
+},
+"taruma": {
+"lat": -30.0485,
+"lon": -51.019,
+"tz": "America/Sao_Paulo"
 },
 "taupo": {
 "lat": -38.6656,

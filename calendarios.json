@@ -4553,5 +4553,143 @@
     "data": "2027-11-28"
    }
   ]
+ },
+ "copatruck_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Campo Grande",
+    "circuito": "campo-grande",
+    "data": "2026-03-08",
+    "vencedor": "Leandro Totti / Felipe Giaffone",
+    "nota": "Super Truck Elite: Nic Giaffone / Nic Giaffone"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2026-04-12",
+    "vencedor": "Beto Monteiro / André Marques",
+    "nota": "Super Truck Elite: Diogo Moscato / Juca Bala"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2026-05-03",
+    "vencedor": "Leandro Totti / Leandro Totti",
+    "nota": "Super Truck Elite: Nic Giaffone / Ricardo Alvarez"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-05-31",
+    "vencedor": "Leandro Totti / Leandro Totti",
+    "nota": "Super Truck Elite: Mauricio Arias / Nic Giaffone"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Cuiabá",
+    "circuito": "cuiaba",
+    "data": "2026-08-01",
+    "vencedor": "Leandro Totti / Danilo Dirani",
+    "nota": "Corridas à noite, no sábado. Super Truck Elite: Nic Giaffone / Ricardo Alvarez"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Londrina",
+    "circuito": "londrina",
+    "data": "2026-08-23",
+    "vencedor": "Leandro Totti / Paulo Salustiano",
+    "nota": "Super Truck Elite: Jô Dias / Marcio Giordano"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Curvelo",
+    "circuito": "curvelo",
+    "data": "2026-09-20",
+    "vencedor": "Leandro Totti / Raphael Abbate",
+    "nota": "Super Truck Elite: Nic Giaffone / Daniel Kelemen"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Chapecó",
+    "circuito": "chapeco",
+    "data": "2026-11-01",
+    "vencedor": "Leandro Totti / Bia Figueiredo",
+    "nota": "Leandro Totti campeão antecipado da Pro. Super Truck Elite: Vinicius Palma / Vinicius Palma"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Brasília",
+    "circuito": "brasilia",
+    "data": "2026-11-29",
+    "vencedor": "Danilo Dirani / Pedro Perdoncini",
+    "nota": "Final. Nic Giaffone campeão da Elite. Super Truck Elite: Nic Giaffone / Nic Giaffone"
+   }
+  ]
+ },
+ "copatruck_2027": {
+  "status": "calendário divulgado (sujeito a alterações)",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2027-03-14"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2027-04-11"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Chapecó",
+    "circuito": "chapeco",
+    "data": "2027-05-16"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2027-06-06"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Cuiabá",
+    "circuito": "cuiaba",
+    "data": "2027-07-04"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Tarumã",
+    "circuito": "taruma",
+    "data": "2027-08-22"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa de Curvelo",
+    "circuito": "curvelo",
+    "data": "2027-09-19"
+   },
+   {
+    "r": 8,
+    "evento": "Etapa de Londrina",
+    "circuito": "londrina",
+    "data": "2027-10-24",
+    "nota": "a confirmar"
+   },
+   {
+    "r": 9,
+    "evento": "Etapa de Goiânia",
+    "circuito": "goiania",
+    "data": "2027-12-12",
+    "nota": "Grande final"
+   }
+  ]
  }
 }
