@@ -1,0 +1,350 @@
+{
+ "rodada": 8,
+ "total": 8,
+ "a": [
+  {
+   "pos": 1,
+   "nome": "João Cardoso",
+   "numero": "109",
+   "equipe": "Auto Racing",
+   "pontos": 438,
+   "marca": "Chevrolet Onix",
+   "geral": 1
+  },
+  {
+   "pos": 2,
+   "nome": "Alberto Cattucci",
+   "numero": "808",
+   "equipe": "Car Racing",
+   "pontos": 411,
+   "marca": "Chevrolet Onix",
+   "geral": 3
+  },
+  {
+   "pos": 3,
+   "nome": "Murilo Fiore",
+   "numero": "25",
+   "equipe": "GS Sport",
+   "pontos": 410,
+   "marca": "Chevrolet Onix",
+   "geral": 4
+  },
+  {
+   "pos": 4,
+   "nome": "Adilson Júnior",
+   "numero": "81",
+   "equipe": "Car Racing",
+   "pontos": 353,
+   "marca": "Chevrolet Onix",
+   "geral": 5
+  },
+  {
+   "pos": 5,
+   "nome": "Vasco Pedro",
+   "numero": "93",
+   "equipe": "Car Racing",
+   "pontos": 324,
+   "marca": "Chevrolet Onix",
+   "geral": 8
+  },
+  {
+   "pos": 6,
+   "nome": "Guto Rotta",
+   "numero": "291",
+   "equipe": "G Racing",
+   "pontos": 290,
+   "marca": "Hyundai HB20",
+   "geral": 10
+  },
+  {
+   "pos": 7,
+   "nome": "Bruno Testa",
+   "numero": "15",
+   "equipe": "Car Racing",
+   "pontos": 264,
+   "marca": "Chevrolet Onix",
+   "geral": 14
+  },
+  {
+   "pos": 8,
+   "nome": "Luiz Sena Jr.",
+   "numero": "197",
+   "equipe": "G Racing",
+   "pontos": 258,
+   "marca": "Hyundai HB20",
+   "geral": 15
+  },
+  {
+   "pos": 9,
+   "nome": "Nico Dall'Agnol",
+   "numero": "7",
+   "equipe": "AGB Preparações",
+   "pontos": 243,
+   "marca": "Chevrolet Onix",
+   "geral": 18
+  },
+  {
+   "pos": 10,
+   "nome": "Renzo Zambolini",
+   "numero": "117",
+   "equipe": "Car Racing",
+   "pontos": 224,
+   "marca": "Chevrolet Onix",
+   "geral": 19
+  },
+  {
+   "pos": 11,
+   "nome": "Bruno Massa",
+   "numero": "20",
+   "equipe": "G Racing",
+   "pontos": 222,
+   "marca": "Hyundai HB20",
+   "geral": 20
+  },
+  {
+   "pos": 12,
+   "nome": "Pablo Alves",
+   "numero": "33",
+   "equipe": "Maranatha Racing",
+   "pontos": 217,
+   "marca": "Chevrolet Onix",
+   "geral": 21
+  },
+  {
+   "pos": 13,
+   "nome": "Maurício Vilhena",
+   "numero": "17",
+   "equipe": "G Racing",
+   "pontos": 193,
+   "marca": "Hyundai HB20",
+   "geral": 22
+  },
+  {
+   "pos": 14,
+   "nome": "Rodrigo Vieira",
+   "numero": "223",
+   "equipe": "Porthack Racing",
+   "pontos": 151,
+   "marca": "Toyota Yaris",
+   "geral": 25
+  },
+  {
+   "pos": 15,
+   "nome": "Victor Manzini",
+   "numero": "34",
+   "equipe": "Manzini",
+   "pontos": 144,
+   "marca": "Peugeot 208",
+   "geral": 26
+  },
+  {
+   "pos": 16,
+   "nome": "Eduardo Fuentes",
+   "numero": "75",
+   "equipe": "AGB Preparações",
+   "pontos": 141,
+   "marca": "Chevrolet Onix",
+   "geral": 28
+  },
+  {
+   "pos": 17,
+   "nome": "Luiz Veras",
+   "numero": "22",
+   "equipe": "Porthack Racing",
+   "pontos": 94,
+   "marca": "Chevrolet Onix",
+   "geral": 33
+  },
+  {
+   "pos": 18,
+   "nome": "Beto Pontes",
+   "numero": "90",
+   "equipe": "Landerson Competições",
+   "pontos": 77,
+   "marca": "Chevrolet Onix",
+   "geral": 34
+  },
+  {
+   "pos": 19,
+   "nome": "Ale Xavier",
+   "numero": "5",
+   "equipe": "Car Racing",
+   "pontos": 67,
+   "marca": "Chevrolet Onix",
+   "geral": 35
+  },
+  {
+   "pos": 20,
+   "nome": "Dorivaldo Gondra",
+   "numero": "3",
+   "equipe": "Porthack Racing",
+   "pontos": 66,
+   "marca": "Chevrolet Onix",
+   "geral": 36
+  },
+  {
+   "pos": 21,
+   "nome": "Joaquim Cafaro",
+   "numero": "880",
+   "equipe": "G Racing",
+   "pontos": 65,
+   "marca": "Hyundai HB20",
+   "geral": 37
+  },
+  {
+   "pos": 22,
+   "nome": "Yassin Aboobakar",
+   "numero": "786",
+   "equipe": "Car Racing",
+   "pontos": 48,
+   "marca": "Chevrolet Onix",
+   "geral": 38
+  }
+ ],
+ "b": [
+  {
+   "pos": 1,
+   "nome": "Guilherme Alves",
+   "numero": "30",
+   "equipe": "Maranatha Racing",
+   "pontos": 435,
+   "marca": "Chevrolet Onix",
+   "geral": 2
+  },
+  {
+   "pos": 2,
+   "nome": "Rubens Neto",
+   "numero": "777",
+   "equipe": "Auto Racing",
+   "pontos": 350,
+   "marca": "Chevrolet Onix",
+   "geral": 6
+  },
+  {
+   "pos": 3,
+   "nome": "Pietro Nalesso",
+   "numero": "23",
+   "equipe": "M Force",
+   "pontos": 333,
+   "marca": "Chevrolet Onix",
+   "geral": 7
+  },
+  {
+   "pos": 4,
+   "nome": "Johnny Kaumo",
+   "numero": "18",
+   "equipe": "GS Sport",
+   "pontos": 291,
+   "marca": "Chevrolet Onix",
+   "geral": 9
+  },
+  {
+   "pos": 5,
+   "nome": "Diego Lozov",
+   "numero": "43",
+   "equipe": "Car Racing",
+   "pontos": 279,
+   "marca": "Chevrolet Onix",
+   "geral": 11
+  },
+  {
+   "pos": 6,
+   "nome": "Paulo Maia",
+   "numero": "8",
+   "equipe": "Porthack Racing",
+   "pontos": 271,
+   "marca": "Chevrolet Onix",
+   "geral": 12
+  },
+  {
+   "pos": 7,
+   "nome": "Máximo Frigerio",
+   "numero": "29",
+   "equipe": "G Racing",
+   "pontos": 270,
+   "marca": "Hyundai HB20",
+   "geral": 13
+  },
+  {
+   "pos": 8,
+   "nome": "Paulo Fernando",
+   "numero": "125",
+   "equipe": "Brandão Motorsport",
+   "pontos": 257,
+   "marca": "Volkswagen Polo",
+   "geral": 16
+  },
+  {
+   "pos": 9,
+   "nome": "Pedro Ferreira",
+   "numero": "111",
+   "equipe": "Landerson Competições",
+   "pontos": 255,
+   "marca": "Chevrolet Onix",
+   "geral": 17
+  },
+  {
+   "pos": 10,
+   "nome": "Silas Passos",
+   "numero": "",
+   "equipe": "Car Racing",
+   "pontos": 184,
+   "marca": "Chevrolet Onix",
+   "geral": 23
+  },
+  {
+   "pos": 11,
+   "nome": "Rodrigo Gil",
+   "numero": "179",
+   "equipe": "WC6 Motorsport",
+   "pontos": 152,
+   "marca": "Chevrolet Onix",
+   "geral": 24
+  },
+  {
+   "pos": 12,
+   "nome": "Gustavo Bonifácio",
+   "numero": "",
+   "equipe": "GS Sport",
+   "pontos": 143,
+   "marca": "Chevrolet Onix",
+   "geral": 27
+  },
+  {
+   "pos": 13,
+   "nome": "Domenico Largura",
+   "numero": "14",
+   "equipe": "M Force",
+   "pontos": 133,
+   "marca": "Chevrolet Onix",
+   "geral": 29
+  },
+  {
+   "pos": 14,
+   "nome": "Eduardo Gauche",
+   "numero": "",
+   "equipe": "GS Sport",
+   "pontos": 132,
+   "marca": "Chevrolet Onix",
+   "geral": 30
+  },
+  {
+   "pos": 15,
+   "nome": "Edoardo Tonolli",
+   "numero": "133",
+   "equipe": "Car Racing",
+   "pontos": 129,
+   "marca": "Chevrolet Onix",
+   "geral": 31
+  },
+  {
+   "pos": 16,
+   "nome": "Ryan Richter",
+   "numero": "32",
+   "equipe": "GS Sport",
+   "pontos": 128,
+   "marca": "Chevrolet Onix",
+   "geral": 32
+  }
+ ]
+}

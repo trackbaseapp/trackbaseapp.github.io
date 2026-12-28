@@ -29,6 +29,7 @@ SERIES = {
     'supercars': ('supercars_', 'SUPERCARS', {'pt': 'TrackBase · Supercars', 'en': 'TrackBase · Supercars'}, '#F43F5E'),
     'copatruck': ('copatruck_', 'TRUCK', {'pt': 'TrackBase · Copa Truck', 'en': 'TrackBase · Copa Truck'}, '#EA580C'),
     'formulatruck': ('formulatruck_', 'FTRUCK', {'pt': 'TrackBase · Fórmula Truck', 'en': 'TrackBase · Fórmula Truck'}, '#0F766E'),
+    'turismonacional': ('turismonacional_', 'TN', {'pt': 'TrackBase · Turismo Nacional', 'en': 'TrackBase · Turismo Nacional'}, '#7C3AED'),
     'supercup': ('supercup_', 'SUPERCUP', {'pt': 'TrackBase · Porsche Supercup', 'en': 'TrackBase · Porsche Supercup'}, '#B9BEC7'),
     'f2': ('f2_', 'F2', {'pt': 'TrackBase · Fórmula 2', 'en': 'TrackBase · Formula 2'}, '#0284C7'),
     'f3': ('f3_', 'F3', {'pt': 'TrackBase · Fórmula 3', 'en': 'TrackBase · Formula 3'}, '#D97706'),

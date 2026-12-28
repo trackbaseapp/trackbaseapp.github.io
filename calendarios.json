@@ -4815,5 +4815,74 @@
     "data": "2027-12-05"
    }
   ]
+ },
+ "turismonacional_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Cascavel",
+    "circuito": "cascavel",
+    "data": "2026-03-29",
+    "vencedor": "Alberto Cattucci · Murilo Fiore · João Cardoso · Alberto Cattucci",
+    "nota": "Vencedores das corridas 1 a 4. Classe B: Guilherme Alves, Rodrigo Gil, Pietro Nalesso e Rubens Neto"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa de Goiânia",
+    "circuito": "goiania",
+    "data": "2026-05-17",
+    "vencedor": "João Cardoso · João Cardoso · João Cardoso · Guto Rotta",
+    "nota": "Vencedores das corridas 1 a 4. Classe B: Rubens Neto, Domenico Largura e Guilherme Alves nas três primeiras"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Cuiabá",
+    "circuito": "cuiaba",
+    "data": "2026-06-20",
+    "vencedor": "Adilson Júnior · Nico Dall'Agnol · Adilson Júnior · João Cardoso",
+    "nota": "Vencedores das corridas 1 a 4. Classe B: Guilherme Alves venceu três, Máximo Frigerio a corrida 2"
+   },
+   {
+    "r": 4,
+    "evento": "2 Horas de Santa Cruz do Sul",
+    "circuito": "santa-cruz-do-sul",
+    "data": "2026-08-09",
+    "vencedor": "Bruno Massa / Israel Favarin",
+    "nota": "Copa Endurance, 1ª prova. Hyundai HB20 da G Racing"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Curvelo",
+    "circuito": "curvelo",
+    "data": "2026-09-06",
+    "vencedor": "Alberto Cattucci · Luiz Sena Jr. · Murilo Fiore · Nico Dall'Agnol",
+    "nota": "Vencedores das corridas 1 a 4, no Circuito dos Cristais. Classe B: Guilherme Alves na corrida 1 e Pedro Ferreira nas outras três"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa de Brasília",
+    "circuito": "brasilia",
+    "data": "2026-09-27",
+    "vencedor": "João Cardoso · Gustavo Ribeiro · Luiz Veras · Murilo Fiore",
+    "nota": "Estreia da categoria no Autódromo Nelson Piquet. Classe B: Gabriel Lemos, Guilherme Alves, Pedro Ferreira e Gabriel Lemos"
+   },
+   {
+    "r": 7,
+    "evento": "Etapa do Velopark",
+    "circuito": "velopark",
+    "data": "2026-11-15",
+    "vencedor": "Adilson Júnior · Murilo Fiore",
+    "nota": "Vencedores das corridas 3 e 4, com pontos em dobro e o título da Copa Sprint em jogo. Nico Dall'Agnol cruzou em 1º na corrida 4 e foi desclassificado. Classe B: Guilherme Alves e Pedro Ferreira"
+   },
+   {
+    "r": 8,
+    "evento": "3 Horas de São Paulo",
+    "circuito": "interlagos",
+    "data": "2026-12-12",
+    "vencedor": "Luiz Sena Jr. / Enzo Gianfratti",
+    "nota": "Copa Endurance, 2ª prova, e final do campeonato. Pole de Vasco Pedro e Alexandre Bastos"
+   }
+  ]
  }
 }
