@@ -4884,5 +4884,58 @@
     "nota": "Copa Endurance, 2ª prova, e final do campeonato. Pole de Vasco Pedro e Alexandre Bastos"
    }
   ]
+ },
+ "f4brasil_2026": {
+  "status": "temporada encerrada",
+  "etapas": [
+   {
+    "r": 1,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-04-26",
+    "vencedor": "Pietro Mesquita · Marcelo Hahn · Bernardo Gentil",
+    "nota": "Vencedores das corridas 1, 2 e 3. Abertura da temporada"
+   },
+   {
+    "r": 2,
+    "evento": "Etapa do Velocitta",
+    "circuito": "velocitta",
+    "data": "2026-07-26",
+    "vencedor": "Fausto Arnaudo · Pedro Lins · Fausto Arnaudo",
+    "nota": "Vencedores das corridas 1, 2 e 3"
+   },
+   {
+    "r": 3,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-09-06",
+    "vencedor": "Fausto Arnaudo · Marcelo Hahn · Fausto Arnaudo",
+    "nota": "Vencedores das corridas 1, 2 e 3"
+   },
+   {
+    "r": 4,
+    "evento": "Etapa de Brasília",
+    "circuito": "brasilia",
+    "data": "2026-09-27",
+    "vencedor": "Fausto Arnaudo · Bernardo Gentil · Fausto Arnaudo",
+    "nota": "Vencedores das corridas 1, 2 e 3"
+   },
+   {
+    "r": 5,
+    "evento": "Etapa de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-11-22",
+    "vencedor": "Bernardo Gentil · Marcelo Hahn · Fabricio Fogaça",
+    "nota": "Vencedores das corridas 1, 2 e 3. Antes, em 7 e 8 de novembro, a F4 Brasil fez uma etapa extra, sem pontos, junto do GP de São Paulo de F1"
+   },
+   {
+    "r": 6,
+    "evento": "Etapa final de Interlagos",
+    "circuito": "interlagos",
+    "data": "2026-12-13",
+    "vencedor": "Marcelo Hahn · Naim Saleh · Fausto Arnaudo",
+    "nota": "Vencedores das corridas 1, 2 e 3. Fausto Arnaudo garantiu o título na corrida 1, a 100ª da história da categoria"
+   }
+  ]
  }
 }

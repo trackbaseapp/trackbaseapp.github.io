@@ -837,6 +837,11 @@ def montar(est=None, forcar=False):
     if 'turismonacional_2026' in cal and os.path.exists(fixo):
         dados['classificacao']['TN-2026'] = json.load(open(fixo, encoding='utf-8'))
         dados['fontes']['TN'] = 'Turismo Nacional (ranking oficial) e cronometragem oficial (Chronon)'
+    # Fórmula 4 Brasil 2026 encerrada: pilotos, rookies e equipes (classificação oficial da CBA, conferida com a Wikipédia), em servidor/f4brasil_2026.json
+    fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'f4brasil_2026.json')
+    if 'f4brasil_2026' in cal and os.path.exists(fixo):
+        dados['classificacao']['F4BR-2026'] = json.load(open(fixo, encoding='utf-8'))
+        dados['fontes']['F4BR'] = 'CBA (classificação oficial) e Wikipédia (CC BY-SA 4.0)'
     # Fórmula E 2025–26 (12ª temporada, chamada de 2026 no app) encerrada: classificação da Wikipédia, em servidor/fe_2026.json
     fixo = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fe_2026.json')
     if 'fe_2026' in cal and os.path.exists(fixo):

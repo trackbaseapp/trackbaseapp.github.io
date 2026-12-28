@@ -1,0 +1,358 @@
+{
+ "pilotos": [
+  {
+   "pos": 1,
+   "nome": "Fausto Arnaudo",
+   "numero": "37",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 272,
+   "vitorias": 7
+  },
+  {
+   "pos": 2,
+   "nome": "Bernardo Gentil",
+   "numero": "88",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 204,
+   "vitorias": 3
+  },
+  {
+   "pos": 3,
+   "nome": "Marcelo Hahn",
+   "numero": "1",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 187,
+   "vitorias": 4
+  },
+  {
+   "pos": 4,
+   "nome": "Pietro Mesquita",
+   "numero": "59",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 157,
+   "vitorias": 1
+  },
+  {
+   "pos": 5,
+   "nome": "Pedro Lins",
+   "numero": "26",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 107,
+   "vitorias": 1
+  },
+  {
+   "pos": 6,
+   "nome": "Fabricio Fogaça",
+   "numero": "33",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 98,
+   "vitorias": 1
+  },
+  {
+   "pos": 7,
+   "nome": "Paulo Willemann",
+   "numero": "48",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 95,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Enricco Abreu",
+   "numero": "29",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 81,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Naim Saleh",
+   "numero": "3",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 67,
+   "vitorias": 1
+  },
+  {
+   "pos": 10,
+   "nome": "Ignacio Díaz",
+   "numero": "72",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 66,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "João Paulo Sanzovo",
+   "numero": "45",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 47,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Gianni Giovanelli",
+   "numero": "4",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 40,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Elias Barbosa",
+   "numero": "21",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 34,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Alan Soloviov",
+   "numero": "12",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 32,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Alexandre Louza",
+   "numero": "15",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 28,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Luiz Queiroz",
+   "numero": "105",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 21,
+   "vitorias": 0
+  },
+  {
+   "pos": 17,
+   "nome": "Guilherme Moleiro",
+   "numero": "6",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 18,
+   "vitorias": 0
+  },
+  {
+   "pos": 18,
+   "nome": "Gustavo Almeida",
+   "numero": "22",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 12,
+   "vitorias": 0
+  },
+  {
+   "pos": 19,
+   "nome": "Pedro Paulo Bartelle",
+   "numero": "9",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 9,
+   "vitorias": 0
+  },
+  {
+   "pos": 20,
+   "nome": "Franco Paolini",
+   "numero": "16",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 7,
+   "vitorias": 0
+  },
+  {
+   "pos": 21,
+   "nome": "Rodrigo Rocha",
+   "numero": "77",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 2,
+   "vitorias": 0
+  }
+ ],
+ "rookies": [
+  {
+   "pos": 1,
+   "nome": "Bernardo Gentil",
+   "numero": "88",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 289,
+   "vitorias": 3
+  },
+  {
+   "pos": 2,
+   "nome": "Paulo Willemann",
+   "numero": "48",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 172,
+   "vitorias": 0
+  },
+  {
+   "pos": 3,
+   "nome": "Fabricio Fogaça",
+   "numero": "33",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 149,
+   "vitorias": 1
+  },
+  {
+   "pos": 4,
+   "nome": "Ignacio Díaz",
+   "numero": "72",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 128,
+   "vitorias": 0
+  },
+  {
+   "pos": 5,
+   "nome": "Naim Saleh",
+   "numero": "3",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 122,
+   "vitorias": 1
+  },
+  {
+   "pos": 6,
+   "nome": "Gianni Giovanelli",
+   "numero": "4",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 119,
+   "vitorias": 0
+  },
+  {
+   "pos": 7,
+   "nome": "João Paulo Sanzovo",
+   "numero": "45",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 106,
+   "vitorias": 0
+  },
+  {
+   "pos": 8,
+   "nome": "Elias Barbosa",
+   "numero": "21",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 102,
+   "vitorias": 0
+  },
+  {
+   "pos": 9,
+   "nome": "Alexandre Louza",
+   "numero": "15",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 75,
+   "vitorias": 0
+  },
+  {
+   "pos": 10,
+   "nome": "Alan Soloviov",
+   "numero": "12",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 70,
+   "vitorias": 0
+  },
+  {
+   "pos": 11,
+   "nome": "Luiz Queiroz",
+   "numero": "105",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 58,
+   "vitorias": 0
+  },
+  {
+   "pos": 12,
+   "nome": "Franco Paolini",
+   "numero": "16",
+   "equipe": "Starrett Bassani",
+   "marca": "Tatuus",
+   "pontos": 58,
+   "vitorias": 0
+  },
+  {
+   "pos": 13,
+   "nome": "Guilherme Moleiro",
+   "numero": "6",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 35,
+   "vitorias": 0
+  },
+  {
+   "pos": 14,
+   "nome": "Pedro Paulo Bartelle",
+   "numero": "9",
+   "equipe": "TMG Racing",
+   "marca": "Tatuus",
+   "pontos": 27,
+   "vitorias": 0
+  },
+  {
+   "pos": 15,
+   "nome": "Gustavo Almeida",
+   "numero": "22",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 23,
+   "vitorias": 0
+  },
+  {
+   "pos": 16,
+   "nome": "Rodrigo Rocha",
+   "numero": "77",
+   "equipe": "Cavaleiro Sports",
+   "marca": "Tatuus",
+   "pontos": 6,
+   "vitorias": 0
+  }
+ ],
+ "equipes": [
+  {
+   "pos": 1,
+   "nome": "TMG Racing",
+   "pontos": 514
+  },
+  {
+   "pos": 2,
+   "nome": "Cavaleiro Sports",
+   "pontos": 507
+  },
+  {
+   "pos": 3,
+   "nome": "Starrett Bassani",
+   "pontos": 277
+  }
+ ],
+ "rodada": 6,
+ "total": 6
+}
