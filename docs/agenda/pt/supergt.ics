@@ -141,7 +141,7 @@ DESCRIPTION:Abra o TrackBase para a ficha do circuito.
 URL:https://trackbaseapp.com
 END:VEVENT
 BEGIN:VEVENT
-UID:Super GT-2027-5@trackbaseapp.com
+UID:Super GT-2027-50@trackbaseapp.com
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
