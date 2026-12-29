@@ -10,13 +10,13 @@
 "tz": "Australia/Melbourne"
 },
 "aragon": {
-"lat": 41.0783,
-"lon": -0.2075,
+"lat": 41.07782,
+"lon": -0.19496,
 "tz": "Europe/Madrid"
 },
 "arlington": {
-"lat": 32.705,
-"lon": -97.1228,
+"lat": 32.74824,
+"lon": -97.08841,
 "tz": "America/Chicago"
 },
 "assen": {
@@ -110,8 +110,8 @@
 "tz": "America/Sao_Paulo"
 },
 "chapeco": {
-"lat": -27.0958,
-"lon": -52.6178,
+"lat": -27.22066,
+"lon": -52.71566,
 "tz": "America/Sao_Paulo"
 },
 "charlotte": {
@@ -135,13 +135,13 @@
 "tz": "America/Chicago"
 },
 "cuiaba": {
-"lat": -15.5958,
-"lon": -56.0969,
+"lat": -15.45224,
+"lon": -56.08276,
 "tz": "America/Cuiaba"
 },
 "curvelo": {
-"lat": -18.7558,
-"lon": -44.4308,
+"lat": -18.80694,
+"lon": -44.40927,
 "tz": "America/Sao_Paulo"
 },
 "darlington": {
@@ -295,18 +295,18 @@
 "tz": "Europe/Berlin"
 },
 "le-mans": {
-"lat": 47.9333,
-"lon": 0.2333,
+"lat": 47.94277,
+"lon": 0.20796,
 "tz": "Europe/Paris"
 },
 "le-mans-bugatti": {
-"lat": 47.956,
-"lon": 0.224,
+"lat": 47.95372,
+"lon": 0.21078,
 "tz": "Europe/Paris"
 },
 "londrina": {
-"lat": -23.31,
-"lon": -51.16,
+"lat": -23.28175,
+"lon": -51.16781,
 "tz": "America/Sao_Paulo"
 },
 "long-beach": {
@@ -340,8 +340,8 @@
 "tz": "Asia/Singapore"
 },
 "markham": {
-"lat": 43.8561,
-"lon": -79.337,
+"lat": 43.851,
+"lon": -79.3148,
 "tz": "America/Toronto"
 },
 "martinsville": {
@@ -420,8 +420,8 @@
 "tz": "America/New_York"
 },
 "nurburgring": {
-"lat": 50.3356,
-"lon": 6.9475,
+"lat": 50.35261,
+"lon": 6.983,
 "tz": "Europe/Berlin"
 },
 "nurburgring-gp": {
@@ -710,8 +710,8 @@
 "tz": "Australia/Adelaide"
 },
 "tokyo-street": {
-"lat": 35.619,
-"lon": 139.779,
+"lat": 35.62976,
+"lon": 139.79398,
 "tz": "Asia/Tokyo"
 },
 "townsville": {
@@ -725,13 +725,13 @@
 "tz": "Europe/Madrid"
 },
 "velocitta": {
-"lat": -22.3719,
-"lon": -46.9419,
+"lat": -22.28889,
+"lon": -46.84829,
 "tz": "America/Sao_Paulo"
 },
 "velopark": {
-"lat": -29.8466,
-"lon": -51.2857,
+"lat": -29.82449,
+"lon": -51.32256,
 "tz": "America/Sao_Paulo"
 },
 "vir": {
@@ -745,8 +745,8 @@
 "tz": "Australia/Perth"
 },
 "washington": {
-"lat": 38.9047,
-"lon": -77.0164,
+"lat": 38.88713,
+"lon": -77.03649,
 "tz": "America/New_York"
 },
 "watkins-glen": {
