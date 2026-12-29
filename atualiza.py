@@ -460,7 +460,7 @@ def nascar_temporada(ano):
         for l in g[g.index(cab) + 1:]:
             if l[:2] == ['Pos.', 'Driver']: continue  # cabeçalho repetido (depois do corte do Chase)
             if len(l) <= ip or num(l[0]) is None or num(l[ip]) is None: continue
-            nome = l[1]; info = eq.get(nome, {})
+            nome = re.sub(r'\s*\((?:R|i)\)$', '', l[1]).strip(); info = eq.get(nome, eq.get(l[1], {}))
             item = {'pos': int(num(l[0])), 'nome': nome, 'equipe': info.get('equipe', ''), 'marca': info.get('marca', ''), 'pontos': num(l[ip])}
             v = sum(1 for x in l[2:ip] if re.sub(r'[^0-9]', '', x) == '1')
             if v: item['vitorias'] = v

@@ -4327,12 +4327,13 @@
     "data": "2027-08-01"
    },
    {
-    "r": 5,
+    "r": 50,
     "evento": "1000 km de Suzuka",
     "circuito": "suzuka",
     "data": "2027-09-05",
     "classes": "GT300",
-    "nota": "Só para a GT300, como etapa extra da classe; também fecha o Intercontinental GT Challenge"
+    "nota": "Só para a GT300, como etapa extra da classe; também fecha o Intercontinental GT Challenge",
+    "campeonato": "GT300"
    },
    {
     "r": 5,
