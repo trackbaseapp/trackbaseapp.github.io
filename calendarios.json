@@ -601,7 +601,7 @@
   ]
  },
  "h24_2027": {
-  "status": "datas anunciadas (Fuji ainda não confirmada)",
+  "status": "datas anunciadas (Fuji em calendário provisório)",
   "etapas": [
    {
     "r": 1,
@@ -634,7 +634,7 @@
     "campeonato": "Super Taikyu",
     "circuito": "fuji",
     "data": "2027-06-06",
-    "nota": "data a confirmar (estimada pelo calendário de 2026)"
+    "nota": "calendário provisório da Super Taikyu (06/10/2026)"
    },
    {
     "r": 5,
@@ -1032,7 +1032,7 @@
   ]
  },
  "motogp_2027": {
-  "status": "calendário provisório",
+  "status": "calendário oficial (25/09/2026)",
   "etapas": [
    {
     "r": 1,
@@ -1963,14 +1963,15 @@
     "r": 7,
     "evento": "Oval de Curvelo",
     "circuito": "curvelo",
-    "data": "2027-09-12",
+    "data": "2027-09-19",
     "nota": "traçado oval"
    },
    {
     "r": 8,
     "evento": "Etapa de Londrina",
     "circuito": "londrina",
-    "data": "2027-10-24"
+    "data": "2027-10-24",
+    "nota": "local a confirmar"
    },
    {
     "r": 9,
@@ -3396,7 +3397,7 @@
   ]
  },
  "moto2_2027": {
-  "status": "calendário provisório",
+  "status": "calendário oficial (25/09/2026)",
   "etapas": [
    {
     "r": 1,
@@ -3692,7 +3693,7 @@
   ]
  },
  "moto3_2027": {
-  "status": "calendário provisório",
+  "status": "calendário oficial (25/09/2026)",
   "etapas": [
    {
     "r": 1,
@@ -4016,7 +4017,7 @@
     "r": 15,
     "evento": "Rali da Arábia Saudita",
     "circuito": "rali-arabia",
-    "data": "2027-11-28"
+    "data": "2027-11-27"
    }
   ]
  },
@@ -4682,7 +4683,7 @@
     "evento": "Etapa de Londrina",
     "circuito": "londrina",
     "data": "2027-10-24",
-    "nota": "a confirmar"
+    "nota": "local a confirmar"
    },
    {
     "r": 9,
